@@ -1,0 +1,64 @@
+151 @@ Could you use some |butter|? @@ |버터| 좀 필요하세요? @@ Delicious. @@ 맛있네요. @@ There's a dragon on the loose. @@ 용 한 마리가 돌아다니고 있어요.
+152 @@ Two loaves of |bread|, please. @@ |빵| 두 덩이 주세요. @@ Morning, everyone. @@ 좋은 아침이에요, 여러분. @@ Excuse me. @@ 실례합니다.
+156 @@ We used |salt| to unstick the telescope. @@ 우리는 |소금|을 써서 / 망원경을 떼어 냈어요. @@ We made stairs with the building blocks to reach the diamond door. @@ 우리는 블록으로 계단을 만들어서 / 다이아몬드 문까지 올라갔어요. @@ We made it sparkly clean. @@ 우리는 그것을 반짝반짝 깨끗하게 만들었어요.
+157 @@ Well, I think he's going to need some of your famous minestrone |soup| to feel better. @@ 음, 구피에게는 필요할 것 같아 / 네가 잘 만드는 미네스트로네 |수프|가 / 몸이 나아지려면. @@ He went camping and caught a cold. @@ 구피는 캠핑을 갔다가 / 감기에 걸렸어. @@ Oh, that's what I was thinking. @@ 아, 나도 그 생각을 하고 있었어.
+158 @@ Mr. Pettibone only eats big red gooey |fish|. @@ 페티본 씨는 먹어 / 크고 빨갛고 끈적한 |물고기|만. @@ Gee, I almost forgot. @@ 이런, 깜빡할 뻔했네. @@ See you later. @@ 나중에 봐.
+165 @@ Well, I can see my |snack| from here. @@ 음, 난 여기서 내 |간식|이 보여. @@ Ooh, I can see my house from here. @@ 우와, 여기서 우리 집이 보여. @@  @@
+166 @@ An |egg|, right. @@ |알|이야, 맞아. @@ And what's in the nest? @@ 그러면 둥지 안에는 뭐가 있을까? @@ How exciting! @@ 정말 신나는걸!
+168 @@ Now, how many cups of |flour| do we need? @@ 자, |밀가루|는 몇 컵이 필요할까? @@  @@  @@ Three, right. @@ 세 컵, 맞아.
+186 @@ A baby elephant, a |basket|, and the Mystery Mouseketool. @@ 아기 코끼리, |바구니|, / 그리고 미스터리 마우스케툴. @@  @@  @@ That's a surprise tool that can help us later. @@ 그건 깜짝 도구야 / 나중에 우리를 도와줄 수 있는.
+194 @@ And today I'm going to pick it and make myself a great big |pot| of delicious onion soup. @@ 그리고 오늘 난 그걸 뽑아서 / 만들어 먹을 거야 / 맛있는 양파 수프를 아주 큰 |냄비| 가득. @@ Boy, that's some onion you got. @@ 와, 정말 대단한 양파네요. @@ That sounds lovely, Willie. @@ 정말 멋진 생각이네요, 윌리.
+197 @@ I've got a great big |tray| of cookies. @@ 나한테 있어 / 쿠키가 담긴 아주 큰 |쟁반|이. @@ You betcha. @@ 물론이지. @@ Would you like more cookies? @@ 쿠키 더 먹을래?
+198 @@ Well, if you help me find my cookie |jar|, that'll be good practice for finding Donald. @@ 음, 네가 내 쿠키 |단지| 찾는 걸 도와주면 / 좋은 연습이 될 거야 / 도널드를 찾는 데. @@ You're playing hide-and-seek again? @@ 또 숨바꼭질하고 있는 거야? @@ Great idea, Minnie. @@ 좋은 생각이야, 미니.
+207 @@ Let's look at the |recipe| for the cake. @@ 케이크 |요리법|을 보자. @@  @@  @@ How many eggs do we need? @@ 달걀은 몇 개가 필요할까?
+211 @@ She's at the fountain in the flower |garden|. @@ 미니는 분수 옆에 있어 / 꽃 |정원|의. @@ Is that Minnie? It sure is. @@ 저게 미니일까? / 맞아. @@ And look, Daisy and Pluto are there with her, too. @@ 그리고 봐, / 데이지와 플루토도 미니와 함께 있어.
+213 @@ The |yard| is a mess. @@ |마당|이 엉망이야. @@ There's leaves everywhere. @@ 온통 나뭇잎이야. @@ Hi, Wendy. @@ 안녕, 웬디.
+215 @@ A bar of |soap|, a colorful box of crayons, building blocks, and the Mystery Mouseketool. @@ |비누| 한 개, / 알록달록한 크레용 한 상자, / 블록, / 그리고 미스터리 마우스케툴. @@  @@  @@  @@
+216 @@ Bella's paw prints, they start here by her |towel|. @@ 벨라의 발자국, / 여기서 시작돼 / 벨라의 |수건| 옆에서. @@ Oh no, Bella's gone. @@ 아, 안 돼, / 벨라가 없어졌어. @@ Do you see where the paw prints go? @@ 발자국이 어디로 가는지 보이니?
+217 @@ On the count of three, let's pull back the |curtain|. @@ 셋을 세면 / |커튼|을 젖히자. @@ Maybe it's Donald. @@ 어쩌면 도널드일지도 몰라. @@ Ready? One, two, three. @@ 준비됐니? / 하나, 둘, 셋.
+218 @@ Collect the laughter of the magic |mirror|. @@ 모아라 / 마법 |거울|의 웃음소리를. @@ Collect a peacock feather. @@ 모아라 / 공작 깃털 하나를. @@ Collect the clippings of a dragon's claw. @@ 모아라 / 용의 발톱 조각을.
+220 @@ Forgot to open the |gate|. @@ |문| 여는 걸 깜빡했네. @@ Hey, can I play catch, too? @@ 얘들아, 나도 공 받기 놀이 해도 돼? @@ Here, catch. @@ 자, 받아.
+222 @@ Sounds like somebody's on the |roof|. @@ 누가 |지붕| 위에 있는 것 같아. @@ And what was that? @@ 그런데 저게 무슨 소리지? @@ Gosh, maybe it's Santa Claus. @@ 어머, 어쩌면 산타클로스일지도 몰라.
+228 @@ Aw, Goofy. What can we |feed| Baby Red Bird? @@ 에이, 구피. / 아기 빨간 새에게 뭘 |먹일| 수 있을까? @@  @@  @@ Blueberries, right. @@ 블루베리, 맞아.
+231 @@ I found this old book of magic on Funny's |shelf| with a fun disappearing trick. @@ 난 이 오래된 마법책을 찾았어 / 퍼니의 |선반|에서 / 재미있는 사라지기 마술이 실린. @@ Uh, thanks, Daisy. @@ 어, 고마워, 데이지. @@ It says wave wand. @@ 지팡이를 흔들라고 쓰여 있어.
+232 @@ Legend has it, when socks are lost, they go through a hole in the sock |drawer| to the land of the lost socks on Adventure Sea Islands. @@ 전설에 따르면 / 양말은 없어지면 / 양말 |서랍|의 구멍을 통해 가 / 어드벤처 시 아일랜드에 있는 잃어버린 양말의 나라로. @@ That's swell. @@ 그거 멋지네. @@ Well, what are we waiting for? @@ 그럼, 뭘 기다리고 있는 거야?
+243 @@ It's not safe to |drive| when you can't see the road. @@ |운전하는| 건 안전하지 않아 / 길이 보이지 않을 때. @@ Make that a lot of rain. @@ 아니, 비가 아주 많이 오겠는걸. @@ Oh, we'd better pull over. @@ 아, 차를 세우는 게 좋겠어.
+245 @@ |Seat|'s taken. @@ |자리| 있어요. @@ Thank you, genie. @@ 고마워요, 지니. @@ Excuse me. @@ 실례합니다.
+246 @@ If you stay on the |road| to Shire Haven, your dragon quest will begin. @@ 샤이어 헤이븐으로 가는 |길|을 따라가면 / 너희의 용 찾기 모험이 시작될 거야. @@ Now, gang, Majestica is a big kingdom. @@ 자, 얘들아, / 마제스티카는 큰 왕국이야. @@ Have fun exploring. @@ 즐겁게 탐험하렴.
+248 @@ The |bicycle|. @@ |자전거|야. @@ But what can we ride to follow the tire tracks? @@ 하지만 뭘 타고 / 바퀴 자국을 따라갈 수 있을까? @@ But one of its wheels has fallen off. @@ 하지만 바퀴 하나가 빠져 버렸어.
+251 @@ Come on, let's |cross| the bridge. @@ 자, 다리를 |건너자|. @@ All right, we made it to Trick-or-Treat Tower. @@ 좋아, 우리는 트릭 오어 트리트 타워에 도착했어. @@ Oh, those silly frogs are getting in the way. @@ 아, 저 장난꾸러기 개구리들이 길을 막고 있어.
+256 @@ Welcome to Funport |Station|. @@ 펀포트 |역|에 온 걸 환영해. @@  @@  @@  @@
+257 @@ We're going to need a Mouseketool to help us put the |wheel| back on. @@ 우리는 마우스케툴이 필요할 거야 / |바퀴|를 다시 끼우는 걸 도와줄. @@ But one of its wheels has fallen off. @@ 하지만 바퀴 하나가 빠져 버렸어. @@  @@
+259 @@ Even if it was an |accident|. @@ 비록 그게 |사고|였다고 해도. @@ Oh, she's going to be upset when I tell her. @@ 아, 미니는 속상해할 거야 / 내가 말하면. @@ Hey, Mickey. @@ 야, 미키.
+269 @@ I'm not tall enough to |get on| my unicorn. @@ 난 키가 충분히 크지 않아 / 내 유니콘에 |올라타기|에는. @@ Not well. @@ 별로 안 좋아. @@ Could you please give me a boost? @@ 나 좀 올려 줄 수 있니?
+271 @@ Ooh, a |glue| stick. That's always useful. @@ 우와, |풀|이네. / 그건 언제나 쓸모 있지. @@ A battery. We'll get a charge out of that. @@ 건전지야. / 그걸로 신나는 일이 생기겠는걸. @@ Oh, and of course, the Mystery Mouseketool. @@ 아, 그리고 물론 / 미스터리 마우스케툴.
+272 @@ Ooh, safety |scissors|. @@ 우와, 안전 |가위|네. @@  @@  @@ My handy fishing rod. @@ 내 편리한 낚싯대.
+275 @@ Behind the |chair|. @@ |의자| 뒤에. @@ You see a sheep? Where? @@ 양이 보여? / 어디에? @@ There it is. You found it. @@ 저기 있네. / 네가 찾았어.
+279 @@ Let's check my |calendar|. @@ 내 |달력|을 확인해 보자. @@ Are you sure today is the first day of fall? @@ 오늘이 가을의 첫날인 게 확실해? @@ Yes, it is time for fall. @@ 그래, 가을이 올 때가 맞아.
+284 @@ Wow, it's a |letter| from the land of myth. @@ 와, 신화의 나라에서 온 |편지|야. @@ What is that? @@ 그게 뭐야? @@ They write on stone tablets there instead of paper. @@ 거기서는 돌판에 글을 써 / 종이 대신.
+288 @@ Incoming video |message|. @@ 영상 |메시지|가 들어오고 있어. @@ The only space aliens I know are from TV and movies. @@ 내가 아는 외계인은 / TV와 영화에 나오는 것뿐이야. @@ I think it's from the space aliens. @@ 외계인들이 보낸 것 같아.
+361 @@ Well, genies live in special |bottles|. @@ 음, 지니는 특별한 |병| 안에 살아. @@ Where do I find a genie? @@ 지니는 어디서 찾을 수 있어? @@ You rub the bottle and a genie pops out. @@ 병을 문지르면 / 지니가 튀어나와.
+373 @@ Nothing like |fresh| pie to brighten my day. @@ 갓 만든 |신선한| 파이만 한 게 없지 / 내 하루를 밝게 해 주는 데는. @@ Just my way of saying thank you for what you're doing for us today. @@ 그저 감사의 표시예요 / 오늘 우리를 위해 해 주시는 일에 대한. @@ Hey, maybe the troll's hungry. @@ 얘들아, 어쩌면 트롤이 배고픈 걸지도 몰라.
+376 @@ How about this |cart|? @@ 이 |수레|는 어때? @@ We've got to get her out of there. @@ 우리가 그 애를 거기서 꺼내야 해. @@ This looks like the fastest way in. @@ 이게 가장 빨리 들어가는 방법 같아.
+386 @@ Donald, I'll hand you the balloons and you put them in a |pile|, okay? @@ 도널드, 내가 풍선을 건네줄 테니 / 네가 한 |무더기|로 쌓아 줘, 알겠지? @@ Thanks, Daisy. @@ 고마워, 데이지. @@ Okay. @@ 알았어.
+391 @@ I need to |clean| my moat. @@ 내 해자를 |청소해야| 해. @@ How embarrassing. @@ 정말 창피하네. @@ Well, I think you look dandy. @@ 음, 내 눈엔 멋져 보이는걸.
+394 @@ And keep your eyes |open| for a dragon. @@ 그리고 눈을 크게 |뜨고| / 용을 찾아보렴. @@ Have fun exploring. @@ 즐겁게 탐험하렴. @@ I'll be here cleaning my moat if you need me. @@ 난 여기서 해자를 청소하고 있을게 / 내가 필요하면.
+395 @@ We need something really |heavy| to weigh us down. @@ 우리는 정말 |무거운| 것이 필요해 / 우리를 아래로 내려 줄. @@  @@  @@ Is the rope ladder really heavy? @@ 줄사다리는 정말 무거울까?
+396 @@ Now we've got directions to that treasure chest |full| of loot. @@ 이제 우리는 길을 알아냈어 / 보물이 |가득 찬| 그 보물 상자로 가는. @@ Following you was a good idea. @@ 널 따라온 건 좋은 생각이었어. @@  @@
+398 @@ Oh, it's very |dark| in there. @@ 아, 그 안은 아주 |어두워|. @@ Let's go take a peek. @@ 가서 살짝 들여다보자. @@ Well, that's no good. @@ 음, 그러면 안 되는데.
+400 @@ Oh boy, we pumped up a nice |round| tire. @@ 와, 우리가 바람을 넣었어 / 멋지고 |둥근| 타이어에. @@ You betcha, that's a circle. @@ 물론이지, 그건 원이야. @@ Flower garden, here we come. @@ 꽃 정원아, 우리가 간다.
+404 @@ Oh, the box is |empty|. @@ 아, 상자가 |비었어|. @@ Uh-oh, I think Mr. Pettibone's getting hungry. @@ 이런, 페티본 씨가 배고파지는 것 같아. @@ All the big red gooey fish must have fallen out on the way here. @@ 크고 빨갛고 끈적한 물고기가 전부 / 떨어진 게 틀림없어 / 여기 오는 길에.
+413 @@ A |square|, right. @@ |정사각형|이야, 맞아. @@ What shape bush is it hiding behind? @@ 어떤 모양의 덤불 뒤에 숨어 있을까? @@ Yeah, there it is. @@ 그래, 저기 있네.
+414 @@ A |triangle|, right. @@ |삼각형|이야, 맞아. @@ What shape is the third sheep hiding behind? @@ 세 번째 양은 어떤 모양 뒤에 숨어 있을까? @@ Good going, everybody. @@ 잘했어, 모두.
+422 @@ Speaking of dogs, |look|, it's Pluto, and he's sniffing something. @@ 개 이야기가 나와서 말인데, / |봐|, 플루토야, / 뭔가 냄새를 맡고 있어. @@  @@  @@ Gee, I wonder what it could be. @@ 이런, 그게 뭘까 궁금하네.
+423 @@ Now let's |listen|. @@ 이제 |들어| 보자. @@ Let's all call to baby sheep. @@ 우리 모두 아기 양을 불러 보자. @@ Where's the sound coming from? @@ 소리가 어디서 나는 걸까?
+424 @@ Yeah, but the flowers do |smell| nicer than my barn. @@ 그래, 하지만 꽃은 확실히 더 좋은 |냄새가 나| / 내 헛간보다. @@ Well, it's no cornfield on harvest day. @@ 음, 수확하는 날의 옥수수밭만은 못하지만. @@  @@
+425 @@ We need something |loud| to warn the animals that we're coming. @@ 우리는 |소리가 큰| 것이 필요해 / 동물들에게 알려 줄 / 우리가 가고 있다고. @@ Hey, what's your big idea? @@ 이봐, 무슨 생각이야? @@ Why don't we check our Mouseketools? @@ 우리 마우스케툴을 확인해 보는 건 어때?
+427 @@ Well, I think he's going to need some of your famous minestrone soup to |feel| better. @@ 음, 구피에게는 필요할 것 같아 / 네가 잘 만드는 미네스트로네 수프가 / 몸이 나아졌다고 |느끼려면|. @@ He went camping and caught a cold. @@ 구피는 캠핑을 갔다가 / 감기에 걸렸어. @@ Oh, that's what I was thinking. @@ 아, 나도 그 생각을 하고 있었어.
+430 @@ Do you see what made that |noise|? @@ 저 |소리|를 낸 게 뭔지 보이니? @@ Santa! And I'm not ready yet. @@ 산타다! / 그런데 난 아직 준비가 안 됐어. @@ You do? Where? @@ 보여? / 어디에?
+435 @@ |Touch| the diamond on the door. @@ 문에 있는 다이아몬드를 |만져라|. @@ Hop ten paces across the floor. @@ 바닥을 가로질러 / 열 걸음 깡충깡충 뛰어라. @@ We're going to have to hop, everybody. @@ 우리 깡충깡충 뛰어야겠어, 모두.
+442 @@ Everybody |whisper|, "Oh, Toodles." @@ 모두 |속삭여| 봐, / "오, 투들스." @@ Maybe we can help him out with a Mouseketool. @@ 어쩌면 우리가 마우스케툴로 도널드를 도울 수 있을 거야. @@  @@
+446 @@ Um, does anybody |notice| something different about Funny today? @@ 음, 누구 |알아챈| 사람 있어 / 오늘 퍼니가 뭔가 다르다는 걸? @@  @@  @@ I sure do. @@ 난 확실히 알겠어.
+447 @@ |Observe|. @@ 잘 |지켜봐|. @@ Teddy, may I borrow your ball? @@ 테디, 네 공 좀 빌려도 될까? @@ Get up on your tippy toes, spin three times, and yell, "Quackers away!" @@ 발끝으로 서서 / 세 번 돈 다음 / "꽥꽥 날아가라!" 하고 외치는 거야.
+448 @@ You just have to |discover| what it is. @@ 너희는 그게 뭔지 |알아내기만| 하면 돼. @@ As garden fairies, you each have a magical talent. @@ 정원 요정으로서 / 너희는 저마다 마법 재능이 있어. @@ Cool. @@ 멋지다.
+450 @@ But it helps if you |focus on| what's important. @@ 하지만 도움이 돼 / 중요한 것에 |집중하면|. @@ It's perfectly normal to feel that way. @@ 그렇게 느끼는 건 아주 자연스러운 거야. @@ See? @@ 알겠지?

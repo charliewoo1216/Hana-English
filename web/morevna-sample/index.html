@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fffafc">
+<title>하나 워드랩 | Morevna 샘플</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fffafc;color:#142443;font-family:system-ui,-apple-system,'Noto Sans KR',sans-serif;line-height:1.55}.frame{max-width:680px;margin:0 auto;padding:20px 14px 32px}.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 5px 13px}.brand{font-size:.9rem;letter-spacing:.09em;font-weight:850;color:#425987}.bar a{font-size:.9rem}a{color:#294875;text-underline-offset:.2em}.card{background:#fff;border:1px solid #e6e8f0;box-shadow:0 12px 32px #33205010;border-radius:22px;padding:clamp(14px,4vw,26px)}h1,h2,p{margin:0}.eyebrow{font-size:.9rem;font-weight:800;color:#425987}.title{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:.65rem}h1{font-size:clamp(2.2rem,7vw,3rem);line-height:1.18}.ipa{color:#4a5a7b;font-size:1rem;font-weight:650}.meaning{color:#354d70;font-size:1.2rem;font-weight:850;margin:.22rem 0 .9rem}video{display:block;width:100%;aspect-ratio:16/9;background:#10131d;border-radius:14px}.controls{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0}.controls button{min-height:44px;border:1px solid #dce4f5;border-radius:10px;background:#edf2ff;color:#223b6a;padding:7px 14px;font:inherit;font-weight:750;cursor:pointer}.d{border:1px solid #e4e9f5;background:#f5f7ff;border-radius:14px;padding:14px}.d h2{font-size:.9rem;color:#425987;margin-bottom:5px}.d p{font-size:1.1rem;font-weight:650}.d p+p{margin-top:5px}.d mark{color:#a72332;background:none;font-weight:850}.context{font-size:.95rem;margin-top:12px}.credits{font-size:.88rem;color:#31415e;border-top:1px solid #e6e8f0;margin-top:16px;padding-top:12px}.credits p+p{margin-top:5px}button:focus-visible,a:focus-visible,video:focus-visible{outline:3px solid #6886cf;outline-offset:3px}
+</style>
+</head>
+<body><main class="frame">
+<header class="bar"><p class="brand">하나 워드랩 · HANA WORD LAB</p><a href="../?book=high-basic">단어 카드로</a></header>
+<article class="card" aria-label="Morevna 영상 학습 샘플">
+<p class="eyebrow">고등 베이직 형식 · 보너스 영상 샘플</p>
+<div class="title"><h1 lang="en">toolbox</h1><span class="ipa" aria-label="미국식 발음기호">/ˈtuːlˌbɑːks/</span></div>
+<p class="meaning">공구함</p>
+<video id="player" controls playsinline preload="metadata" poster="toolbox.jpg" aria-label="Morevna 영어 대사 장면"><source src="toolbox.mp4" type="video/mp4"><track kind="subtitles" label="영어·한국어" src="bilingual.vtt" srclang="ko"></video>
+<div class="controls"><button id="replay" type="button">이 문장 다시 듣기</button></div>
+<section class="d" aria-label="영상 속 표현과 직독직해"><h2>영상 속 표현</h2><p lang="en">Why did you drop my favorite <mark>toolbox</mark> on him?</p><p>왜 내가 아끼는 <mark>공구함</mark>을 / 그 사람 위로 떨어뜨렸어?</p></section>
+<p class="context"><strong>장면:</strong> 이반이 마리야에게 자기가 아끼는 공구함을 왜 상대에게 떨어뜨렸는지 묻는 장면이에요.</p>
+<footer class="credits"><p><strong>출처:</strong> Morevna Project, Konstantin Dmitriev · <a href="https://morevnaproject.org/anime/episode-3/">Morevna Episode 3 · Underground</a>, 영어판 02:02–02:05.</p><p>편집: 구간 발췌 및 영어·한국어 자막. 영상·자막은 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>로 표시했습니다. <a href="https://commons.wikimedia.org/wiki/File:Morevna_Episode_3.0.2_(English).webm#Music">원본·음악 크레딧</a> · <a href="https://commons.wikimedia.org/wiki/TimedText:Morevna_Episode_3.0.2_(English).webm.en.srt">영어 자막 출처</a>.</p><p><a href="toolbox.mp4" download>클립 받기</a> · <a href="bilingual.vtt" download>자막 받기</a></p></footer>
+</article></main><script>
+const v=document.getElementById('player');document.getElementById('replay').addEventListener('click',()=>{v.currentTime=0;v.play().catch(()=>{});});
+</script></body></html>

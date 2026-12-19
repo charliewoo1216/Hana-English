@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" aria-label="1일부터 30일까지 있는 달력" dominant-baseline="central" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14.50" font-weight="700">
+<defs><mask id="occluded"><rect width="480" height="480" fill="white"/><path fill="black" d="M 292,239 L 310,232 L 317,237 L 304,253 L 316,254 L 316,268 L 297,288 L 279,322 L 238,338 L 233,322 L 260,289 L 274,268 Z M 345,293 Q 379,253 430,265 L 478,291 L 478,365 L 332,365 Z"/></mask></defs><g mask="url(#occluded)">
+<text x="295.86" y="130.22" fill="#29303b">1</text>
+<text x="329.00" y="130.08" fill="#29303b">2</text>
+<text x="362.14" y="129.95" fill="#29303b">3</text>
+<text x="395.29" y="129.82" fill="#29303b">4</text>
+<text x="428.43" y="129.68" fill="#29303b">5</text>
+<text x="229.57" y="165.50" fill="#aa2637">6</text>
+<text x="262.71" y="165.39" fill="#29303b">7</text>
+<text x="295.86" y="165.29" fill="#29303b">8</text>
+<text x="329.00" y="165.18" fill="#29303b">9</text>
+<text x="362.14" y="165.08" fill="#29303b">10</text>
+<text x="395.29" y="164.97" fill="#29303b">11</text>
+<text x="428.43" y="164.87" fill="#29303b">12</text>
+<text x="229.57" y="200.51" fill="#aa2637">13</text>
+<text x="262.71" y="200.44" fill="#29303b">14</text>
+<text x="295.86" y="200.36" fill="#29303b">15</text>
+<text x="329.00" y="200.28" fill="#29303b">16</text>
+<text x="362.14" y="200.21" fill="#29303b">17</text>
+<text x="395.29" y="200.13" fill="#29303b">18</text>
+<text x="428.43" y="200.05" fill="#29303b">19</text>
+<text x="229.57" y="235.53" fill="#aa2637">20</text>
+<text x="262.71" y="235.48" fill="#29303b">21</text>
+<text x="295.86" y="235.43" fill="#29303b">22</text>
+<text x="329.00" y="235.38" fill="#29303b">23</text>
+<text x="362.14" y="235.34" fill="#29303b">24</text>
+<text x="395.29" y="235.29" fill="#29303b">25</text>
+<text x="428.43" y="235.24" fill="#29303b">26</text>
+<text x="229.57" y="270.54" fill="#aa2637">27</text>
+<text x="262.71" y="270.52" fill="#29303b">28</text>
+<text x="306.00" y="286.00" fill="#29303b">29</text>
+<text x="329.00" y="270.48" fill="#29303b">30</text>
+</g></svg>

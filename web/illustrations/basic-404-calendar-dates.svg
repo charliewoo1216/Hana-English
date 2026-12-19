@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" aria-label="1일부터 30일까지 있는 달력" dominant-baseline="central" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.00" font-weight="700">
+<g>
+<text x="348.86" y="103.90" fill="#29303b">1</text>
+<text x="374.00" y="103.90" fill="#29303b">2</text>
+<text x="399.14" y="103.90" fill="#29303b">3</text>
+<text x="424.29" y="103.90" fill="#29303b">4</text>
+<text x="449.43" y="103.90" fill="#29303b">5</text>
+<text x="298.57" y="132.10" fill="#aa2637">6</text>
+<text x="323.71" y="132.10" fill="#29303b">7</text>
+<text x="348.86" y="132.10" fill="#29303b">8</text>
+<text x="374.00" y="132.10" fill="#29303b">9</text>
+<text x="399.14" y="132.10" fill="#29303b">10</text>
+<text x="424.29" y="132.10" fill="#29303b">11</text>
+<text x="449.43" y="132.10" fill="#29303b">12</text>
+<text x="298.57" y="160.30" fill="#aa2637">13</text>
+<text x="323.71" y="160.30" fill="#29303b">14</text>
+<text x="348.86" y="160.30" fill="#29303b">15</text>
+<text x="374.00" y="160.30" fill="#29303b">16</text>
+<text x="399.14" y="160.30" fill="#29303b">17</text>
+<text x="424.29" y="160.30" fill="#29303b">18</text>
+<text x="449.43" y="160.30" fill="#29303b">19</text>
+<text x="298.57" y="188.50" fill="#aa2637">20</text>
+<text x="323.71" y="188.50" fill="#29303b">21</text>
+<text x="348.86" y="188.50" fill="#29303b">22</text>
+<text x="374.00" y="188.50" fill="#29303b">23</text>
+<text x="399.14" y="188.50" fill="#29303b">24</text>
+<text x="424.29" y="188.50" fill="#29303b">25</text>
+<text x="449.43" y="188.50" fill="#29303b">26</text>
+<text x="298.57" y="216.70" fill="#aa2637">27</text>
+<text x="323.71" y="216.70" fill="#29303b">28</text>
+<text x="348.86" y="216.70" fill="#29303b">29</text>
+<text x="374.00" y="216.70" fill="#29303b">30</text>
+</g></svg>

@@ -1,0 +1,348 @@
+{
+ "day": 15,
+ "clips": [
+  {
+   "n": 421,
+   "video": "1fGpkbfo3Ns",
+   "start": 2425,
+   "end": 2432,
+   "cue": 2427,
+   "line": "Have you come to |watch| the carnival?",
+   "ko": "카니발을 |보러| 왔니?",
+   "before": [
+    "Hello, Peppa!",
+    "안녕, 페파!"
+   ],
+   "after": [
+    "Yes! I can't wait!",
+    "응! 너무 기대돼!"
+   ],
+   "exEn": "|watch| the carnival",
+   "exKo": "카니발을 |지켜보다|",
+   "context": "카니발을 보러 온 친구들이 서로 인사해요."
+  },
+  {
+   "n": 426,
+   "video": "13kojHv4BV4",
+   "start": 1135,
+   "end": 1143,
+   "cue": 1140,
+   "line": "Maybe it's not so |bad|.",
+   "ko": "어쩌면 그렇게 |나쁘진| 않을 거야.",
+   "before": [
+    "Oh, boy. Uh, why don't I try scooping the snow off?",
+    "아이고. 음, 내가 눈을 퍼내 보면 어떨까?"
+   ],
+   "after": [
+    "Can you, Dad?",
+    "할 수 있어요, 아빠?"
+   ],
+   "exEn": "not so |bad|",
+   "exKo": "그렇게 |나쁘지| 않은",
+   "context": "눈에 덮인 낸시의 그림을 아빠가 살려 보려고 해요."
+  },
+  {
+   "n": 428,
+   "video": "Rlx1yXhMhYo",
+   "start": 4237,
+   "end": 4246,
+   "cue": 4240,
+   "line": "This will be a very |hard| mystery to solve!",
+   "ko": "이건 아주 |어려운| 수수께끼가 되겠네요 / 풀기에!",
+   "before": [
+    "Where everywhere looks the same!",
+    "어디를 봐도 똑같아 보이는 곳에서요!"
+   ],
+   "after": [
+    "Name, please.",
+    "이름을 말씀해 주세요."
+   ],
+   "exEn": "a very |hard| mystery",
+   "exKo": "아주 |어려운| 수수께끼",
+   "context": "넓은 주차장에서 잃어버린 차를 찾아 달라고 하는 장면이에요."
+  },
+  {
+   "n": 429,
+   "video": "NPHMvmQe8kA",
+   "start": 650,
+   "end": 655,
+   "cue": 651,
+   "line": "Come, |scream| with me, family!",
+   "ko": "자, 나랑 같이 |소리 질러요|, 가족 여러분!",
+   "before": [
+    "Now, we can be as loud as we want!",
+    "이제, 우리는 마음껏 시끄럽게 굴어도 돼요!"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|scream| with me",
+   "exKo": "나와 함께 |소리치다|",
+   "context": "조용히 해야 했던 곳에서 밖으로 나와 신나게 소리 지르려 해요."
+  },
+  {
+   "n": 432,
+   "video": "1ZQIqNJPBuE",
+   "start": 471,
+   "end": 479,
+   "cue": 472,
+   "line": "Bunuelos are |sweet| tortillas that are fried and sprinkled with cinnamon!",
+   "ko": "부뉴엘로는 |달콤한| 토르티야야 / 기름에 튀겨서 / 계피를 뿌린!",
+   "before": [
+    "What are bunuelos?",
+    "부뉴엘로가 뭐야?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|sweet| tortillas",
+   "exKo": "|달콤한| 토르티야",
+   "context": "처음 듣는 음식 이름을 묻자 어떤 음식인지 알려 줘요."
+  },
+  {
+   "n": 433,
+   "video": "PNWu3Gct3Ps",
+   "start": 19188,
+   "end": 19196,
+   "cue": 19188,
+   "line": "I was just eating some |sour| candy.",
+   "ko": "난 그냥 |신| 사탕을 먹고 있었어.",
+   "before": [
+    "Me? Nothing. This?",
+    "나? 아무것도 아냐. 이거?"
+   ],
+   "after": [
+    "So my lips were doing that 'cause the candy was so sour.",
+    "그래서 내 입술이 그런 거야 / 사탕이 너무 셔서."
+   ],
+   "exEn": "some |sour| candy",
+   "exKo": "|신| 사탕",
+   "context": "입 모양이 이상하다는 말에 둘러대는 장면이에요."
+  },
+  {
+   "n": 434,
+   "video": "53PtlzrDjGI",
+   "start": 3570,
+   "end": 3580,
+   "cue": 3573,
+   "line": "George has seen some really big, |juicy| blackberries.",
+   "ko": "조지가 정말 크고 |즙이 많은| 블랙베리를 발견했어요.",
+   "before": [
+    "And it's covered in lovely blackberries.",
+    "그리고 맛있는 블랙베리로 뒤덮여 있잖아요."
+   ],
+   "after": [
+    "Ow!",
+    "아야!"
+   ],
+   "exEn": "big, |juicy| blackberries",
+   "exKo": "크고 |즙이 많은| 블랙베리",
+   "context": "블랙베리 덤불에서 열매를 따려는 장면이에요."
+  },
+  {
+   "n": 436,
+   "video": "haBBMpRV1k8",
+   "start": 3592,
+   "end": 3609,
+   "cue": 3594,
+   "line": "The grass slide is too |rough| to go very fast.",
+   "ko": "잔디 미끄럼틀은 너무 |거칠어서| / 아주 빨리 내려갈 수 없어요.",
+   "before": [
+    "Peppa and her friends each take a sack and choose a slide.",
+    "페파와 친구들은 각자 자루를 하나씩 들고 / 미끄럼틀을 골라요."
+   ],
+   "after": [
+    "The fabric slide is even rougher and slower.",
+    "천 미끄럼틀은 훨씬 더 거칠고 더 느려요."
+   ],
+   "exEn": "too |rough|",
+   "exKo": "너무 |거친|",
+   "context": "어느 미끄럼틀이 가장 빠른지 실험해 봐요."
+  },
+  {
+   "n": 437,
+   "video": "53PtlzrDjGI",
+   "start": 6532,
+   "end": 6541,
+   "cue": 6535,
+   "line": "Stack the |soft| blocks to make a wall.",
+   "ko": "|부드러운| 블록을 쌓아서 / 벽을 만드세요.",
+   "before": [
+    "This is the wall-building ride.",
+    "이것은 벽 쌓기 놀이 기구예요."
+   ],
+   "after": [
+    "Hurry up, Mummy!",
+    "서둘러요, 엄마!"
+   ],
+   "exEn": "the |soft| blocks",
+   "exKo": "|부드러운| 블록",
+   "context": "놀이공원에서 블록으로 벽을 쌓는 놀이를 해요."
+  },
+  {
+   "n": 438,
+   "video": "S6vTpKRvm2w",
+   "start": 18345,
+   "end": 18353,
+   "cue": 18345,
+   "line": "When I awoke, I'd completely lost my |sense| of rhythm.",
+   "ko": "깨어나 보니, / 난 리듬 |감각|을 완전히 잃어버렸더군.",
+   "before": [
+    "Fell asleep in a metronome factory.",
+    "메트로놈 공장에서 잠이 들었지."
+   ],
+   "after": [
+    "I've been hanging out here ever since.",
+    "그 뒤로 쭉 여기서 지내고 있어."
+   ],
+   "exEn": "my |sense| of rhythm",
+   "exKo": "나의 리듬 |감각|",
+   "context": "드럼 연주자가 더는 드럼을 치지 않는 이유를 털어놓아요."
+  },
+  {
+   "n": 440,
+   "video": "S6vTpKRvm2w",
+   "start": 27374,
+   "end": 27380,
+   "cue": 27374,
+   "line": "There's no way I'm letting this baby out of my |sight|.",
+   "ko": "절대 안 돼 / 이 소중한 걸 내 |시야|에서 벗어나게 두는 건.",
+   "before": [
+    "No way, Phineas.",
+    "절대 안 돼, 피니어스."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "out of my |sight|",
+   "exKo": "내 |시야| 밖으로",
+   "context": "캔디스가 소중한 CD를 동생들에게 빌려주지 않으려 해요."
+  },
+  {
+   "n": 441,
+   "video": "p7rdqG8ZzK0",
+   "start": 33822,
+   "end": 33828,
+   "cue": 33822,
+   "line": "Stop |staring| at those screens and watch where you're going.",
+   "ko": "그 화면만 |빤히 보지| 말고 / 가는 곳을 잘 봐.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|staring| at those screens",
+   "exKo": "그 화면들을 |빤히 보는|",
+   "context": "화면만 보며 가는 친구에게 앞을 보라고 주의를 줘요."
+  },
+  {
+   "n": 443,
+   "video": "S6vTpKRvm2w",
+   "start": 8790,
+   "end": 8800,
+   "cue": 8790,
+   "line": "We hope you enjoyed your |audio| tour of fossils.",
+   "ko": "즐거우셨기를 바랍니다 / 화석 |음성| 안내 관람이.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "If you'd like to take the tour again, just flip the tape.",
+    "관람을 다시 하고 싶으시면, / 테이프를 뒤집기만 하세요."
+   ],
+   "exEn": "your |audio| tour",
+   "exKo": "|음성| 안내 관람",
+   "context": "박물관 음성 안내 테이프가 끝나는 장면이에요."
+  },
+  {
+   "n": 444,
+   "video": "lBdbttgfmRw",
+   "start": 714,
+   "end": 724,
+   "cue": 714,
+   "line": "And I bet those |flavors| work great together, just like the three of us.",
+   "ko": "그리고 분명 그 |맛|들은 서로 잘 어울릴 거야, / 우리 셋처럼 말이야.",
+   "before": [
+    "Thanks, Aunt May.",
+    "고마워요, 메이 숙모."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "those |flavors|",
+   "exKo": "그 |맛|들",
+   "context": "세 친구가 각자 좋아하는 맛의 아이스크림을 받고 기뻐해요."
+  },
+  {
+   "n": 445,
+   "video": "haBBMpRV1k8",
+   "start": 3601,
+   "end": 3621,
+   "cue": 3607,
+   "line": "But the plastic slide is very |smooth|, so it is very fast.",
+   "ko": "하지만 플라스틱 미끄럼틀은 아주 |매끄러워서|, / 아주 빨라요.",
+   "before": [
+    "The fabric slide is even rougher and slower.",
+    "천 미끄럼틀은 훨씬 더 거칠고 더 느려요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "very |smooth|",
+   "exKo": "아주 |매끄러운|",
+   "context": "미끄럼틀 실험에서 가장 빠른 미끄럼틀을 찾아내요."
+  },
+  {
+   "n": 449,
+   "video": "KGiQM_zjE4s",
+   "start": 4200,
+   "end": 4208,
+   "cue": 4203,
+   "line": "Yeah, that |makes sense|.",
+   "ko": "응, 그거 |말이 되네|.",
+   "before": [
+    "Of course. Kwamis speak all languages.",
+    "물론이지. 콰미는 모든 언어를 할 줄 알아."
+   ],
+   "after": [
+    "You never know who your next holder is going to be.",
+    "다음 주인이 누가 될지 / 절대 알 수 없으니까."
+   ],
+   "exEn": "that |makes sense|",
+   "exKo": "그거 |말이 된다|",
+   "context": "콰미가 중국어도 할 줄 안다는 말에 고개를 끄덕여요."
+  }
+ ],
+ "skipped": [
+  {
+   "n": 431,
+   "word": "bitter",
+   "reason": "쓴맛 뜻 장면 없음. bitter conflict/struggle/end처럼 비유적 쓰임뿐"
+  },
+  {
+   "n": 439,
+   "word": "objective",
+   "reason": "자막에 없음"
+  }
+ ],
+ "notes": [
+  "428 hard: '단단한' 뜻 장면이 마땅치 않아 카드의 다른 뜻 '어려운'으로 쓰인 장면을 고름.",
+  "426 bad: '나쁜' 뜻(not so bad).",
+  "432 sweet: 자막에 BUNUELOS로 적혀 있어 ñ 없이 Bunuelos로 적음(자막 단어와 맞추기 위해).",
+  "438 sense: 명사 '감각'(sense of rhythm).",
+  "440 sight: '시력'이 아니라 '시야/보이는 범위' 뜻(out of my sight).",
+  "444 flavor: 자동 자막 'anme'를 Aunt May로 고침(앞 문장).",
+  "445 smooth: 자동 자막에 'slower and but'으로 and가 한 번 더 들어가 있음. 문장에서는 뺌.",
+  "441 stare: 앞줄 'Sorry, Donald.'는 누가 한 말인지 불확실해 비움.",
+  "445 smooth: 구간이 20초를 넘어 뒤 문장을 뺌"
+ ]
+}

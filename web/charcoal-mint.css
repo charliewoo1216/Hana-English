@@ -1,0 +1,58 @@
+html[data-wl-palette="charcoal-mint"]{--wl-bg:#161e2c;--wl-surface:#1f293a;--wl-soft:#2a394c;--wl-line:#53667c;--wl-text:#f3f7ff;--wl-muted:#cad6e6;--wl-mint:#95e5ca;--wl-ink:#132820;--blue:var(--wl-mint);--line:var(--wl-line);background-color:var(--wl-bg);color:var(--wl-text);color-scheme:dark}
+[data-wl-palette] body{background-color:var(--wl-bg);color:var(--wl-text)}
+[data-wl-palette] :is(header,main,.intro,.bookrow,.bar,.answer,.complete-study-head,.complete-meaning,.complete-verb-forms,.hint,.card-index,.usage,.master,.mast,.footer,.ipa,.ipa-help,.study-target,.pronunciation-message,.clip-meta,.clip-links,.word-title,.quiz-word-title){color:var(--wl-text)}
+[data-wl-palette] :is(.shell,.word-video-card,.clip-lines,.word-search-field,.word-search-results,.bookrow select,#deck,.usage,.variant-pronunciation,.pronunciation-practice){background-color:var(--wl-surface);color:var(--wl-text);border-color:var(--wl-line)}
+[data-wl-palette] :is(.modes button,.word-media-picker button,.secondary,#prev,.remember,.review,.choices button,.quiz-audio,.quiz-clue-toggle,.example-listen){background-color:var(--wl-soft);color:var(--wl-text);border-color:var(--wl-line)}
+[data-wl-palette] :is(.modes button[aria-pressed=true],.word-media-picker button[aria-pressed=true],#next,.mainbtn,.remember[aria-pressed=true],.review[aria-pressed=true]){background-color:var(--wl-mint);color:var(--wl-ink);border-color:var(--wl-mint)}
+[data-wl-palette] :is(.eyebrow,.ted-source-credit,.clip-links a,.line-label,.quiz-clue-icon,.word-search-field button){color:var(--wl-mint)}
+[data-wl-palette] .quiz-clue-toggle{border-color:var(--wl-mint)}
+[data-wl-palette] .word-search-field input{background-color:var(--wl-surface);color:var(--wl-text)}
+[data-wl-palette] .word-search-field input::placeholder{color:var(--wl-muted)}
+[data-wl-palette] .choices button .choice-number{background-color:var(--wl-surface);color:var(--wl-mint)}
+[data-wl-palette] .choices button.good{background-color:#254c3e;color:#b4f9d6;border-color:#7bcd9f}
+[data-wl-palette] .choices button.bad{background-color:#522d3a;color:#ffd4e1;border-color:#e79dac}
+[data-wl-palette] :is(button,select,input,a):focus-visible{outline-color:var(--wl-mint)}
+[data-wl-palette] :is(.ted-transcript-pairs mark,mark.study-target,.clip-lines mark){color:#ff9da9;background-color:transparent}
+/* Sample 05: warm-yellow forward button, mint active mode, charcoal surfaces. */
+[data-wl-palette] #next{background-color:#efca82;color:#172839;border-color:#efca82}
+[data-wl-palette] .eyebrow{color:#efca82}
+[data-wl-palette] :is(.quiz-audio,.example-listen){background-color:#293f46;color:#eefcf8}
+/* Preserve the accent borders, but make all formerly dark study labels white. */
+html[data-wl-palette="charcoal-mint"]{--wl-text:#fff;--wl-muted:#fff;--wl-ink:#fff}
+[data-wl-palette] :is(#card, #card .answer, #card .word-title, #card .quiz-word-title, #card .complete-meaning, #card .complete-verb-forms, #card .usage, #card .hint, #card .ipa, #card .ipa-reading, #card .ipa-help, #card .ted-transcript-pair p, #card .clip-lines details, #card .clip-lines summary, #card .pronunciation-message, #card .clip-meta, .footer, .master, #position, #deckLabel, .word-search-status){color:#fff}
+[data-wl-palette] :is(.bookrow select,#deck,.word-search-field input,.word-search-field button,.word-search-results button,.word-search-results [role=option],.secondary,.example-listen,.modes button,.word-media-picker button,.remember,.review,.choices button,.choices button .choice-number,.quiz-clue-toggle,.quiz-audio,#prev,#next,.mainbtn){color:#fff}
+[data-wl-palette] :is(.modes button[aria-pressed=true],.word-media-picker button[aria-pressed=true],.mainbtn,.remember[aria-pressed=true],.review[aria-pressed=true]){background-color:#276551;color:#fff;border-color:#95e5ca}
+[data-wl-palette] #next{background-color:#71521f;color:#fff;border-color:#efca82}
+[data-wl-palette] .choices button.good{color:#fff;border-color:#7bcd9f}
+[data-wl-palette] .choices button.bad{color:#fff;border-color:#e79dac}
+[data-wl-palette] .ted-transcript-pairs mark,[data-wl-palette] mark.study-target{color:#ff9da9}
+[data-wl-palette] .word-search-field input::placeholder{color:#fff}
+/* Mobile feedback: styles on the nested labels must override their original navy. */
+html[data-wl-palette="charcoal-mint"] :is(.intro h1,.usage [lang="en"],.usage [lang="ko"],header .master strong,header .master span,.basic-progress-mini,.basic-progress-mini strong,.basic-progress-mini span,#mastered,#mastered-bottom,footer,footer summary,footer a){color:#fff}
+html[data-wl-palette="charcoal-mint"] .usage :is(mark,.study-target){color:#ff9da9}
+html[data-wl-palette="charcoal-mint"] #wordSearchSubmit{background:#2a394c;color:#fff;border-color:#95e5ca}
+html[data-wl-palette="charcoal-mint"] #wordSearchSubmit svg{color:#fff}
+html[data-wl-palette="charcoal-mint"] :is(#study,#quiz,.word-media-picker button)[aria-pressed="true"]{background:#276551;color:#fff;border-color:#95e5ca}
+html[data-wl-palette="charcoal-mint"] :is(.modes,.word-media-picker){background-color:#29384b}
+html[data-wl-palette="charcoal-mint"] .wl-palette-picker{color:#fff}
+html[data-wl-palette="charcoal-mint"] .wl-palette-picker button{background:#2a394c;color:#fff;border-color:#53667c}
+html[data-wl-palette="charcoal-mint"] .wl-palette-picker button[aria-pressed=true]{background:#276551;color:#fff;border-color:#95e5ca}
+/* #1: only the circled source text, not other parts of the approved card. */
+html[data-wl-palette="charcoal-mint"] #card [data-charcoal-white-transcript="true"] .clip-lines :is(.line-label,p[lang="en"],p[lang="ko"]){color:#fff}
+html[data-wl-palette="charcoal-mint"] #card [data-charcoal-white-transcript="true"] .clip-lines mark{color:#ff9da9}
+/* Restore contrast in the circled Middle WordLab video learning panel only. */
+html[data-wl-palette="charcoal-mint"] #card .word-video-card--day1 .clip-lines,
+html[data-wl-palette="charcoal-mint"] #card .word-video-card--day1 .clip-lines :is(.line-label,p[lang="en"],p[lang="ko"],.clip-box-note,.clip-box-note strong){color:#fff}
+html[data-wl-palette="charcoal-mint"] #card .word-video-card--day1 .clip-lines mark{color:#ff9da9}
+/* Invert each Middle meaning badge's paired colors for dark mode. */
+html[data-wl-palette="charcoal-mint"] #card .answer[class*="match-word-"] .complete-meaning{background-color:var(--match-ink);color:var(--match-bg)}
+/* Keep normal lettering legible in each original video's text area. */
+html[data-wl-palette="charcoal-mint"] #card .word-video-card :is(.clip-lines .line-label,.clip-lines details p,.clip-caption-help){color:#fff}
+/* Match all video headwords to the existing transcript highlight. */
+html[data-wl-palette="charcoal-mint"] #card .word-video-card .word-title h2[lang="en"]{color:#ff9da9}
+
+/* Middle Proficiency illustration cards: use the word's meaning-badge contrast on all four matching accents. */
+html[data-wl-palette="charcoal-mint"] #card .answer[class*="match-word-"] :is(.word-title h2[lang="en"],.usage .study-target){
+  background-color:var(--match-ink);color:var(--match-bg);
+  border-radius:.28em;padding:.03em .16em;box-decoration-break:clone;-webkit-box-decoration-break:clone;
+}

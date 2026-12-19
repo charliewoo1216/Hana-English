@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" aria-label="1일부터 30일까지 있는 달력" dominant-baseline="central" text-anchor="middle" font-family="system-ui,sans-serif" font-size="7.72" font-weight="700">
+<g>
+<polygon points="333.00,242.00 452.00,249.00 435.00,378.00 307.00,372.00" fill="#f8ebd7" stroke="#b4a38a" stroke-width=".7"/>
+<polyline points="350.00,243.00 325.29,372.86" fill="none" stroke="#b4a38a" stroke-width=".65"/>
+<polyline points="367.00,244.00 343.57,373.71" fill="none" stroke="#b4a38a" stroke-width=".65"/>
+<polyline points="384.00,245.00 361.86,374.57" fill="none" stroke="#b4a38a" stroke-width=".65"/>
+<polyline points="401.00,246.00 380.14,375.43" fill="none" stroke="#b4a38a" stroke-width=".65"/>
+<polyline points="418.00,247.00 398.43,376.29" fill="none" stroke="#b4a38a" stroke-width=".65"/>
+<polyline points="435.00,248.00 416.71,377.14" fill="none" stroke="#b4a38a" stroke-width=".65"/>
+<polyline points="327.80,268.00 448.60,274.80" fill="none" stroke="#b4a38a" stroke-width=".65"/>
+<polyline points="322.60,294.00 445.20,300.60" fill="none" stroke="#b4a38a" stroke-width=".65"/>
+<polyline points="317.40,320.00 441.80,326.40" fill="none" stroke="#b4a38a" stroke-width=".65"/>
+<polyline points="312.20,346.00 438.40,352.20" fill="none" stroke="#b4a38a" stroke-width=".65"/>
+<ellipse cx="416.96" cy="312.62" rx="9" ry="8" fill="none" stroke="#b63835" stroke-width="1.6"/>
+<text x="373.13" y="257.98" fill="#29303b">1</text>
+<text x="390.26" y="258.97" fill="#29303b">2</text>
+<text x="407.40" y="259.95" fill="#29303b">3</text>
+<text x="424.53" y="260.94" fill="#29303b">4</text>
+<text x="441.67" y="261.92" fill="#29303b">5</text>
+<text x="333.79" y="282.00" fill="#aa2637">6</text>
+<text x="351.18" y="282.95" fill="#29303b">7</text>
+<text x="368.57" y="283.91" fill="#29303b">8</text>
+<text x="385.96" y="284.87" fill="#29303b">9</text>
+<text x="403.35" y="285.82" fill="#29303b">10</text>
+<text x="420.75" y="286.78" fill="#29303b">11</text>
+<text x="438.14" y="287.74" fill="#29303b">12</text>
+<text x="328.72" y="307.98" fill="#aa2637">13</text>
+<text x="346.37" y="308.91" fill="#29303b">14</text>
+<text x="364.02" y="309.84" fill="#29303b">15</text>
+<text x="381.66" y="310.77" fill="#29303b">16</text>
+<text x="399.31" y="311.70" fill="#29303b">17</text>
+<text x="416.96" y="312.62" fill="#29303b">18</text>
+<text x="434.61" y="313.55" fill="#29303b">19</text>
+<text x="323.65" y="333.97" fill="#aa2637">20</text>
+<text x="341.55" y="334.87" fill="#29303b">21</text>
+<text x="359.46" y="335.77" fill="#29303b">22</text>
+<text x="377.36" y="336.67" fill="#29303b">23</text>
+<text x="395.27" y="337.57" fill="#29303b">24</text>
+<text x="413.17" y="338.47" fill="#29303b">25</text>
+<text x="431.08" y="339.37" fill="#29303b">26</text>
+<text x="318.58" y="359.96" fill="#aa2637">27</text>
+<text x="336.74" y="360.83" fill="#29303b">28</text>
+<text x="354.90" y="361.70" fill="#29303b">29</text>
+<text x="373.06" y="362.57" fill="#29303b">30</text>
+</g></svg>

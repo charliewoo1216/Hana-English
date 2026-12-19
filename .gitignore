@@ -1,0 +1,11 @@
+/dist/
+
+# Markdown 문서는 커밋/푸시하지 않음
+*.md
+aa.txt
+
+# Worker가 막던 비공개 영상: 공개 저장소에 올리지 않음
+web/approved-basic-updates/
+
+# 기타
+__pycache__/

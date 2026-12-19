@@ -1,0 +1,29 @@
+.middle-scene{height:auto;aspect-ratio:420/260;overflow:hidden;background:#daeafa}
+.middle-scene svg{height:100%;width:100%;display:block}
+.middle-episode{display:flex;justify-content:space-between;gap:.6rem;align-items:center;margin:.55rem 0;color:#2a416d;font-size:.9rem}
+.middle-episode span{font-size:.75rem;font-weight:700;color:#5a6f8e}
+.middle-movie .answer{margin:.7rem 0;padding:.15rem .35rem}
+.middle-movie .answer .complete-meaning{margin:.1rem 0 .4rem}
+.middle-movie.is-playing .person-0{animation:person-breathe 1.25s ease-in-out infinite alternate}
+.middle-movie.is-playing .person-1{animation:person-breathe 1.25s .22s ease-in-out infinite alternate}
+.middle-movie.is-playing [data-story-action=cross] .person-0{animation:person-cross 3.3s ease-in-out infinite}
+.middle-movie.is-playing [data-story-action=jump] .person-1{animation:story-jump .78s ease-out infinite}
+.middle-movie.is-playing [data-story-action=lift] .scene-prop,.middle-movie.is-playing [data-story-action=float] .scene-prop{animation:story-rise 2.4s ease-in-out infinite alternate}
+.middle-movie.is-playing [data-story-action=wave] .person-0,.middle-movie.is-playing [data-story-action=tell] .person-0,.middle-movie.is-playing [data-story-action=point] .person-0{animation:story-wave 1.2s ease-in-out infinite;transform-origin:0 44px}
+.middle-movie.is-playing [data-story-action=share] .scene-prop,.middle-movie.is-playing [data-story-action=carry] .scene-prop{animation:story-share 3s ease-in-out infinite;transform-origin:center}
+.middle-movie.is-playing [data-story-action=fall] .scene-prop,.middle-movie.is-playing [data-story-action=lower] .scene-prop{animation:story-fall 2s ease-in-out infinite alternate}
+.middle-movie.is-playing [data-story-action=vibrate] .scene-prop,.middle-movie.is-playing [data-story-action=interrupt] .scene-prop{animation:story-sway .44s ease-in-out infinite alternate;transform-origin:center}
+.middle-movie.is-playing [data-story-action=hide] .scene-prop,.middle-movie.is-playing [data-story-action=take] .scene-prop,.middle-movie.is-playing [data-story-action=close] .scene-prop{animation:story-hide 2.4s ease-in-out infinite alternate}
+.middle-movie.is-playing [data-story-action=peek] .scene-prop,.middle-movie.is-playing [data-story-action=work] .scene-prop,.middle-movie.is-playing [data-story-action=wait] .scene-prop{animation:story-rise 1.95s ease-in-out infinite alternate}
+.middle-movie.is-playing [data-story-action=sleep] .person-1{animation:story-nap 2s ease-in-out infinite alternate;transform-origin:0 43px}
+@keyframes person-breathe{from{transform:translateY(0)}to{transform:translateY(-4px)}}
+@keyframes person-cross{0%,100%{transform:translateX(0)}65%{transform:translate(134px,-19px)}85%{transform:translate(134px,-19px)}}
+@keyframes story-jump{0%,100%{transform:translateY(0)}45%{transform:translateY(-27px)}}
+@keyframes story-rise{from{transform:translateY(4px)}to{transform:translateY(-18px)}}
+@keyframes story-wave{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(7deg)}}
+@keyframes story-share{0%,100%{transform:translateX(0)}30%{transform:translateX(-45px)}70%{transform:translateX(50px)}}
+@keyframes story-fall{from{transform:translateY(-15px) rotate(-9deg)}to{transform:translateY(14px) rotate(11deg)}}
+@keyframes story-sway{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+@keyframes story-hide{from{opacity:1;transform:translateX(0)}to{opacity:.34;transform:translateX(30px)}}
+@keyframes story-nap{from{transform:rotate(-5deg)}to{transform:rotate(12deg)}}
+@media(prefers-reduced-motion:reduce){.middle-movie.is-playing *{animation:none!important}}

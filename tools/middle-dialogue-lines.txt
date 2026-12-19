@@ -1,0 +1,42 @@
+# Real dialogue lines for middle clips, taken from each video's YouTube English captions and lightly punctuated.
+# Format: n @@ line (|word| marked) @@ koLine (|뜻| marked) @@ beforeEn @@ beforeKo @@ afterEn @@ afterKo   (before/after may be empty)
+2 @@ But don't worry, you didn't do anything |foolish|. @@ 하지만 걱정 마, / 넌 |어리석은| 짓은 아무것도 안 했어. @@ You were a puppet. @@ 넌 꼭두각시였어. @@ Good. @@ 다행이다.
+4 @@ Families need to be |honest| and not keep secrets from each other. @@ 가족은 |솔직해야| 해 / 그리고 서로에게 비밀을 두지 말아야 해. @@ Otherwise, the problem can get worse. @@ 그러지 않으면 / 문제가 더 나빠질 수 있어. @@ So next time something like this happens, just tell the truth right from the start. @@ 그러니 다음에 이런 일이 생기면 / 처음부터 그냥 사실대로 말하렴.
+5 @@ Be |careful|. @@ |조심하세요|. @@  @@  @@ This mud is slippery. @@ 이 진흙은 미끄러워요.
+6 @@ And what's more royal than being |brave|? @@ 그리고 무엇이 더 왕족다울까 / |용감한| 것보다? @@ The fairies say that we should always be royal. @@ 요정 선생님들은 말씀하셔 / 우리가 늘 왕족다워야 한다고. @@ But I'm not brave. @@ 하지만 난 용감하지 않아.
+7 @@ How did you turn out to be so |lazy|? @@ 넌 어쩌다 그렇게 |게을러진| 거니? @@  @@  @@ Who are you taking after? @@ 넌 누굴 닮은 거니?
+8 @@ Stay |calm|, Puffy. @@ |침착해|, 퍼피. @@ Look, it's Uncle Peso. @@ 봐, 페이소 삼촌이야. @@ Captain, use your polar bear strength. @@ 대장님, / 북극곰의 힘을 써요.
+9 @@ How |rude|. @@ 정말 |무례하네|. @@ I'll gather your wood in no time. @@ 제가 금방 땔감을 모아 올게요. @@ Wait, Baileywick. @@ 잠깐만요, 베일리윅.
+10 @@ We have to make sure we have enough time to be |active|. @@ 우리는 꼭 챙겨야 해 / 충분한 시간을 / |몸을 움직일|. @@ But not too long. @@ 하지만 너무 오래는 안 돼. @@ I guess it's time to head home. @@ 아무래도 집에 갈 시간인 것 같아.
+11 @@ Let me just say that seahorses are very good judges of |character|, and I believe the human girl will do what she says, Your Majesty. @@ 한 말씀만 드리자면 / 해마는 |사람 됨됨이|를 아주 잘 알아보는데 / 저는 그 인간 소녀가 말한 대로 하리라 믿습니다, 폐하. @@ Everyone must be given the chance to do the right thing. @@ 누구에게나 기회를 줘야 해요 / 옳은 일을 할. @@ No one asked you, Sven. @@ 아무도 자네에게 묻지 않았네, 스벤.
+12 @@ Hey, I'm |serious|, Sofia. @@ 이봐, 난 |진심이야|, 소피아. @@ You say ridiculous things all the time. @@ 넌 늘 말도 안 되는 소리를 하잖아. @@ If you want to ride those flying fleabags, and I don't know why you would. @@ 네가 그 날아다니는 벼룩투성이들을 타고 싶다면 말이야, / 왜 그러고 싶은지는 모르겠지만.
+13 @@ Maybe you were a little too |strict| with them. @@ 어쩌면 네가 그 애들에게 조금 너무 |엄격했던| 것 같아. @@ Don't even try to blame this on the sapotis. @@ 이걸 사포티 탓으로 돌릴 생각은 하지도 마. @@ Normally, when you're firm with kids, they don't turn into monsters. @@ 보통은 아이들에게 단호하게 대해도 / 괴물로 변하지는 않거든.
+16 @@ Oh, Sabrina is so |selfish|, making me do this project by myself. @@ 아, 사브리나는 정말 |이기적이야| / 나 혼자 이 과제를 하게 만들다니. @@ Maybe some cool cat needs to crash the party. @@ 어쩌면 멋진 고양이가 그 자리에 끼어들어야겠네. @@ My brain hurts. @@ 머리가 아파.
+18 @@ I was wandering by and got |curious| about this here hole, and I just plain fell in. @@ 난 지나가다가 / 여기 이 구멍이 |궁금해져서| / 그냥 그대로 빠져 버렸어. @@ Simple. @@ 간단해. @@ By the way, you might want to watch your step. @@ 그건 그렇고, / 발밑을 조심하는 게 좋을 거야.
+19 @@ But she's always so |cheerful|. @@ 하지만 그 애는 늘 정말 |밝잖아|. @@ You can come back anytime. @@ 넌 언제든 돌아와도 돼. @@ We would have never guessed. @@ 우리는 전혀 짐작도 못 했을 거야.
+20 @@ |Friendly| faces, warm embraces surround us all tonight. @@ |다정한| 얼굴들과 따뜻한 포옹이 / 오늘 밤 우리 모두를 감싸요. @@ Firelight is shining bright while the snow blows cold outside. @@ 벽난로 불빛이 환하게 빛나요 / 밖에는 눈보라가 차갑게 불지만. @@  @@
+21 @@ I know. And the most |modest|. @@ 나도 알아. / 그리고 가장 |겸손하기도| 하지. @@ I told you, my lady. @@ 내가 말했잖아요, 마이 레이디. @@  @@ 
+22 @@ Listen, I'm feline more |generous| than usual today, so cool down and we'll call it quits, okay? @@ 들어 봐, 오늘은 내가 평소보다 더 |너그러운| 기분이니까 / 진정하면 / 이쯤에서 끝내 줄게, 알겠지? @@ It's Stormy Weather. @@ 스토미 웨더라고. @@  @@
+23 @@ Palm Pony is so cute with his golden mane that's so brushable, but he's also super |sensitive|, and anytime Marinette misses aqua pony, Palm Pony gets depressed. @@ 팜 포니는 정말 귀여워 / 빗질하기 좋은 황금빛 갈기가 있어서 / 하지만 아주 |예민하기도| 해서 / 마리네트가 아쿠아 포니 수업을 빠질 때마다 / 팜 포니는 우울해져. @@  @@  @@ I get it, Rose. @@ 알겠어, 로즈.
+24 @@ I'm absolutely |confident| Ladybug and Cat Noir will definitely take back all the Miraculous that Monarch stole. @@ 저는 완전히 |확신해요| / 레이디버그와 캣 누아르가 반드시 되찾을 거라고 / 모나크가 훔친 모든 미라큘러스를. @@  @@  @@ Uh, Hawk Moth? @@ 어, 호크 모스요?
+25 @@ My lady, I told you, think |positive|. @@ 마이 레이디, 내가 말했잖아요, / |긍정적으로| 생각하라고. @@ Wow, looks like you found a solution. @@ 와, 해결책을 찾은 것 같네요. @@ I can't wait to see our new friend in action. @@ 빨리 보고 싶네요 / 우리 새 친구가 활약하는 모습을.
+26 @@ That way, we wouldn't be feeling all these |negative| emotions. @@ 그러면 우리는 느끼지 않을 거예요 / 이 모든 |부정적인| 감정을. @@ People need to follow their dreams and have more hope. @@ 사람들은 자신의 꿈을 따르고 / 더 많은 희망을 가져야 해요. @@ Come with me now, everyone. @@ 이제 저와 함께 가요, 여러분.
+27 @@ And I'm very |optimistic| that the prince will jump on board. @@ 그리고 저는 아주 |낙관하고| 있어요 / 왕자님도 동참하실 거라고. @@ During our world travels, my diplomat parents have helped me convince the leaders of several nations to agree to reduce world pollution. @@ 세계를 여행하는 동안 / 외교관이신 부모님이 도와주셔서 / 여러 나라 지도자들을 설득했어요 / 세계 오염을 줄이는 데 동의하도록. @@ Oh, that's incredible, Lila. @@ 와, 정말 대단하다, 라일라.
+28 @@ It's more |cautious| like this, Trixx. @@ 이렇게 하는 게 더 |신중한| 거야, 트릭스. @@ As if I was not enough to help you protect Paris. @@ 마치 나만으로는 부족하다는 것처럼요 / 당신이 파리를 지키는 걸 돕기에. @@ Wait, I can't be Ladybug. @@ 잠깐, 난 레이디버그가 될 수 없어.
+29 @@ You can |make fun of| me all you want, Hugo, but not my sister. @@ 나는 얼마든지 |놀려도| 돼, 휴고, / 하지만 내 동생은 안 돼. @@ Guess flying derby isn't a princess thing after all. @@ 역시 플라잉 더비는 공주가 할 일이 아닌가 보네. @@ If you're not going to give up, I won't either. @@ 네가 포기하지 않는다면 / 나도 포기하지 않을게.
+30 @@ Once trolls are in a grumpy mood, they can be really tough to |cheer up|. @@ 트롤은 한번 기분이 나빠지면 / 정말 어려울 수 있어요 / |기운을 북돋아 주기가|. @@ Not an easy task. @@ 쉬운 일이 아니에요. @@ I think we can just talk to him. @@ 그냥 그와 이야기해 보면 될 것 같아.
+31 @@ You're just so |cute| and cuddly. @@ 넌 정말 너무 |귀엽고| 꼭 안아 주고 싶어. @@ Oh, sorry. @@ 아, 미안해. @@ I couldn't help it. @@ 참을 수가 없었어.
+32 @@ |Pretty| trophy. @@ |예쁜| 트로피네. @@ She learned it all from me. @@ 그 애는 전부 나한테 배웠어. @@ Can I hold it? @@ 내가 들어 봐도 돼?
+33 @@ Wow, what a |beautiful| horse. @@ 와, 정말 |아름다운| 말이다. @@ Of course you do. @@ 물론 그렇겠지. @@ Oh, not him. @@ 아, 그 말이 아니야.
+34 @@ Let me out, you |ugly| sea monster. @@ 날 내보내 줘, / 이 |못생긴| 바다 괴물아. @@ One way or another, we'll get her back. @@ 어떻게 해서든 / 우리가 그 애를 되찾을 거야. @@ Not until I get your comb, and let's not get personal. @@ 네 빗을 손에 넣기 전에는 안 돼, / 그리고 인신공격은 하지 말자.
+36 @@ Welcome, my |young| apprentice. @@ 어서 오너라, / 나의 |어린| 제자야. @@  @@  @@ I'm ready for my first lesson. @@ 첫 수업을 받을 준비가 됐어요.
+37 @@ There was no frog, but a very, very |handsome| young man lying beside her. @@ 개구리는 없었고 / 아주아주 |잘생긴| 젊은 남자가 / 그녀 곁에 누워 있었어요. @@ She woke up the next morning expecting the frog to have gone as usual. @@ 그녀는 다음 날 아침 깨어났어요 / 개구리가 평소처럼 가 버렸으리라 생각하면서. @@ Who are you, and what are you doing on my bed? @@ 당신은 누구죠, / 그리고 내 침대에서 뭘 하는 거죠?
+39 @@ Hey, easy on the |beard|. @@ 이봐, |수염| 좀 살살 다뤄. @@ And I bet this is totally fake. @@ 그리고 이건 분명 완전히 가짜일 거야. @@ No way you're the real Santa Claus. @@ 당신이 진짜 산타클로스일 리가 없어.
+40 @@ Aw, you are |lovely|. @@ 아, 너희 정말 |사랑스럽구나|. @@ You can pick them up and stroke them if you like. @@ 들어 올려서 쓰다듬어도 돼요 / 원한다면. @@ Adorable, aren't they? @@ 정말 귀엽죠, 그렇죠?
+41 @@ Just a nice, |neat| art project. @@ 그저 멋지고 |깔끔한| 미술 활동이지. @@ No sweaty, messy sports here. @@ 여기엔 땀나고 지저분한 운동은 없어. @@  @@
+42 @@ It won't be |plain| after Amber and I decorate it. @@ |평범하지| 않게 될 거야 / 앰버와 내가 꾸미고 나면. @@ Looks like a plain old coach to me. @@ 내 눈엔 그냥 평범하고 낡은 마차로 보이는데. @@ Why would you do that? @@ 왜 그렇게 하려는 거야?
+45 @@ I need to get |fit| and healthy, but I haven't got the time. @@ 나는 |몸을 탄탄하게| 만들고 건강해져야 하는데 / 시간이 없어요. @@ Oh, I wish I could be more like you, Nigel. @@ 아, 나도 너처럼 될 수 있으면 좋겠다, 나이절. @@ Why don't you go jogging? @@ 조깅을 해 보는 건 어때요?
+49 @@ She has short |curly| hair. @@ 그 애는 짧은 |곱슬|머리예요. @@ What does she look like? @@ 그 애는 어떻게 생겼나요? @@ What is she wearing? @@ 무슨 옷을 입고 있나요?
+53 @@ Very |charming|. @@ 아주 |멋지네요|. @@ It's like a picnic in the country. @@ 마치 시골로 소풍 온 것 같아요. @@ I'm so glad to hear that. @@ 그렇게 말씀해 주시니 정말 기뻐요.
+54 @@ I am, but my |mustache| is still in there. @@ 난 괜찮아, / 하지만 내 |콧수염|이 아직 저 안에 있어. @@ You're okay. @@ 무사하시네요. @@ We're not giving up yet, Rocky. @@ 우린 아직 포기하지 않아, 로키.
+59 @@ Madame Gazelle, I don't know what I want to be when I |grow up|. @@ 가젤 선생님, / 저는 모르겠어요 / 뭐가 되고 싶은지 / |커서|. @@  @@  @@ Don't worry, Peppa. You have plenty of time to think about it. @@ 걱정 마라, 페파. / 생각할 시간은 충분히 있단다.

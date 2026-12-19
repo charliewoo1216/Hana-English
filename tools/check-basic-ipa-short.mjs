@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
+const js=readFileSync('web/index.html','utf8');
+const part=js.slice(js.indexOf('const ipaReading='),js.indexOf('function wordTitle('));
+const f=vm.runInNewContext(part+';phonetics',{esc:String,basicUSIPA:['ˈfæməli']});
+const out=f({basic:true,n:1});
+assert.match(out,/\/ˈfæməli\//u);
+const pairs=[...out.matchAll(/<b>([^<]+)<\/b><span aria-hidden="true"> → <\/span>([^<]+)<\/span>/gu)].map(m=>[m[1],m[2]]);
+assert.deepEqual(pairs,[['f','ㅍ'],['æ','애'],['m','ㅁ'],['ə','어'],['l','ㄹ'],['i','이']]);
+assert.doesNotMatch(out,/혀끝|입술|주강세|약한 어/u);
+console.log('PASS: family shows six brief phonetic pairs; IPA and its stress mark remain.');
+const middle=f({middle:true,n:34,ipa:'ˈʌɡli'});
+assert.doesNotMatch(middle,/주강세|혀끝/);
+const middlePairs=[...middle.matchAll(/<b>([^<]+)<\/b><span aria-hidden="true"> → <\/span>([^<]+)<\/span>/gu)].map(m=>[m[1],m[2]]);
+assert.deepEqual(middlePairs,[['ʌ','어'],['ɡ','ㄱ'],['l','ㄹ'],['i','이']]);
+assert.match(middle,/ipa-pair match-sound-/);
+console.log('PASS: the pictured middle-proficiency card keeps its four color-matched sound hints.');

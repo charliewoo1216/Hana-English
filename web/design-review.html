@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>워드랩 실제 화면 디자인 비교</title>
+<style>
+*{box-sizing:border-box}html{font:16px system-ui,sans-serif;background:#efedf4;color:#25223a}body{margin:0}main{width:min(1360px,100%);margin:auto;padding:30px clamp(14px,3vw,34px) 60px}header{background:#fff;border-radius:22px;padding:22px 24px;margin-bottom:18px}.brand{font-size:.81rem;letter-spacing:.1em;font-weight:800;color:#594695;margin:0}h1{font-size:clamp(1.65rem,4.5vw,2.65rem);margin:.36rem 0}.explain{line-height:1.6;margin:0;color:#4f4964}.themes{display:grid;gap:14px}.theme{background:var(--bg);border:1px solid var(--edge);border-radius:20px;padding:15px 17px;color:var(--ink)}.top{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}h2,h3{margin:0}.top h2{font-size:1.25rem}.top p{margin:7px 0 0;font-size:.88rem}.top button,a.open{cursor:pointer;font:inherit;background:var(--accent);color:var(--on);border:0;padding:10px 14px;border-radius:12px;font-weight:730;min-height:44px;display:inline-flex;align-items:center;text-decoration:none}.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}.links a{color:var(--ink);padding:9px 12px;border-radius:12px;border:1px solid var(--edge);font-weight:700;min-height:44px;display:inline-flex;align-items:center;text-decoration:none}.links a:hover{text-decoration:underline}.frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:15px}.pane{background:#fff;color:#25223a;border:1px solid #d3cee4;border-radius:13px;overflow:hidden;min-width:0}.pane-title{padding:8px 9px;display:flex;gap:7px;justify-content:space-between;align-items:center;background:#f3f1fa}.pane-title strong,.pane-title a{font-size:.83rem}.pane-title a{color:#473787}.pane iframe{border:0;width:100%;height:725px;display:block}.current{margin-top:18px;color:#4f4964}.current a{color:#473787}button:focus-visible,a:focus-visible{outline:3px solid #875dce;outline-offset:3px}
+@media(max-width:850px){.frames{grid-template-columns:minmax(0,1fr)}.pane{max-width:580px;width:100%;margin-inline:auto}.pane iframe{height:650px}}
+</style></head>
+<body><main><header><p class="brand">HANA WORD LAB · 디자인 비교</p><h1>여섯 디자인, 세 가지 실제 화면</h1><p class="explain">그림 카드, 뜻 맞히기, 영상을 직접 눌러 보실 수 있습니다. 그림 카드에서 녹음하려면 ‘새 창’으로 열고 마이크를 허용하세요. 기존 워드랩의 기본 디자인은 바뀌지 않습니다.</p></header>
+<div class="themes" id="themes"></div><p class="current"><a href="./?book=complete&amp;day=20&amp;word=572&amp;review=day20">현재 워드랩 디자인 보기 ↗</a></p></main>
+<script>
+(() => {
+const mintOnly=new URLSearchParams(location.search).get('design')==='m';
+const list=mintOnly?[[
+  'm','차콜·민트','현재 배치 그대로, 색상만 바꿉니다.','#1f293a','#53667c','#f3f7ff','#95e5ca','#132820'
+]]:[
+ ['a','매거진','큰 제목, 간결한 선택지','#fff9e8','#d9c6ac','#392b24','#9b3529','#fff'],
+ ['b','아케이드','어두운 게임 화면, 선명한 버튼','#20233d','#5b608b','#f9f9ff','#d7ff59','#202130'],
+ ['c','스티커 팝','밝은 그림 프레임, 색이 다른 선택지','#fae3f0','#e7b6d0','#4b2844','#8f3e7a','#fff'],
+ ['d','집중 모드','단어와 그림을 중앙에, 선택지는 한 줄씩','#e7f3ed','#c0ded0','#224335','#176047','#fff'],
+ ['e','스터디 노트','편한 종이 바탕, 손으로 정리한 단어장 느낌','#f8ebd8','#dcc7a6','#4c3a2d','#795043','#fff'],
+ ['f','미션 맵','노선도 모양으로 보는 학습 흐름','#e6efff','#bed3f1','#203964','#294f92','#fff']
+];
+const variants=[['그림 카드',{}],['뜻 맞히기',{mode:'quiz'}],['영상',{view:'ted'}]];
+const root=document.getElementById('themes');
+if(mintOnly){
+ document.title='워드랩 차콜·민트 실제 화면';
+ document.documentElement.style.backgroundColor='#161e2c';
+ const head=document.querySelector('header');head.style.backgroundColor='#1f293a';head.style.color='#f3f7ff';
+ head.querySelector('h1').textContent='차콜·민트 실제 화면 3종';
+ head.querySelector('.brand').style.color='#95e5ca';
+ const intro=head.querySelector('.explain');
+ intro.style.color='#cad6e6';
+ intro.textContent='현재 배치와 기능은 그대로입니다. 그림 카드, 뜻 맞히기, 영상에서 색만 바꿨습니다. 녹음은 그림 카드에서 새 창으로 열고 마이크를 허용해 주세요.';
+ const link=document.querySelector('.current a');link.style.color='#95e5ca';
+}
+const link=(id,add,inline=false)=>'/?'+new URLSearchParams({book:'complete',day:'20',word:'572',review:'day20',design:id,...add,...(inline?{embed:'1'}:{})});
+function tag(type,txt,cls){const e=document.createElement(type);if(txt)e.textContent=txt;if(cls)e.className=cls;return e}
+let active=null; const rows=new Map();
+function show(id){
+ const row=rows.get(id);if(!row)return;
+ if(active){const old=rows.get(active);old.button.setAttribute('aria-expanded','false');old.button.textContent='세 화면 펼치기';old.frames?.remove();old.frames=null}
+ if(active===id){active=null;return;}
+ active=id;row.button.textContent='세 화면 접기';row.button.setAttribute('aria-expanded','true');
+ row.frames=tag('div','','frames');row.frames.id='frames-'+id;
+ variants.forEach(([view,params],i)=>{
+  const pane=tag('article','','pane');const t=tag('div','','pane-title');t.append(tag('strong',(i+1)+' · '+view));
+  const a=tag('a','새 창 ↗');a.href=link(id,params);a.target='_blank';a.rel='noopener';t.append(a);
+  const frame=tag('iframe');frame.title=row.name+' '+view+' 실제 기능 화면';frame.src=link(id,params,true);frame.loading='lazy';frame.allow='microphone; autoplay; fullscreen';pane.append(t,frame);row.frames.append(pane);
+ });
+ row.section.append(row.frames);
+}
+list.forEach(([id,name,desc,bg,edge,ink,accent,on])=>{
+ const section=tag('section','','theme');section.id='design-'+id;
+ for(const [k,v] of Object.entries({bg,edge,ink,accent,on}))section.style.setProperty('--'+k,v);
+ const top=tag('div','','top');const title=tag('div');title.append(tag('h2',id.toUpperCase()+' · '+name),tag('p',desc));
+ const button=tag('button','세 화면 펼치기');button.type='button';button.setAttribute('aria-expanded','false');button.setAttribute('aria-controls','frames-'+id);button.onclick=()=>show(id);
+ top.append(title,button);section.append(top);
+ const links=tag('div','','links');for(const [i,[view,params]] of variants.entries()){
+  const a=tag('a',(i+1)+' · '+view+' ↗');a.href=link(id,params);a.target='_blank';a.rel='noopener';links.append(a);
+ }
+ section.append(links);root.append(section);rows.set(id,{section,button,name});
+});
+const pick=new URLSearchParams(location.search).get('design');show(rows.has(pick)?pick:'a');
+})();
+</script></body></html>

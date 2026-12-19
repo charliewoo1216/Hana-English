@@ -1,0 +1,7 @@
+Illustrated vocabulary pronunciation: two youthful US English synthetic voices.
+Generated offline using Piper en_US-amy-medium and en_US-ryan-medium. The synthesized speech was pitch-adjusted; neither is a recording of a child, and neither uses Amazon Polly.
+Original models and cards:
+https://huggingface.co/rhasspy/piper-voices/tree/v1.0.0/en/en_US/amy/medium
+https://huggingface.co/rhasspy/piper-voices/tree/v1.0.0/en/en_US/ryan/medium
+
+Current UI: only the youthful Amy voice is used by all pronunciation buttons, including the 12 demo terms. Voice selection and previous saved voice choices are not used. Older Ryan files are retained as legacy assets, not used by the app.

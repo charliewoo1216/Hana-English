@@ -1,0 +1,27 @@
+import assert from 'node:assert/strict';
+import {createHmac} from 'node:crypto';
+import worker from '../worker/index.js';
+const host='https://hana-picture-words.reassuringcourt16.chatgpt.site';
+const secret='1f'.repeat(32);
+let assetReads=0,bucketReads=0;
+const buf=Uint8Array.from([1,2,3,4,5,6,7,8]);
+const env={HANA_STUDENT_BASIC_VIDEO_HMAC:secret,ASSETS:{fetch:r=>{
+ assert.ok(['/video/basic/name.mp4','/video/basic/012-daylight.mp4'].includes(new URL(r.url).pathname));assetReads++;return new Response(buf);
+}},BUCKET:{head:async(k)=>k.endsWith('420.mp4')?{size:8,httpEtag:'"file"'}:null,get:async(k,opt)=>{bucketReads++;const o=opt?.range;return {body:o?buf.slice(o.offset,o.offset+o.length):buf};}}};
+const request=(n,h={},method='GET')=>worker.fetch(new Request(host+'/internal/student-basic/'+n+'.mp4',{method,headers:h}),env);
+const sign=(id,t=Math.floor(Date.now()/1000)+35)=>t+'.'+createHmac('sha256',Buffer.from(secret,'hex')).update('student-basic:'+id+':'+t).digest('hex');
+assert.equal((await request('001')).status,404);
+assert.equal((await request('012',{'X-Hana-Student-Media':sign('001')})).status,404);
+assert.equal((await request('001',{'X-Hana-Student-Media':sign('001',Math.floor(Date.now()/1000)-3)})).status,404);
+assert.equal((await request('421',{'X-Hana-Student-Media':sign('421')})).status,404);
+assert.equal(assetReads,0);
+const a=await request('001',{'X-Hana-Student-Media':sign('001'),Range:'bytes=0-1'});
+assert.equal(a.status,206);
+assert.deepEqual([...new Uint8Array(await a.arrayBuffer())],[1,2]);
+assert.equal((await request('012',{'X-Hana-Student-Media':sign('012')},'HEAD')).headers.get('Content-Length'),'8');
+assert.equal(assetReads,2);
+const b=await request('420',{'X-Hana-Student-Media':sign('420'),Range:'bytes=-2'});
+assert.equal(b.status,206);assert.deepEqual([...new Uint8Array(await b.arrayBuffer())],[7,8]);
+assert.equal(bucketReads,1);
+assert.equal((await worker.fetch(new Request(host+'/learning/basic/420.mp4'),env)).status,401);
+console.log('PASS: signed per-object relay, expiry, exact authored assets and R2 range; direct anonymous requests remain denied.');

@@ -1,0 +1,30 @@
+.wl-palette-picker{display:flex;gap:6px;align-items:center;justify-content:flex-end;flex-wrap:wrap;margin:-4px 0 12px;color:#3d4d72;font-size:.84rem;font-weight:720}
+.wl-palette-picker>span{margin-right:4px}
+.wl-palette-picker button{background:#fff;border:1px solid #cfdbf2;color:#294576;font:inherit;min-height:36px;padding:5px 11px;border-radius:10px;cursor:pointer}
+.wl-palette-picker button[aria-pressed=true]{background:#e9effb;color:#183873;border-color:#9cb3e3}
+.wl-palette-picker button:focus-visible{outline:2px solid #4e6fbb;outline-offset:2px}
+
+/* The phonetics hint uses its own matching foreground and background in dark mode. */
+html[data-wl-palette="charcoal-mint"] #card .answer.basic-card-accent .ipa-reading{background:#283b39!important;border:1px solid #55746a;color:#f5fcfa!important}
+html[data-wl-palette="charcoal-mint"] #card .answer.basic-card-accent .ipa-reading .ipa-pair{background:#38554c!important;color:#f5fcfa!important}
+html[data-wl-palette="charcoal-mint"] #card .answer.basic-card-accent .ipa-reading .ipa-pair :is(b,span),
+html[data-wl-palette="charcoal-mint"] #card .answer.basic-card-accent :is(.basic-ipa-caption,.ipa-reading small){color:#f5fcfa!important}
+
+/* Keep the same sound colors on the compact IPA and the opened reading chips. */
+html[data-wl-palette="charcoal-mint"] #card .word-title--middle .ipa{background:#253443!important;color:#f5fcfa!important}
+html[data-wl-palette="charcoal-mint"] #card .word-title--middle .ipa-reading{background:#283b39!important;border:1px solid #55746a;color:#f5fcfa!important}
+html[data-wl-palette="charcoal-mint"] #card .word-title--middle .ipa-reading small{color:#f5fcfa!important}
+html[data-wl-palette="charcoal-mint"] #card .word-title--middle .match-sound-0{--ipa-dark-ink:#bbd9ff}
+html[data-wl-palette="charcoal-mint"] #card .word-title--middle .match-sound-1{--ipa-dark-ink:#a4eedb}
+html[data-wl-palette="charcoal-mint"] #card .word-title--middle .match-sound-2{--ipa-dark-ink:#e0c8ff}
+html[data-wl-palette="charcoal-mint"] #card .word-title--middle .match-sound-3{--ipa-dark-ink:#ffc7d7}
+html[data-wl-palette="charcoal-mint"] #card .word-title--middle .match-sound-4{--ipa-dark-ink:#ffe1a9}
+html[data-wl-palette="charcoal-mint"] #card .word-title--middle .match-sound-5{--ipa-dark-ink:#c7e9a6}
+html[data-wl-palette="charcoal-mint"] #card .word-title--middle .match-sound-6{--ipa-dark-ink:#bceaf5}
+html[data-wl-palette="charcoal-mint"] #card .word-title--middle .match-sound-7{--ipa-dark-ink:#f5cdf6}
+html[data-wl-palette="charcoal-mint"] #card .word-title--middle :is(.ipa-match-token,.ipa-pair,.ipa-pair b,.ipa-pair span){color:var(--ipa-dark-ink,#f5fcfa)!important}
+html[data-wl-palette="charcoal-mint"] #card .word-title--middle .ipa-pair{background:#304d45!important}
+/* Search suggestion metadata and highlight must retain contrast together. */
+html[data-wl-palette="charcoal-mint"] .word-search-results :is(span,.word-search-empty){color:#f5fcfa}
+html[data-wl-palette="charcoal-mint"] .word-search-results [role=option]:is(:hover,[aria-selected=true]){background:#35544b;color:#f5fcfa}
+html[data-wl-palette="charcoal-mint"] .word-search-results [role=option]+[role=option]{border-color:#526761}

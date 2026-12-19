@@ -1,0 +1,41 @@
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+import json,re,sys,subprocess
+import numpy as np
+import onnxruntime as ort
+from piper_tts.voice import PiperVoice, SynthesisConfig
+from piper_tts.config import PiperConfig
+from piper_tts.phonemize_espeak import ESPEAK_DATA_DIR
+
+work=Path(sys.argv[1])
+s=Path('web/index.html').read_text()
+rows=json.loads(re.search(r'const middleRows\s*=\s*([^\n]+);',s)[1])
+assert len(rows)==1200 and [n for n,*_ in rows]==list(range(1,1201))
+conf=PiperConfig.from_dict(json.loads((work/'voice.onnx.json').read_text()))
+conf.espeak_voice='en-us'
+op=ort.SessionOptions();op.intra_op_num_threads=1;op.inter_op_num_threads=1;op.log_severity_level=3
+sess=ort.InferenceSession(str(work/'voice.onnx'),sess_options=op,providers=['CPUExecutionProvider'])
+voice=PiperVoice(session=sess,config=conf,espeak_data_dir=ESPEAK_DATA_DIR,download_dir=work)
+syn=SynthesisConfig(length_scale=1.03,noise_scale=.25,noise_w_scale=0)
+rate=conf.sample_rate
+for d in ('normal','slow'):(work/d).mkdir(exist_ok=True)
+def spoken(w):
+ return re.sub(r'\s+',' ',re.sub(r"[\[\]~…]",' ',w.replace('’',"'").replace('...',' '))).strip()
+def enc(args):
+ n,text,pack=args
+ normal=work/'normal'/f'{n}.mp3'
+ slow=work/'slow'/f'{n}.mp3'
+ subprocess.run(['ffmpeg','-v','error','-nostdin','-y','-filter_complex_threads','1','-f','s16le','-ar',str(rate),'-ac','1','-i','pipe:0','-filter_complex','[0:a]asplit=2[std][slow];[slow]atempo=0.65[slowout]','-map','[std]','-codec:a','libmp3lame','-q:a','5',str(normal),'-map','[slowout]','-codec:a','libmp3lame','-q:a','5',str(slow)],input=pack,check=True)
+ assert normal.stat().st_size>1300 and slow.stat().st_size>1300,(n,text)
+ return n
+def inputs():
+ for n,w,*_ in rows:
+  t=spoken(w)
+  coins=list(voice.synthesize(t,syn))
+  pcm=np.concatenate([np.frombuffer(x.audio_int16_bytes,dtype='<i2') for x in coins])
+  assert len(pcm)>rate*.15 and np.max(np.abs(pcm.astype(np.int32)))>100,n
+  yield n,t,np.pad(pcm,(rate//24,rate//12)).tobytes()
+with ThreadPoolExecutor(max_workers=8) as pool:
+ for i,n in enumerate(pool.map(enc,inputs()),1):
+  if i%200==0:print(i,flush=True)
+print('Rendered 1,200 en-us headwords at normal and slow speeds.',flush=True)

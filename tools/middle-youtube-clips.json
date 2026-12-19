@@ -1,0 +1,4129 @@
+{
+  "1": {
+    "id": "OoGHrIBLA6Q",
+    "start": 931,
+    "end": 943,
+    "scriptCue": 934,
+    "contextRange": [
+      929,
+      944
+    ],
+    "source": "Miraculous 공식 영어판",
+    "title": "Furious Fu · Miraculous Official",
+    "term": "wise",
+    "meaning": "지혜로운, 슬기로운",
+    "line": [
+      "The ",
+      "wise",
+      " man moves mountains without touching them."
+    ],
+    "koLine": [
+      "",
+      "지혜로운",
+      " 사람은 / 산을 움직인다 / 손대지 않고도."
+    ],
+    "before": [
+      {
+        "en": "So we are supposed to fix your mistakes.",
+        "ko": "그럼 우리가 고쳐야 한다는 거군요 / 당신이 저지른 실수를."
+      },
+      {
+        "en": "Phantom palms of the awakened.",
+        "ko": "깨어난 자의 환영장!"
+      }
+    ],
+    "following": [
+      {
+        "en": "You’re next.",
+        "ko": "다음은 너야."
+      }
+    ],
+    "study": false
+  },
+  "3": {
+    "id": "sLkDCF_EbqI",
+    "start": 62,
+    "end": 69,
+    "source": "DisneyMusicVEVO · 코코",
+    "title": "Proud Corazón (From Coco/Sing-Along)",
+    "term": "proud",
+    "meaning": "자랑스러운",
+    "context": "미겔이 가족을 향한 사랑과 자부심을 노래해요. corazón은 스페인어로 ‘마음’이에요.",
+    "line": [
+      "my ",
+      "proud",
+      " corazón"
+    ],
+    "koLine": [
+      "내 ",
+      "자랑스러운",
+      " 마음"
+    ],
+    "study": false,
+    "lyric": true,
+    "sceneSentence": {
+      "en": [
+        "I’m ",
+        "proud",
+        " of my family, and the love we share will always be in my heart."
+      ],
+      "ko": [
+        "나는 / ",
+        "자랑스러워요",
+        " / 우리 가족이, / 그리고 우리가 나누는 사랑은 / 언제나 내 마음속에 있을 거예요."
+      ]
+    }
+  },
+  "4": {
+    "id": "OEp8_8vl7eI",
+    "start": 1097,
+    "end": 1106,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · A Royal Mess",
+    "term": "honest",
+    "meaning": "정직한, 솔직한",
+    "line": [
+      "Families need to be ",
+      "honest",
+      " and not keep secrets from each other."
+    ],
+    "koLine": [
+      "가족은 / ",
+      "솔직해야 해요",
+      " / 그리고 비밀을 숨기지 말아야 해요 / 서로에게."
+    ],
+    "context": "미란다 왕비가 아이들에게 가족끼리는 사실을 숨기지 말라고 말해요."
+  },
+  "5": {
+    "id": "UOctVeOug9k",
+    "start": 10504,
+    "end": 10511,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "careful",
+    "meaning": "조심성 있는",
+    "context": "미끄러운 진흙을 보고 조심하라고 말해요.",
+    "line": [
+      "Be ",
+      "careful",
+      ". / This mud is slippery."
+    ],
+    "koLine": [
+      "",
+      "조심하세요",
+      ". / 이 진흙은 미끄러워요."
+    ],
+    "study": false
+  },
+  "6": {
+    "id": "UOctVeOug9k",
+    "start": 21194,
+    "end": 21207,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "brave",
+    "meaning": "용감한",
+    "context": "높은 곳이 무섭지만 끝까지 올라간 데즈먼드의 용기를 알아줘요.",
+    "line": [
+      "… being ",
+      "brave",
+      "."
+    ],
+    "koLine": [
+      "… ",
+      "용감한",
+      " 거예요."
+    ],
+    "study": false,
+    "lyric": false
+  },
+  "9": {
+    "id": "UOctVeOug9k",
+    "start": 19526,
+    "end": 19533,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "rude",
+    "meaning": "무례한",
+    "context": "",
+    "line": [
+      "How ",
+      "rude",
+      "!"
+    ],
+    "koLine": [
+      "정말 ",
+      "무례하네요",
+      "!"
+    ],
+    "study": false
+  },
+  "10": {
+    "id": "YBf9Enamu1E",
+    "start": 32099,
+    "end": 32112,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "active",
+    "meaning": "활동적인",
+    "line": [
+      "… be ",
+      "active",
+      "."
+    ],
+    "koLine": [
+      "… ",
+      "몸을 움직이는",
+      " 거예요."
+    ],
+    "context": "",
+    "study": false,
+    "lyric": false,
+    "contextRange": [
+      32099,
+      32120
+    ],
+    "following": [
+      {
+        "en": "I guess it's time to head home.",
+        "ko": "아무래도 / 시간이 된 것 같아요 / 집에 갈."
+      },
+      {
+        "en": "We'll be back soon.",
+        "ko": "우린 돌아올 거예요 / 곧."
+      }
+    ]
+  },
+  "11": {
+    "id": "UOctVeOug9k",
+    "start": 29426,
+    "end": 29438,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "character",
+    "meaning": "성격, 기질",
+    "context": "해마는 상대의 됨됨이를 잘 알아본다고 해요.",
+    "line": [
+      "… good judges of ",
+      "character",
+      ""
+    ],
+    "koLine": [
+      "… 잘 판단해요 / 사람의 ",
+      "성격을",
+      "."
+    ],
+    "study": false,
+    "lyric": false
+  },
+  "12": {
+    "id": "UOctVeOug9k",
+    "start": 345,
+    "end": 357,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "serious",
+    "meaning": "진지한, 진심인",
+    "context": "농담이 아니라 진심이라고 강조해요.",
+    "line": [
+      "I'm ",
+      "serious",
+      "."
+    ],
+    "koLine": [
+      "저는 ",
+      "진심이에요",
+      "."
+    ],
+    "study": false,
+    "lyric": false
+  },
+  "14": {
+    "id": "zi5Z6rNU9Hw",
+    "start": 40,
+    "end": 47,
+    "source": "DisneyMusicVEVO · 라푼젤",
+    "title": "I've Got a Dream (Sing-Along)",
+    "term": "cruel",
+    "meaning": "잔인한",
+    "context": "보기만큼 잔인하지는 않다고 말하는 장면이에요.",
+    "line": [
+      "as ",
+      "cruel",
+      ""
+    ],
+    "koLine": [
+      "그만큼 ",
+      "잔인한",
+      ""
+    ],
+    "study": false
+  },
+  "15": {
+    "id": "zi5Z6rNU9Hw",
+    "start": 4,
+    "end": 10,
+    "source": "DisneyMusicVEVO · 라푼젤",
+    "title": "I've Got a Dream (Sing-Along)",
+    "term": "mean",
+    "meaning": "못된, 심술궂은",
+    "context": "겉모습만 보면 심술궂어 보인다고 자기를 소개해요.",
+    "line": [
+      "",
+      "mean",
+      " and scary"
+    ],
+    "koLine": [
+      "",
+      "못되고",
+      " / 무서운"
+    ],
+    "study": false
+  },
+  "17": {
+    "id": "zi5Z6rNU9Hw",
+    "start": 14,
+    "end": 19,
+    "source": "DisneyMusicVEVO · 라푼젤",
+    "title": "I've Got a Dream (Sing-Along)",
+    "term": "evil",
+    "meaning": "사악한",
+    "context": "자신의 인상이 사악해 보인다고 말하는 장면이에요.",
+    "line": [
+      "But despite my ",
+      "evil",
+      " look"
+    ],
+    "koLine": [
+      "하지만 ~에도 불구하고 / 내 ",
+      "사악한",
+      " 인상"
+    ],
+    "study": false
+  },
+  "18": {
+    "id": "YBf9Enamu1E",
+    "start": 9812,
+    "end": 9820,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "curious",
+    "meaning": "호기심이 많은",
+    "line": [
+      "… got ",
+      "curious",
+      " about this here hole."
+    ],
+    "koLine": [
+      "… ",
+      "궁금해졌어요",
+      " / 여기 이 구멍이."
+    ],
+    "context": "",
+    "study": false
+  },
+  "20": {
+    "id": "UOctVeOug9k",
+    "start": 32405,
+    "end": 32419,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "friendly",
+    "meaning": "친근한, 다정한",
+    "context": "친근한 얼굴과 따뜻한 환영을 노래해요.",
+    "line": [
+      "",
+      "Friendly",
+      " faces"
+    ],
+    "koLine": [
+      "",
+      "다정한",
+      " 얼굴들"
+    ],
+    "study": false,
+    "lyric": true
+  },
+  "22": {
+    "id": "WVzBWGhIPxg",
+    "start": 707,
+    "end": 722,
+    "scriptCue": 707,
+    "contextRange": [
+      700,
+      724
+    ],
+    "source": "Miraculous 공식 영어판",
+    "title": "Stormy Weather · Miraculous Official",
+    "term": "generous",
+    "meaning": "관대한, 인심이 후한",
+    "line": [
+      "Listen, I’m feline more ",
+      "generous",
+      " than usual today."
+    ],
+    "koLine": [
+      "잘 들어, / 난 오늘 평소보다 더 / ",
+      "관대한",
+      " 기분이야."
+    ],
+    "before": [
+      {
+        "en": "It’s Stormy Weather.",
+        "ko": "스토미 웨더라고."
+      }
+    ],
+    "following": [
+      {
+        "en": "So cool down and we’ll call it quits, ’kay?",
+        "ko": "그러니 진정해. / 그럼 이쯤에서 끝내자, / 알았지?"
+      }
+    ],
+    "study": false
+  },
+  "29": {
+    "id": "UOctVeOug9k",
+    "start": 608,
+    "end": 617,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "make fun of",
+    "meaning": "~을 놀리다",
+    "context": "자기를 놀려도 되지만 동생은 놀리지 말라고 해요.",
+    "line": [
+      "… ",
+      "make fun of",
+      " me"
+    ],
+    "koLine": [
+      "… ",
+      "놀리다",
+      " / 나를"
+    ],
+    "study": false,
+    "lyric": false
+  },
+  "30": {
+    "id": "YBf9Enamu1E",
+    "start": 7496,
+    "end": 7505,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "cheer up",
+    "meaning": "~의 기운을 북돋우다",
+    "line": [
+      "… tough to ",
+      "cheer up",
+      "."
+    ],
+    "koLine": [
+      "… 어려워요 / ",
+      "기운을 북돋기",
+      "가."
+    ],
+    "context": "",
+    "study": false,
+    "lyric": false
+  },
+  "31": {
+    "id": "WEurGXf0grY",
+    "start": 1438,
+    "end": 1445,
+    "scriptCue": 1435,
+    "contextRange": [
+      1435,
+      1452
+    ],
+    "source": "Disney Jr. · 소피아",
+    "title": "Sofia the First: Once Upon a Princess · Disney Jr.",
+    "term": "cute",
+    "meaning": "귀여운",
+    "line": [
+      "You’re just so ",
+      "cute",
+      " and cuddly."
+    ],
+    "koLine": [
+      "넌 정말 너무 / ",
+      "귀여워",
+      " / 꼭 안아 주고 싶을 만큼."
+    ],
+    "before": [
+      {
+        "en": "Oh, sorry.",
+        "ko": "아, 미안해."
+      }
+    ],
+    "following": [
+      {
+        "en": "I couldn’t help it.",
+        "ko": "참을 수가 없었어."
+      }
+    ],
+    "study": false
+  },
+  "32": {
+    "id": "UOctVeOug9k",
+    "start": 10732,
+    "end": 10740,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "pretty",
+    "meaning": "예쁜",
+    "context": "트로피를 보고 예쁘다며 들어 봐도 되는지 물어요.",
+    "line": [
+      "Those colored windows are ",
+      "pretty",
+      "."
+    ],
+    "koLine": [
+      "저 색유리 창문들은 / ",
+      "예뻐요",
+      "."
+    ],
+    "study": true,
+    "verifiedKo": [
+      "",
+      "예쁜",
+      " 트로피네요. / 들어 봐도 돼요?"
+    ]
+  },
+  "33": {
+    "id": "UOctVeOug9k",
+    "start": 434,
+    "end": 447,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "beautiful",
+    "meaning": "아름다운",
+    "context": "소피아가 말을 보고 감탄해요.",
+    "line": [
+      "A ",
+      "beautiful",
+      " horse stood near the gate."
+    ],
+    "koLine": [
+      "",
+      "아름다운",
+      " 말 한 마리가 / 문 근처에 서 있었어요."
+    ],
+    "study": true,
+    "verifiedKo": [
+      "와, 정말 ",
+      "아름다운",
+      " 말이네요."
+    ]
+  },
+  "34": {
+    "id": "UOctVeOug9k",
+    "start": 29699,
+    "end": 29705,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "ugly",
+    "meaning": "못생긴",
+    "context": "붙잡은 바다 괴물에게 하는 말이에요.",
+    "line": [
+      "The picture shows an ",
+      "ugly",
+      " sea monster."
+    ],
+    "koLine": [
+      "그림에는 나와요 / ",
+      "못생긴",
+      " 바다 괴물이."
+    ],
+    "study": true,
+    "verifiedKo": [
+      "날 내보내 줘 / 이 ",
+      "못생긴",
+      " 바다 괴물아."
+    ]
+  },
+  "36": {
+    "id": "UOctVeOug9k",
+    "start": 4540,
+    "end": 4548,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "young",
+    "meaning": "어린, 젊은",
+    "context": "마법사가 견습생을 맞이해요.",
+    "line": [
+      "The ",
+      "young",
+      " apprentice was ready to start."
+    ],
+    "koLine": [
+      "",
+      "어린",
+      " 견습생은 / 시작할 준비가 됐어요."
+    ],
+    "study": true,
+    "verifiedKo": [
+      "어서 와 / 나의 ",
+      "어린",
+      " 견습생아."
+    ]
+  },
+  "37": {
+    "id": "DvkJl4zT50Q",
+    "start": 638,
+    "end": 654,
+    "scriptCue": 644,
+    "contextRange": [
+      638,
+      654
+    ],
+    "source": "Geethanjali · Cartoons for Kids 공식 영어판",
+    "title": "The Frog Prince Full Story",
+    "term": "handsome",
+    "meaning": "(남자가) 잘생긴",
+    "expression": {
+      "en": [
+        "",
+        "handsome",
+        " young man"
+      ],
+      "ko": [
+        "",
+        "잘생긴",
+        " 젊은 남자"
+      ]
+    },
+    "context": "공주가 잠에서 깨 보니 개구리 대신 젊은 남자가 곁에 있는 장면입니다.",
+    "embeddedOnly": true
+  },
+  "40": {
+    "id": "Rlx1yXhMhYo",
+    "start": 427,
+    "end": 438,
+    "source": "Peppa Pig 공식 영어판",
+    "title": "Mummy Pig’s Relaxation Day · Peppa Pig Official",
+    "term": "lovely",
+    "meaning": "사랑스러운, 아름다운",
+    "line": [
+      "What a ",
+      "lovely",
+      " little garden!"
+    ],
+    "koLine": [
+      "정말 ",
+      "아름다운",
+      " / 작은 정원이네요!"
+    ],
+    "context": "아기 동물들을 보고 사랑스럽다고 말해요.",
+    "study": true,
+    "verifiedKo": [
+      "너희 정말 / ",
+      "사랑스럽구나",
+      "!"
+    ],
+    "officialEn": [
+      "You are ",
+      "lovely",
+      "!"
+    ],
+    "scriptCue": 431,
+    "contextRange": [
+      423,
+      449
+    ],
+    "before": [
+      {
+        "en": "You can pick them up and stroke them if you like.",
+        "ko": "집어 들고 쓰다듬어도 돼요 / 원한다면."
+      }
+    ],
+    "following": [
+      {
+        "en": "Adorable, aren’t they!",
+        "ko": "귀엽죠 / 얘들?"
+      }
+    ]
+  },
+  "41": {
+    "id": "UOctVeOug9k",
+    "start": 12641,
+    "end": 12656,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "neat",
+    "meaning": "깔끔한",
+    "context": "땀나고 지저분한 운동과 미술 활동을 대비해요.",
+    "line": [
+      "Amber likes to keep her desk ",
+      "neat",
+      "."
+    ],
+    "koLine": [
+      "앰버는 좋아해요 / 자신의 책상을 ",
+      "깔끔하게",
+      " 유지하는 걸."
+    ],
+    "study": true,
+    "verifiedKo": [
+      "그저 근사하고 ",
+      "깔끔한",
+      " 미술 활동일 뿐이야."
+    ]
+  },
+  "42": {
+    "id": "UOctVeOug9k",
+    "start": 32632,
+    "end": 32635,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "plain",
+    "meaning": "평범하게 생긴, 꾸밈없는",
+    "line": [
+      "She wore a ",
+      "plain",
+      " white shirt."
+    ],
+    "koLine": [
+      "그녀는 입었어요 / ",
+      "꾸밈없는",
+      " 흰 셔츠를."
+    ],
+    "context": "꾸미고 나면 더 이상 밋밋하지 않을 거라고 말해요.",
+    "study": true,
+    "verifiedKo": [
+      "그건 / ",
+      "꾸밈없지",
+      " 않을 거야 / 앰버와 내가 꾸미고 나면."
+    ],
+    "contextRange": [
+      32626,
+      32647
+    ]
+  },
+  "45": {
+    "id": "Rlx1yXhMhYo",
+    "start": 7058,
+    "end": 7064,
+    "source": "Peppa Pig 공식 영어판",
+    "title": "Mummy Pig’s Relaxation Day · Peppa Pig Official",
+    "term": "fit",
+    "meaning": "건강한, 적합하다, 꼭 맞다",
+    "line": [
+      "She stays ",
+      "fit",
+      " by swimming."
+    ],
+    "koLine": [
+      "그녀는 ",
+      "건강을 유지해요",
+      " / 수영을 하면서."
+    ],
+    "context": "햄스터 선생님이 건강하게 지내고 싶다고 말해요.",
+    "study": true,
+    "verifiedKo": [
+      "나는 ",
+      "몸을 단련하고",
+      " / 건강해져야 해"
+    ],
+    "officialEn": [
+      "I need to get ",
+      "fit",
+      " and healthy"
+    ],
+    "scriptCue": 7058,
+    "contextRange": [
+      7052,
+      7074
+    ]
+  },
+  "53": {
+    "id": "UOctVeOug9k",
+    "start": 24104,
+    "end": 24117,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "charming",
+    "meaning": "매력적인, 멋진",
+    "context": "소풍 같은 분위기가 마음에 든다고 말해요.",
+    "line": [
+      "They found a ",
+      "charming",
+      " spot for a picnic."
+    ],
+    "koLine": [
+      "그들은 찾았어요 / ",
+      "멋진",
+      " 곳을 / 소풍을 갈."
+    ],
+    "study": true,
+    "verifiedKo": [
+      "시골에서 하는 소풍 같아요. / 정말 ",
+      "매력적이에요",
+      "."
+    ]
+  },
+  "59": {
+    "id": "53PtlzrDjGI",
+    "start": 29,
+    "end": 37,
+    "scriptCue": 30,
+    "contextRange": [
+      25,
+      44
+    ],
+    "source": "Peppa Pig 공식 영어판",
+    "title": "When I Grow Up · Peppa Pig Official",
+    "term": "grow up",
+    "meaning": "성장하다, 자라다",
+    "line": [
+      "When I ",
+      "grow up",
+      ", I want to be the Queen, so I can tell people what to do."
+    ],
+    "koLine": [
+      "내가 / ",
+      "자라면",
+      " / 여왕이 되고 싶어요, / 그러면 사람들에게 시킬 수 있잖아요 / 무엇을 할지."
+    ],
+    "before": [
+      {
+        "en": "Okay.",
+        "ko": "알겠어요."
+      }
+    ],
+    "following": [
+      {
+        "en": "I see.",
+        "ko": "그렇구나."
+      }
+    ],
+    "study": false
+  },
+  "61": {
+    "id": "UOctVeOug9k",
+    "start": 2074,
+    "end": 2084,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "enjoy",
+    "meaning": "즐기다",
+    "context": "모두가 함께 즐길 만한 놀이가 있는지 물어요.",
+    "line": [
+      "Everyone can ",
+      "enjoy",
+      " the game together."
+    ],
+    "koLine": [
+      "모두가 ",
+      "즐길",
+      " 수 있어요 / 그 놀이를 / 함께."
+    ],
+    "study": true,
+    "verifiedKo": [
+      "재미있는 활동 같지 않나요 / 모두가 함께 ",
+      "즐길",
+      " 수 있는?"
+    ]
+  },
+  "62": {
+    "id": "JhAzwl6pWq0",
+    "start": 99,
+    "end": 108,
+    "scriptCue": 99,
+    "contextRange": [
+      91,
+      108
+    ],
+    "source": "Pixar 공식 영어판",
+    "title": "Seasonal Sadness | Inside Out | Official Clip",
+    "term": "cry",
+    "meaning": "울다",
+    "study": true,
+    "line": [
+      "",
+      "crying",
+      ""
+    ],
+    "koLine": [
+      "",
+      "우는 것",
+      ""
+    ],
+    "lessonGlossary": {
+      "senses": [
+        "울다",
+        "울음을 터뜨리다"
+      ],
+      "contextSense": 0,
+      "senseNote": "슬픔이가 울면 마음이 가라앉는다고 이야기해요. 영상에서는 cry가 crying 형태로 쓰여 ‘우는 것’을 뜻해요.",
+      "phraseHeading": "영상 속 표현",
+      "phrasesFirst": true,
+      "featuredPhrase": "Crying helps me",
+      "phrases": [
+        [
+          "Crying helps me",
+          "우는 게 나에게 도움이 돼요"
+        ]
+      ]
+    }
+  },
+  "63": {
+    "id": "UOctVeOug9k",
+    "start": 6684,
+    "end": 6695,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "glad",
+    "meaning": "기쁜",
+    "context": "소피아가 서커스를 볼 수 있게 돼서 기쁘다고 해요.",
+    "line": [
+      "I'm ",
+      "glad",
+      " you got to see the circus."
+    ],
+    "koLine": [
+      "저는 ",
+      "기뻐요",
+      " / 네가 서커스를 볼 수 있어서."
+    ],
+    "study": true,
+    "verifiedKo": [
+      "",
+      "기뻐요",
+      " / 네가 오늘 서커스를 볼 수 있어서, 소피아."
+    ]
+  },
+  "64": {
+    "id": "UOctVeOug9k",
+    "start": 15707,
+    "end": 15724,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "fear",
+    "meaning": "두려움, 공포",
+    "context": "날아다니는 양탄자를 길들이려면 두려움을 내려놓으라고 노래해요.",
+    "line": [
+      "She took a deep breath to calm her ",
+      "fear",
+      "."
+    ],
+    "koLine": [
+      "그녀는 깊게 숨을 들이마셨어요 / ",
+      "두려움을",
+      " 가라앉히려고."
+    ],
+    "study": true,
+    "verifiedKo": [
+      "… 내려놓으세요 / ",
+      "두려움을",
+      " / 바닥에."
+    ]
+  },
+  "65": {
+    "id": "UOctVeOug9k",
+    "start": 10700,
+    "end": 10714,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "joy",
+    "meaning": "기쁨, 즐거움",
+    "context": "기쁜 소식을 전하며 모두에게 큰 기쁨이라고 해요.",
+    "line": [
+      "The news brought great ",
+      "joy",
+      " to the family."
+    ],
+    "koLine": [
+      "그 소식은 가져다줬어요 / 큰 ",
+      "기쁨을",
+      " / 가족에게."
+    ],
+    "study": true,
+    "verifiedKo": [
+      "우리 모두에게 큰 ",
+      "기쁨이에요",
+      " / 이 소식을 전하게 되어 …"
+    ]
+  },
+  "66": {
+    "id": "UOctVeOug9k",
+    "start": 75,
+    "end": 96,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "miss",
+    "meaning": "놓치다",
+    "context": "구경할 것을 하나라도 놓치기 싫어서 서둘러요.",
+    "line": [
+      "Hurry, or we'll ",
+      "miss",
+      " the first act."
+    ],
+    "koLine": [
+      "서둘러요 / 안 그러면 ",
+      "놓칠",
+      " 거예요 / 첫 공연을."
+    ],
+    "study": true,
+    "verifiedKo": [
+      "저는 아무것도 ",
+      "놓치고",
+      " 싶지 않아요."
+    ]
+  },
+  "67": {
+    "id": "UOctVeOug9k",
+    "start": 2315,
+    "end": 2325,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "laugh",
+    "meaning": "웃다",
+    "context": "자기들이 너무 크게 웃었다고 말해요.",
+    "line": [
+      "The joke made Sofia ",
+      "laugh",
+      "."
+    ],
+    "koLine": [
+      "그 농담은 만들었어요 / 소피아를 ",
+      "웃게",
+      "."
+    ],
+    "study": true,
+    "verifiedKo": [
+      "우리는 ",
+      "웃어요",
+      " / 너무 크게."
+    ]
+  },
+  "68": {
+    "id": "UOctVeOug9k",
+    "start": 18466,
+    "end": 18477,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "mad",
+    "meaning": "화가 난",
+    "context": "혹시 상대가 화가 나지 않았는지 물어요.",
+    "line": [
+      "Are you still ",
+      "mad",
+      " about what happened?"
+    ],
+    "koLine": [
+      "아직도 ",
+      "화가 나",
+      " 있나요 / 그 일 때문에?"
+    ],
+    "study": true,
+    "verifiedKo": [
+      "",
+      "화가 나지",
+      " 않으셨어요?"
+    ]
+  },
+  "70": {
+    "id": "UOctVeOug9k",
+    "start": 18006,
+    "end": 18018,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "upset",
+    "meaning": "속상한",
+    "context": "혼자서 속상해하는 마음을 노래해요.",
+    "line": [
+      "She felt ",
+      "upset",
+      " when her friends left."
+    ],
+    "koLine": [
+      "그녀는 ",
+      "속상했어요",
+      " / 친구들이 떠났을 때."
+    ],
+    "study": true,
+    "verifiedKo": [
+      "친구들이 없으니 / 우울하고 / 홀로 남은 것 같고 / 너무 ",
+      "속상해요",
+      "."
+    ]
+  },
+  "71": {
+    "id": "UOctVeOug9k",
+    "start": 7665,
+    "end": 7679,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "worried",
+    "meaning": "걱정스러운",
+    "context": "점심때 달아난 친구가 걱정된다고 말해요.",
+    "line": [
+      "Sofia was ",
+      "worried",
+      " about her friend."
+    ],
+    "koLine": [
+      "소피아는 ",
+      "걱정했어요",
+      " / 친구를."
+    ],
+    "study": true,
+    "verifiedKo": [
+      "비비언이 ",
+      "걱정돼요",
+      ". / 점심때 저한테서 달아났거든요."
+    ]
+  },
+  "74": {
+    "id": "UOctVeOug9k",
+    "start": 33402,
+    "end": 33407,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "excited",
+    "meaning": "신이 난",
+    "context": "너무 신이 나서 잠을 못 잤다고 소피아에게 말해요.",
+    "line": [
+      "Sofia was ",
+      "excited",
+      " about her first day at school."
+    ],
+    "koLine": [
+      "소피아는 ",
+      "신이 났어요",
+      " / 학교에 처음 가는 날이라."
+    ],
+    "study": true,
+    "verifiedKo": [
+      "아, 소피아 / 너무 ",
+      "신이 나서",
+      " / 잠을 못 잤어."
+    ]
+  },
+  "75": {
+    "id": "UOctVeOug9k",
+    "start": 2959,
+    "end": 2964,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "surprised",
+    "meaning": "놀란",
+    "line": [
+      "I was ",
+      "surprised",
+      " when the door opened."
+    ],
+    "koLine": [
+      "나는 ",
+      "놀랐어요",
+      " / 문이 열렸을 때."
+    ],
+    "context": "연을 보고 놀란 반응에 대해 말해요.",
+    "study": true,
+    "verifiedKo": [
+      "너는 ",
+      "놀란 것 같아",
+      " / 그걸 보고."
+    ],
+    "contextRange": [
+      2953,
+      2975
+    ]
+  },
+  "76": {
+    "id": "UOctVeOug9k",
+    "start": 31028,
+    "end": 31032,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "pleased",
+    "meaning": "기쁜, 좋아하는",
+    "line": [
+      "The teacher was ",
+      "pleased",
+      " with our work."
+    ],
+    "koLine": [
+      "선생님은 ",
+      "기뻐하셨어요",
+      " / 우리가 한 일을 보고."
+    ],
+    "context": "우나를 소개받자 만나서 반갑다고 인사해요.",
+    "study": true,
+    "verifiedKo": [
+      "너를 만나서 ",
+      "기뻐",
+      " / 우나."
+    ],
+    "contextRange": [
+      31022,
+      31043
+    ]
+  },
+  "77": {
+    "id": "UOctVeOug9k",
+    "start": 27461,
+    "end": 27464,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "horrible",
+    "meaning": "무서운, 끔찍한",
+    "line": [
+      "We heard a ",
+      "horrible",
+      " noise outside."
+    ],
+    "koLine": [
+      "우리는 들었어요 / ",
+      "끔찍한",
+      " 소리를 / 밖에서."
+    ],
+    "context": "좋지 않은 일이 벌어질 수 있다고 걱정하는 장면이에요.",
+    "study": true,
+    "verifiedKo": [
+      "아니면 / 그건 ",
+      "끔찍할 수도 있어",
+      "."
+    ],
+    "contextRange": [
+      27455,
+      27476
+    ]
+  },
+  "78": {
+    "id": "UOctVeOug9k",
+    "start": 25431,
+    "end": 25438,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "grateful",
+    "meaning": "감사하는, 고맙게 여기는",
+    "line": [
+      "I’m ",
+      "grateful",
+      " for your help."
+    ],
+    "koLine": [
+      "나는 ",
+      "감사해요",
+      " / 네 도움에."
+    ],
+    "context": "상대가 자신을 도와줄 사람이라 고맙게 여겨야 한다고 말해요.",
+    "study": true,
+    "verifiedKo": [
+      "나는 ",
+      "고마워해야 해",
+      " / 네가 나를 위해 뭐든 해 줄 테니까."
+    ],
+    "contextRange": [
+      25425,
+      25449
+    ]
+  },
+  "80": {
+    "id": "gJ_QQeeYOJQ",
+    "start": 393,
+    "end": 400,
+    "scriptCue": 393,
+    "contextRange": [
+      385,
+      400
+    ],
+    "source": "Disney Jr. 공식 영어판",
+    "title": "Sofia the First · The Shy Princess",
+    "term": "delighted",
+    "meaning": "매우 기뻐하는",
+    "study": true,
+    "lessonGlossary": {
+      "senses": [
+        "매우 기뻐하는",
+        "아주 반가워하는"
+      ],
+      "contextSense": 1,
+      "senseNote": "비비안의 어머니가 찾아온 소피아를 반갑게 맞이하는 장면이에요.",
+      "phraseHeading": "영상 속 표현",
+      "phrasesFirst": true,
+      "featuredPhrase": "so delighted",
+      "phrases": [
+        [
+          "so delighted",
+          "정말 반가운"
+        ]
+      ]
+    },
+    "line": [
+      "",
+      "so delighted",
+      ""
+    ],
+    "koLine": [
+      "",
+      "정말 반가운",
+      ""
+    ]
+  },
+  "82": {
+    "id": "UOctVeOug9k",
+    "start": 15709,
+    "end": 15715,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "frightened",
+    "meaning": "깜짝 놀란, 겁이 난",
+    "line": [
+      "He felt ",
+      "frightened",
+      " during the storm."
+    ],
+    "koLine": [
+      "그는 ",
+      "겁을 먹었어요",
+      " / 폭풍이 치는 동안."
+    ],
+    "context": "처음 날아 보면 겁나는 게 자연스럽다고 설명해요. 노래가 시작되기 전 대사입니다.",
+    "study": true,
+    "verifiedKo": [
+      "들어 봐 / ",
+      "겁이 나기",
+      " 쉬워 / 전에 한 번도 날아 본 적이 없으면."
+    ],
+    "contextRange": [
+      15708,
+      15717
+    ]
+  },
+  "85": {
+    "id": "1Evwgu369Jw",
+    "start": 14,
+    "end": 22,
+    "scriptCue": 14,
+    "contextRange": [
+      14,
+      22
+    ],
+    "source": "RSA 공식 영어 애니메이션",
+    "title": "Brené Brown on Empathy · Royal Society of Arts",
+    "term": "sympathy",
+    "meaning": "동정",
+    "study": true,
+    "line": [
+      "",
+      "sympathy",
+      ""
+    ],
+    "koLine": [
+      "",
+      "동정",
+      ""
+    ],
+    "lessonGlossary": {
+      "senses": [
+        "동정",
+        "안타깝게 여기는 마음"
+      ],
+      "contextSense": 0,
+      "senseNote": "이 영상에서는 상대를 안타깝게 바라보는 동정과, 상대의 입장에서 마음을 이해하려는 공감을 비교해요.",
+      "phraseHeading": "영상 속 표현",
+      "phrasesFirst": true,
+      "featuredPhrase": "sympathy",
+      "phrases": [
+        [
+          "sympathy",
+          "동정"
+        ],
+        [
+          "empathy",
+          "공감"
+        ]
+      ]
+    }
+  },
+  "86": {
+    "id": "UOctVeOug9k",
+    "start": 29746,
+    "end": 29750,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "satisfied",
+    "meaning": "만족한",
+    "line": [
+      "She was ",
+      "satisfied",
+      " with the final result."
+    ],
+    "koLine": [
+      "그녀는 ",
+      "만족했어요",
+      " / 최종 결과에."
+    ],
+    "context": "둘 다 점심을 잃은 상황에서 만족하냐고 반어적으로 물어요.",
+    "study": true,
+    "verifiedKo": [
+      "너는 ",
+      "만족하니",
+      "?"
+    ],
+    "contextRange": [
+      29740,
+      29761
+    ]
+  },
+  "87": {
+    "id": "UOctVeOug9k",
+    "start": 6514,
+    "end": 6517,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "disappointed",
+    "meaning": "실망한, 낙담한",
+    "line": [
+      "He was ",
+      "disappointed",
+      " when the game was canceled."
+    ],
+    "koLine": [
+      "그는 ",
+      "실망했어요",
+      " / 경기가 취소됐을 때."
+    ],
+    "context": "제임스에게 실망했다고 직접 말해요.",
+    "study": true,
+    "verifiedKo": [
+      "우리는 정말 ",
+      "실망했어",
+      " / 너한테, 제임스."
+    ],
+    "contextRange": [
+      6508,
+      6528
+    ]
+  },
+  "89": {
+    "id": "UOctVeOug9k",
+    "start": 7274,
+    "end": 7278,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "calm down",
+    "meaning": "진정하다, 흥분을 가라앉히다",
+    "line": [
+      "Take a breath and ",
+      "calm down",
+      " before you answer."
+    ],
+    "koLine": [
+      "숨을 쉬고 / ",
+      "진정해",
+      " / 답하기 전에."
+    ],
+    "context": "진정하고 깊게 숨을 쉬자고 권해요.",
+    "study": true,
+    "verifiedKo": [
+      "우리 그냥 ",
+      "진정하자",
+      " / 숨을 깊게 쉬어."
+    ],
+    "contextRange": [
+      7267,
+      7289
+    ]
+  },
+  "94": {
+    "id": "YBf9Enamu1E",
+    "start": 26078,
+    "end": 26092,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "scientist",
+    "meaning": "과학자",
+    "line": [
+      "The ",
+      "scientist",
+      " built a machine to study storms."
+    ],
+    "koLine": [
+      "",
+      "과학자는",
+      " 만들었어요 / 기계를 / 폭풍을 연구하려고."
+    ],
+    "context": "",
+    "study": true
+  },
+  "96": {
+    "id": "QwbjPAoTcts",
+    "start": 57,
+    "end": 68,
+    "scriptCue": 55,
+    "contextRange": [
+      55,
+      72
+    ],
+    "source": "Peppa Pig 공식 영어판",
+    "title": "Peppa’s Dentist Adventure · Peppa Pig Official",
+    "term": "dentist",
+    "meaning": "치과의사",
+    "line": [
+      "Peppa, George, the ",
+      "dentist",
+      " will see you now."
+    ],
+    "koLine": [
+      "페파, 조지, / ",
+      "치과의사",
+      " 선생님이 / 이제 너희를 진료할 거야."
+    ],
+    "before": [
+      {
+        "en": "It’s all about potatoes.",
+        "ko": "전부 감자 이야기야."
+      }
+    ],
+    "following": [
+      {
+        "en": "Hooray!",
+        "ko": "와!"
+      }
+    ],
+    "study": false
+  },
+  "106": {
+    "id": "YBf9Enamu1E",
+    "start": 5312,
+    "end": 5326,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "fisherman",
+    "meaning": "어부",
+    "line": [
+      "The ",
+      "fisherman",
+      " pulled an old boot out of the lake."
+    ],
+    "koLine": [
+      "",
+      "어부는",
+      " 건져 올렸어요 / 낡은 장화 한 짝을 / 호수에서."
+    ],
+    "context": "",
+    "study": true
+  },
+  "115": {
+    "id": "LtHLUjVjRv4",
+    "start": 3622,
+    "end": 3636,
+    "scriptCue": 3622,
+    "contextRange": [
+      3620,
+      3640
+    ],
+    "source": "Peppa Pig 공식 영어판",
+    "title": "Peppa Pig Tales · Peppa Pig Official",
+    "term": "astronaut",
+    "meaning": "우주비행사",
+    "line": [
+      "And is that an ",
+      "astronaut",
+      "?"
+    ],
+    "koLine": [
+      "그리고 저건 / ",
+      "우주비행사",
+      "인가?"
+    ],
+    "before": [
+      {
+        "en": "It’s an alien and a robot.",
+        "ko": "외계인과 로봇이네."
+      }
+    ],
+    "following": [
+      {
+        "en": "And everyone really loves blasting through space.",
+        "ko": "그리고 모두가 정말 좋아한대 / 우주를 가로질러 날아가는 걸."
+      }
+    ],
+    "study": false
+  },
+  "121": {
+    "id": "YBf9Enamu1E",
+    "start": 3312,
+    "end": 3326,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "pants",
+    "meaning": "바지",
+    "line": [
+      "These ",
+      "pants",
+      " are too long for Goofy."
+    ],
+    "koLine": [
+      "이 ",
+      "바지는",
+      " 너무 길어요 / 구피에게는."
+    ],
+    "context": "",
+    "study": true
+  },
+  "126": {
+    "id": "YBf9Enamu1E",
+    "start": 3086,
+    "end": 3100,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "uniform",
+    "meaning": "유니폼",
+    "line": [
+      "Each crew member wears a purple ",
+      "uniform",
+      "."
+    ],
+    "koLine": [
+      "승무원은 저마다 입어요 / 보라색 ",
+      "유니폼을",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "127": {
+    "id": "YBf9Enamu1E",
+    "start": 7427,
+    "end": 7441,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "socks",
+    "meaning": "양말",
+    "line": [
+      "He washed his muddy ",
+      "socks",
+      "."
+    ],
+    "koLine": [
+      "그는 빨았어요 / 진흙이 묻은 ",
+      "양말을",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "129": {
+    "id": "YBf9Enamu1E",
+    "start": 16742,
+    "end": 16756,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "gloves",
+    "meaning": "장갑",
+    "line": [
+      "Minnie couldn't find her favorite ",
+      "gloves",
+      "."
+    ],
+    "koLine": [
+      "미니는 찾을 수 없었어요 / 제일 좋아하는 ",
+      "장갑을",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "130": {
+    "id": "o_YV7lSEbO0",
+    "start": 17890,
+    "end": 17904,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "boots",
+    "meaning": "장화, 부츠",
+    "line": [
+      "Minnie put on her green ",
+      "boots",
+      " before she went out."
+    ],
+    "koLine": [
+      "미니는 신었어요 / 초록색 ",
+      "장화를",
+      " / 밖에 나가기 전에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "131": {
+    "id": "UOctVeOug9k",
+    "start": 10081,
+    "end": 10095,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "dress",
+    "meaning": "옷, 드레스",
+    "context": "공주처럼 차려입을 때 입는 드레스를 말해요.",
+    "line": [
+      "She wore a blue ",
+      "dress",
+      " to the party."
+    ],
+    "koLine": [
+      "그녀는 입었어요 / 파란 ",
+      "드레스를",
+      " / 파티에."
+    ],
+    "study": true
+  },
+  "132": {
+    "id": "o_YV7lSEbO0",
+    "start": 12452,
+    "end": 12466,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "scarf",
+    "meaning": "목도리",
+    "line": [
+      "The long ",
+      "scarf",
+      " kept his neck warm."
+    ],
+    "koLine": [
+      "긴 ",
+      "목도리가",
+      " / 그의 목을 따뜻하게 해 줬어요."
+    ],
+    "context": "",
+    "study": true
+  },
+  "138": {
+    "id": "o_YV7lSEbO0",
+    "start": 26277,
+    "end": 26291,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "pocket",
+    "meaning": "주머니",
+    "line": [
+      "Goofy put a handkerchief in his ",
+      "pocket",
+      "."
+    ],
+    "koLine": [
+      "구피는 넣었어요 / 손수건을 / 자기 ",
+      "주머니에",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "148": {
+    "id": "o_YV7lSEbO0",
+    "start": 6718,
+    "end": 6732,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "put on",
+    "meaning": "쓰다",
+    "line": [
+      "Mickey ",
+      "put on",
+      " his thinking cap."
+    ],
+    "koLine": [
+      "미키는 ",
+      "썼어요",
+      " / 생각 모자를."
+    ],
+    "context": "",
+    "study": true
+  },
+  "151": {
+    "id": "YBf9Enamu1E",
+    "start": 439,
+    "end": 453,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "butter",
+    "meaning": "버터",
+    "line": [
+      "Would you like some ",
+      "butter",
+      " on your bread?"
+    ],
+    "koLine": [
+      "",
+      "버터를",
+      " 좀 바를까요 / 빵에?"
+    ],
+    "context": "",
+    "study": true
+  },
+  "152": {
+    "id": "UOctVeOug9k",
+    "start": 27354,
+    "end": 27366,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "bread",
+    "meaning": "빵",
+    "context": "가게에서 빵 두 덩어리를 달라고 해요.",
+    "line": [
+      "They bought fresh ",
+      "bread",
+      " at the market."
+    ],
+    "koLine": [
+      "그들은 샀어요 / 갓 구운 ",
+      "빵을",
+      " / 시장에서."
+    ],
+    "study": true
+  },
+  "156": {
+    "id": "o_YV7lSEbO0",
+    "start": 21545,
+    "end": 21559,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "salt",
+    "meaning": "소금",
+    "line": [
+      "Mickey sprinkled a little ",
+      "salt",
+      " on the ice."
+    ],
+    "koLine": [
+      "미키는 뿌렸어요 / ",
+      "소금을",
+      " 조금 / 얼음 위에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "157": {
+    "id": "o_YV7lSEbO0",
+    "start": 23185,
+    "end": 23199,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "soup",
+    "meaning": "수프",
+    "line": [
+      "A bowl of hot ",
+      "soup",
+      " can warm you up."
+    ],
+    "koLine": [
+      "따뜻한 ",
+      "수프",
+      " 한 그릇은 / 몸을 데워 줄 수 있어요."
+    ],
+    "context": "",
+    "study": true
+  },
+  "158": {
+    "id": "o_YV7lSEbO0",
+    "start": 8800,
+    "end": 8814,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "fish",
+    "meaning": "생선",
+    "line": [
+      "They cooked the ",
+      "fish",
+      " for dinner."
+    ],
+    "koLine": [
+      "그들은 요리했어요 / ",
+      "생선을",
+      " / 저녁으로."
+    ],
+    "context": "",
+    "study": true
+  },
+  "165": {
+    "id": "YBf9Enamu1E",
+    "start": 3127,
+    "end": 3141,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "snack",
+    "meaning": "간식",
+    "line": [
+      "We brought a small ",
+      "snack",
+      " for the trip."
+    ],
+    "koLine": [
+      "우리는 챙겼어요 / 작은 ",
+      "간식을",
+      " / 여행에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "166": {
+    "id": "o_YV7lSEbO0",
+    "start": 3054,
+    "end": 3068,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "egg",
+    "meaning": "달걀",
+    "line": [
+      "She put one ",
+      "egg",
+      " in the mixing bowl."
+    ],
+    "koLine": [
+      "그녀는 넣었어요 / ",
+      "달걀",
+      " 하나를 / 반죽 그릇에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "168": {
+    "id": "o_YV7lSEbO0",
+    "start": 13547,
+    "end": 13561,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "flour",
+    "meaning": "밀가루",
+    "line": [
+      "Add one cup of ",
+      "flour",
+      " to the bowl."
+    ],
+    "koLine": [
+      "넣으세요 / ",
+      "밀가루",
+      " 한 컵을 / 그릇에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "186": {
+    "id": "o_YV7lSEbO0",
+    "start": 13207,
+    "end": 13221,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "basket",
+    "meaning": "바구니",
+    "line": [
+      "The small ",
+      "basket",
+      " is full of apples."
+    ],
+    "koLine": [
+      "작은 ",
+      "바구니는",
+      " / 사과로 가득해요."
+    ],
+    "context": "",
+    "study": true
+  },
+  "194": {
+    "id": "YBf9Enamu1E",
+    "start": 27957,
+    "end": 27971,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "pot",
+    "meaning": "냄비",
+    "line": [
+      "She made onion soup in a large ",
+      "pot",
+      "."
+    ],
+    "koLine": [
+      "그녀는 끓였어요 / 양파 수프를 / 큰 ",
+      "냄비에",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "195": {
+    "id": "o_YV7lSEbO0",
+    "start": 2802,
+    "end": 2816,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "bowl",
+    "meaning": "우묵한 그릇",
+    "line": [
+      "He picked a blue ",
+      "bowl",
+      " for the soup."
+    ],
+    "koLine": [
+      "그는 골랐어요 / 파란 ",
+      "그릇을",
+      " / 수프를 담으려고."
+    ],
+    "context": "",
+    "study": true
+  },
+  "197": {
+    "id": "YBf9Enamu1E",
+    "start": 18243,
+    "end": 18258,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "tray",
+    "meaning": "쟁반",
+    "line": [
+      "The cookies were cooling on a ",
+      "tray",
+      "."
+    ],
+    "koLine": [
+      "쿠키가 식고 있었어요 / ",
+      "쟁반 위에서",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "198": {
+    "id": "o_YV7lSEbO0",
+    "start": 17528,
+    "end": 17542,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "jar",
+    "meaning": "병, 단지",
+    "line": [
+      "Where did you put the cookie ",
+      "jar",
+      "?"
+    ],
+    "koLine": [
+      "어디에 뒀어요 / 쿠키 ",
+      "단지를",
+      "?"
+    ],
+    "context": "",
+    "study": true
+  },
+  "207": {
+    "id": "o_YV7lSEbO0",
+    "start": 13518,
+    "end": 13532,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "recipe",
+    "meaning": "요리법",
+    "line": [
+      "Read the ",
+      "recipe",
+      " before you start baking."
+    ],
+    "koLine": [
+      "읽어 보세요 / ",
+      "요리법을",
+      " / 굽기 시작하기 전에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "211": {
+    "id": "o_YV7lSEbO0",
+    "start": 2073,
+    "end": 2088,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "garden",
+    "meaning": "정원",
+    "line": [
+      "Pluto ran into the ",
+      "garden",
+      "."
+    ],
+    "koLine": [
+      "플루토는 뛰어 들어갔어요 / ",
+      "정원으로",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "213": {
+    "id": "YBf9Enamu1E",
+    "start": 5887,
+    "end": 5901,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "yard",
+    "meaning": "마당",
+    "line": [
+      "The ",
+      "yard",
+      " was covered with fallen leaves."
+    ],
+    "koLine": [
+      "",
+      "마당은",
+      " 덮여 있었어요 / 떨어진 나뭇잎으로."
+    ],
+    "context": "",
+    "study": true
+  },
+  "215": {
+    "id": "o_YV7lSEbO0",
+    "start": 20461,
+    "end": 20475,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "soap",
+    "meaning": "비누",
+    "line": [
+      "Wash your hands with ",
+      "soap",
+      " before lunch."
+    ],
+    "koLine": [
+      "손을 씻으세요 / ",
+      "비누로",
+      " / 점심 전에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "216": {
+    "id": "o_YV7lSEbO0",
+    "start": 25279,
+    "end": 25293,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "towel",
+    "meaning": "수건",
+    "line": [
+      "Daisy dried her hands with a ",
+      "towel",
+      "."
+    ],
+    "koLine": [
+      "데이지는 손을 닦았어요 / ",
+      "수건으로",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "217": {
+    "id": "o_YV7lSEbO0",
+    "start": 18526,
+    "end": 18540,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "curtain",
+    "meaning": "커튼",
+    "line": [
+      "They pulled the ",
+      "curtain",
+      " aside."
+    ],
+    "koLine": [
+      "그들은 걷었어요 / ",
+      "커튼을",
+      " / 옆으로."
+    ],
+    "context": "",
+    "study": true
+  },
+  "218": {
+    "id": "YBf9Enamu1E",
+    "start": 18962,
+    "end": 18977,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "mirror",
+    "meaning": "거울",
+    "line": [
+      "The magic ",
+      "mirror",
+      " showed a faraway castle."
+    ],
+    "koLine": [
+      "마법 ",
+      "거울은",
+      " 보여줬어요 / 멀리 있는 성을."
+    ],
+    "context": "",
+    "study": true
+  },
+  "220": {
+    "id": "o_YV7lSEbO0",
+    "start": 5961,
+    "end": 5977,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "gate",
+    "meaning": "문",
+    "line": [
+      "Please close the ",
+      "gate",
+      " behind you."
+    ],
+    "koLine": [
+      "닫아 주세요 / ",
+      "대문을",
+      " / 지나간 뒤에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "222": {
+    "id": "o_YV7lSEbO0",
+    "start": 29025,
+    "end": 29039,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "roof",
+    "meaning": "지붕",
+    "line": [
+      "We heard a sound on the ",
+      "roof",
+      "."
+    ],
+    "koLine": [
+      "우리는 들었어요 / 소리를 / ",
+      "지붕 위에서",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "228": {
+    "id": "o_YV7lSEbO0",
+    "start": 3556,
+    "end": 3572,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "feed",
+    "meaning": "먹이를 주다",
+    "line": [
+      "What should we ",
+      "feed",
+      " the baby bird?"
+    ],
+    "koLine": [
+      "무슨 ",
+      "먹이를 줘야 할까요",
+      " / 아기 새에게?"
+    ],
+    "context": "",
+    "study": true
+  },
+  "231": {
+    "id": "YBf9Enamu1E",
+    "start": 33712,
+    "end": 33729,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "shelf",
+    "meaning": "선반",
+    "line": [
+      "I found an old book on the top ",
+      "shelf",
+      "."
+    ],
+    "koLine": [
+      "저는 찾았어요 / 오래된 책을 / 맨 위 ",
+      "선반에서",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "232": {
+    "id": "YBf9Enamu1E",
+    "start": 16763,
+    "end": 16777,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "drawer",
+    "meaning": "서랍",
+    "line": [
+      "The clean socks are in the top ",
+      "drawer",
+      "."
+    ],
+    "koLine": [
+      "깨끗한 양말은 있어요 / 맨 위 ",
+      "서랍에",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "243": {
+    "id": "YBf9Enamu1E",
+    "start": 34572,
+    "end": 34586,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "drive",
+    "meaning": "운전하다",
+    "line": [
+      "Don't ",
+      "drive",
+      " when the road is hard to see."
+    ],
+    "koLine": [
+      "",
+      "운전하지",
+      " 마세요 / 도로가 잘 보이지 않을 때는."
+    ],
+    "context": "",
+    "study": true
+  },
+  "245": {
+    "id": "YBf9Enamu1E",
+    "start": 11963,
+    "end": 11977,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "seat",
+    "meaning": "좌석",
+    "line": [
+      "Is this ",
+      "seat",
+      " free?"
+    ],
+    "koLine": [
+      "이 ",
+      "자리",
+      " / 비었나요?"
+    ],
+    "context": "",
+    "study": true
+  },
+  "246": {
+    "id": "YBf9Enamu1E",
+    "start": 402,
+    "end": 416,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "road",
+    "meaning": "도로",
+    "line": [
+      "Stay on the ",
+      "road",
+      " until you see the village."
+    ],
+    "koLine": [
+      "",
+      "길을",
+      " 계속 따라가세요 / 마을이 보일 때까지."
+    ],
+    "context": "",
+    "study": true
+  },
+  "248": {
+    "id": "o_YV7lSEbO0",
+    "start": 18109,
+    "end": 18123,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "bicycle",
+    "meaning": "자전거",
+    "line": [
+      "One wheel fell off the ",
+      "bicycle",
+      "."
+    ],
+    "koLine": [
+      "바퀴 하나가 떨어졌어요 / ",
+      "자전거에서",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "251": {
+    "id": "o_YV7lSEbO0",
+    "start": 16765,
+    "end": 16779,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "cross",
+    "meaning": "건너다",
+    "line": [
+      "Let's ",
+      "cross",
+      " the bridge together."
+    ],
+    "koLine": [
+      "",
+      "건너요",
+      " / 다리를 / 함께."
+    ],
+    "context": "",
+    "study": true
+  },
+  "256": {
+    "id": "YBf9Enamu1E",
+    "start": 150,
+    "end": 164,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "station",
+    "meaning": "역",
+    "line": [
+      "The train is pulling into the ",
+      "station",
+      "."
+    ],
+    "koLine": [
+      "열차가 들어오고 있어요 / ",
+      "역으로",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "257": {
+    "id": "o_YV7lSEbO0",
+    "start": 18120,
+    "end": 18134,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "wheel",
+    "meaning": "바퀴",
+    "line": [
+      "Mickey fixed the loose ",
+      "wheel",
+      "."
+    ],
+    "koLine": [
+      "미키는 고쳤어요 / 헐거운 ",
+      "바퀴를",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "259": {
+    "id": "YBf9Enamu1E",
+    "start": 35863,
+    "end": 35877,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "accident",
+    "meaning": "사고",
+    "line": [
+      "It was an ",
+      "accident",
+      ", so nobody blamed her."
+    ],
+    "koLine": [
+      "그건 ",
+      "사고였어요",
+      " / 그래서 아무도 그녀를 탓하지 않았어요."
+    ],
+    "context": "",
+    "study": true
+  },
+  "269": {
+    "id": "YBf9Enamu1E",
+    "start": 21415,
+    "end": 21432,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "get on",
+    "meaning": "타다",
+    "line": [
+      "Can you help me ",
+      "get on",
+      " the horse?"
+    ],
+    "koLine": [
+      "저를 도와줄래요 / ",
+      "타게",
+      " / 말에?"
+    ],
+    "context": "",
+    "study": true
+  },
+  "271": {
+    "id": "o_YV7lSEbO0",
+    "start": 14682,
+    "end": 14696,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "glue",
+    "meaning": "풀",
+    "line": [
+      "Use some ",
+      "glue",
+      " to attach the paper."
+    ],
+    "koLine": [
+      "",
+      "풀을",
+      " 좀 쓰세요 / 종이를 붙이려면."
+    ],
+    "context": "",
+    "study": true
+  },
+  "272": {
+    "id": "o_YV7lSEbO0",
+    "start": 32010,
+    "end": 32024,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "scissors",
+    "meaning": "가위",
+    "line": [
+      "Cut out the shape with ",
+      "scissors",
+      "."
+    ],
+    "koLine": [
+      "오려 내세요 / 그 모양을 / ",
+      "가위로",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "275": {
+    "id": "o_YV7lSEbO0",
+    "start": 140,
+    "end": 154,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "chair",
+    "meaning": "의자",
+    "line": [
+      "Donald moved the ",
+      "chair",
+      " closer to the table."
+    ],
+    "koLine": [
+      "도널드는 옮겼어요 / ",
+      "의자를",
+      " / 탁자 가까이로."
+    ],
+    "context": "",
+    "study": true
+  },
+  "279": {
+    "id": "YBf9Enamu1E",
+    "start": 21767,
+    "end": 21781,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "calendar",
+    "meaning": "달력",
+    "line": [
+      "Mark the date on your ",
+      "calendar",
+      "."
+    ],
+    "koLine": [
+      "날짜에 표시하세요 / ",
+      "달력에",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "284": {
+    "id": "YBf9Enamu1E",
+    "start": 23172,
+    "end": 23186,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "letter",
+    "meaning": "편지",
+    "line": [
+      "They sent a ",
+      "letter",
+      " from a distant town."
+    ],
+    "koLine": [
+      "그들은 보냈어요 / ",
+      "편지를",
+      " / 먼 마을에서."
+    ],
+    "context": "",
+    "study": true
+  },
+  "288": {
+    "id": "YBf9Enamu1E",
+    "start": 3231,
+    "end": 3245,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "message",
+    "meaning": "메시지",
+    "line": [
+      "A new ",
+      "message",
+      " appeared on the screen."
+    ],
+    "koLine": [
+      "새 ",
+      "메시지가",
+      " 나타났어요 / 화면에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "361": {
+    "id": "YBf9Enamu1E",
+    "start": 11697,
+    "end": 11711,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "bottle",
+    "meaning": "병",
+    "line": [
+      "A genie appeared from the old ",
+      "bottle",
+      "."
+    ],
+    "koLine": [
+      "요정이 나타났어요 / 오래된 ",
+      "병에서",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "373": {
+    "id": "YBf9Enamu1E",
+    "start": 7612,
+    "end": 7626,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "fresh",
+    "meaning": "신선한",
+    "line": [
+      "The shop sells ",
+      "fresh",
+      " fruit every morning."
+    ],
+    "koLine": [
+      "그 가게는 팔아요 / ",
+      "신선한",
+      " 과일을 / 매일 아침."
+    ],
+    "context": "",
+    "study": true
+  },
+  "376": {
+    "id": "YBf9Enamu1E",
+    "start": 24242,
+    "end": 24256,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "cart",
+    "meaning": "손수레",
+    "line": [
+      "They pulled the ",
+      "cart",
+      " up the hill."
+    ],
+    "koLine": [
+      "그들은 끌었어요 / ",
+      "손수레를",
+      " / 언덕 위로."
+    ],
+    "context": "",
+    "study": true
+  },
+  "386": {
+    "id": "o_YV7lSEbO0",
+    "start": 13723,
+    "end": 13737,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "pile",
+    "meaning": "더미",
+    "line": [
+      "Stack the cushions in a ",
+      "pile",
+      "."
+    ],
+    "koLine": [
+      "쿠션을 쌓으세요 / 한 ",
+      "더미로",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "391": {
+    "id": "YBf9Enamu1E",
+    "start": 396,
+    "end": 410,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "clean",
+    "meaning": "청소하다",
+    "line": [
+      "Let's ",
+      "clean",
+      " the mat before the guests arrive."
+    ],
+    "koLine": [
+      "",
+      "닦아요",
+      " / 매트를 / 손님들이 오기 전에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "394": {
+    "id": "YBf9Enamu1E",
+    "start": 410,
+    "end": 424,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "open",
+    "meaning": "열린",
+    "line": [
+      "She kept the window ",
+      "open",
+      " for fresh air."
+    ],
+    "koLine": [
+      "그녀는 창문을 ",
+      "열어 뒀어요",
+      " / 신선한 공기를 들이려고."
+    ],
+    "context": "",
+    "study": true
+  },
+  "395": {
+    "id": "o_YV7lSEbO0",
+    "start": 5333,
+    "end": 5347,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "heavy",
+    "meaning": "무거운",
+    "line": [
+      "They need a ",
+      "heavy",
+      " box to hold the rope in place."
+    ],
+    "koLine": [
+      "그들은 필요해요 / ",
+      "무거운",
+      " 상자가 / 밧줄을 제자리에 두려면."
+    ],
+    "context": "",
+    "study": true
+  },
+  "396": {
+    "id": "YBf9Enamu1E",
+    "start": 3917,
+    "end": 3931,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "full",
+    "meaning": "가득 찬",
+    "line": [
+      "The chest was ",
+      "full",
+      " of gold coins."
+    ],
+    "koLine": [
+      "상자는 ",
+      "가득했어요",
+      " / 금화로."
+    ],
+    "context": "",
+    "study": true
+  },
+  "398": {
+    "id": "o_YV7lSEbO0",
+    "start": 1178,
+    "end": 1192,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "dark",
+    "meaning": "어두운",
+    "line": [
+      "The room is too ",
+      "dark",
+      " to see the key."
+    ],
+    "koLine": [
+      "방이 너무 ",
+      "어두워서",
+      " / 열쇠가 보이지 않아요."
+    ],
+    "context": "",
+    "study": true
+  },
+  "400": {
+    "id": "o_YV7lSEbO0",
+    "start": 2246,
+    "end": 2260,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "round",
+    "meaning": "둥근",
+    "line": [
+      "The ",
+      "round",
+      " balloon floated away."
+    ],
+    "koLine": [
+      "",
+      "둥근",
+      " 풍선이 / 둥둥 날아갔어요."
+    ],
+    "context": "",
+    "study": true
+  },
+  "404": {
+    "id": "o_YV7lSEbO0",
+    "start": 8846,
+    "end": 8860,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "empty",
+    "meaning": "텅 빈",
+    "line": [
+      "The box was ",
+      "empty",
+      " when Donald opened it."
+    ],
+    "koLine": [
+      "상자는 ",
+      "텅 비어 있었어요",
+      " / 도널드가 열었을 때."
+    ],
+    "context": "",
+    "study": true
+  },
+  "413": {
+    "id": "o_YV7lSEbO0",
+    "start": 564,
+    "end": 578,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "square",
+    "meaning": "정사각형",
+    "line": [
+      "Draw a ",
+      "square",
+      " next to the circle."
+    ],
+    "koLine": [
+      "그리세요 / ",
+      "정사각형을",
+      " / 원 옆에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "414": {
+    "id": "o_YV7lSEbO0",
+    "start": 584,
+    "end": 599,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "triangle",
+    "meaning": "삼각형",
+    "line": [
+      "A ",
+      "triangle",
+      " has three corners."
+    ],
+    "koLine": [
+      "",
+      "삼각형에는",
+      " / 꼭짓점이 세 개 있어요."
+    ],
+    "context": "",
+    "study": true
+  },
+  "422": {
+    "id": "o_YV7lSEbO0",
+    "start": 99,
+    "end": 113,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "look",
+    "meaning": "보다",
+    "line": [
+      "",
+      "Look",
+      " at the footprints next to Pluto."
+    ],
+    "koLine": [
+      "",
+      "봐요",
+      " / 플루토 옆의 발자국을."
+    ],
+    "context": "",
+    "study": true
+  },
+  "423": {
+    "id": "o_YV7lSEbO0",
+    "start": 1169,
+    "end": 1183,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "listen",
+    "meaning": "듣다",
+    "line": [
+      "",
+      "Listen",
+      " for the sound behind the door."
+    ],
+    "koLine": [
+      "",
+      "귀 기울여 봐요",
+      " / 문 뒤에서 나는 소리에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "424": {
+    "id": "YBf9Enamu1E",
+    "start": 12836,
+    "end": 12850,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "smell",
+    "meaning": "냄새가 나다",
+    "line": [
+      "These flowers ",
+      "smell",
+      " wonderful."
+    ],
+    "koLine": [
+      "이 꽃들은 ",
+      "향이 나요",
+      " / 아주 좋은."
+    ],
+    "context": "",
+    "study": true
+  },
+  "425": {
+    "id": "o_YV7lSEbO0",
+    "start": 22191,
+    "end": 22205,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "loud",
+    "meaning": "소리가 큰",
+    "line": [
+      "The bell was too ",
+      "loud",
+      " for Pluto."
+    ],
+    "koLine": [
+      "종소리는 너무 ",
+      "컸어요",
+      " / 플루토에게는."
+    ],
+    "context": "",
+    "study": true
+  },
+  "427": {
+    "id": "o_YV7lSEbO0",
+    "start": 23185,
+    "end": 23199,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "feel",
+    "meaning": "느끼다",
+    "line": [
+      "You might ",
+      "feel",
+      " better after some soup."
+    ],
+    "koLine": [
+      "기분이 나아졌다고 ",
+      "느낄",
+      " 수도 있어요 / 수프를 좀 먹고 나면."
+    ],
+    "context": "",
+    "study": true
+  },
+  "430": {
+    "id": "o_YV7lSEbO0",
+    "start": 29044,
+    "end": 29058,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "noise",
+    "meaning": "소음",
+    "line": [
+      "A strange ",
+      "noise",
+      " came from the roof."
+    ],
+    "koLine": [
+      "이상한 ",
+      "소리가",
+      " / 지붕에서 났어요."
+    ],
+    "context": "",
+    "study": true
+  },
+  "435": {
+    "id": "o_YV7lSEbO0",
+    "start": 20674,
+    "end": 20688,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "touch",
+    "meaning": "만지다",
+    "line": [
+      "Don't ",
+      "touch",
+      " the painting with wet hands."
+    ],
+    "koLine": [
+      "",
+      "만지지",
+      " 마세요 / 그림을 / 젖은 손으로."
+    ],
+    "context": "",
+    "study": true
+  },
+  "442": {
+    "id": "o_YV7lSEbO0",
+    "start": 2583,
+    "end": 2597,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "whisper",
+    "meaning": "속삭이다",
+    "line": [
+      "We can ",
+      "whisper",
+      " so we don't wake him."
+    ],
+    "koLine": [
+      "우리는 ",
+      "속삭일",
+      " 수 있어요 / 그를 깨우지 않도록."
+    ],
+    "context": "",
+    "study": true
+  },
+  "446": {
+    "id": "YBf9Enamu1E",
+    "start": 1896,
+    "end": 1910,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "notice",
+    "meaning": "알아차리다",
+    "line": [
+      "Did you ",
+      "notice",
+      " anything different about the house?"
+    ],
+    "koLine": [
+      "",
+      "알아차렸나요",
+      " / 달라진 점을 / 집에서?"
+    ],
+    "context": "",
+    "study": true
+  },
+  "447": {
+    "id": "YBf9Enamu1E",
+    "start": 5137,
+    "end": 5151,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "observe",
+    "meaning": "관찰하다",
+    "line": [
+      "First, ",
+      "observe",
+      " how she balances on her toes."
+    ],
+    "koLine": [
+      "먼저 / ",
+      "관찰하세요",
+      " / 그녀가 발끝으로 어떻게 균형을 잡는지."
+    ],
+    "context": "",
+    "study": true
+  },
+  "448": {
+    "id": "YBf9Enamu1E",
+    "start": 12470,
+    "end": 12485,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "discover",
+    "meaning": "알아내다",
+    "line": [
+      "She may ",
+      "discover",
+      " a skill she never knew she had."
+    ],
+    "koLine": [
+      "그녀는 ",
+      "발견할지도 몰라요",
+      " / 자신에게 있는 줄 몰랐던 재능을."
+    ],
+    "context": "",
+    "study": true
+  },
+  "450": {
+    "id": "YBf9Enamu1E",
+    "start": 23733,
+    "end": 23747,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "focus on",
+    "meaning": "~에 집중하다",
+    "line": [
+      "Try to ",
+      "focus on",
+      " one thing at a time."
+    ],
+    "koLine": [
+      "",
+      "집중해",
+      " 보세요 / 한 번에 한 가지에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "456": {
+    "id": "YBf9Enamu1E",
+    "start": 4484,
+    "end": 4498,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "medicine",
+    "meaning": "약",
+    "line": [
+      "The doctor gave him some ",
+      "medicine",
+      " for his cough."
+    ],
+    "koLine": [
+      "의사는 그에게 줬어요 / ",
+      "약을",
+      " / 기침을 낫게 하려고."
+    ],
+    "context": "",
+    "study": true
+  },
+  "464": {
+    "id": "o_YV7lSEbO0",
+    "start": 30485,
+    "end": 30499,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "patient",
+    "meaning": "환자",
+    "line": [
+      "Dr. Daisy asked the ",
+      "patient",
+      " where it hurt."
+    ],
+    "koLine": [
+      "데이지 의사는 물었어요 / ",
+      "환자에게",
+      " / 어디가 아픈지."
+    ],
+    "context": "",
+    "study": true
+  },
+  "466": {
+    "id": "YBf9Enamu1E",
+    "start": 14189,
+    "end": 14203,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "relax",
+    "meaning": "편히 쉬다",
+    "line": [
+      "We can ",
+      "relax",
+      " at the beach after lunch."
+    ],
+    "koLine": [
+      "우리는 ",
+      "쉴",
+      " 수 있어요 / 해변에서 / 점심을 먹고 나서."
+    ],
+    "context": "",
+    "study": true
+  },
+  "471": {
+    "id": "YBf9Enamu1E",
+    "start": 1272,
+    "end": 1288,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "sneeze",
+    "meaning": "재채기하다",
+    "line": [
+      "Pepper sometimes makes me ",
+      "sneeze",
+      "."
+    ],
+    "koLine": [
+      "후추 때문에 저는 가끔 / ",
+      "재채기를 해요",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "478": {
+    "id": "o_YV7lSEbO0",
+    "start": 11111,
+    "end": 11125,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "emergency",
+    "meaning": "비상사태",
+    "line": [
+      "Call for help in an ",
+      "emergency",
+      "."
+    ],
+    "koLine": [
+      "도움을 요청하세요 / ",
+      "비상시에",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "481": {
+    "id": "YBf9Enamu1E",
+    "start": 1417,
+    "end": 1431,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "trip",
+    "meaning": "여행",
+    "line": [
+      "They took a photo to remember the ",
+      "trip",
+      "."
+    ],
+    "koLine": [
+      "그들은 사진을 찍었어요 / ",
+      "여행을",
+      " 기억하려고."
+    ],
+    "context": "",
+    "study": true
+  },
+  "485": {
+    "id": "YBf9Enamu1E",
+    "start": 25583,
+    "end": 25597,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "flight",
+    "meaning": "비행",
+    "line": [
+      "We need more fuel for the ",
+      "flight",
+      " home."
+    ],
+    "koLine": [
+      "우리는 연료가 더 필요해요 / 집으로 돌아가는 ",
+      "비행에",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "493": {
+    "id": "o_YV7lSEbO0",
+    "start": 751,
+    "end": 765,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "reach",
+    "meaning": "도달하다",
+    "line": [
+      "Can the ladder ",
+      "reach",
+      " the top of the wall?"
+    ],
+    "koLine": [
+      "사다리가 ",
+      "닿을",
+      " 수 있나요 / 담장 꼭대기까지?"
+    ],
+    "context": "",
+    "study": true
+  },
+  "497": {
+    "id": "YBf9Enamu1E",
+    "start": 8247,
+    "end": 8261,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "arrive",
+    "meaning": "도착하다",
+    "line": [
+      "The players will ",
+      "arrive",
+      " before noon."
+    ],
+    "koLine": [
+      "선수들은 ",
+      "도착할",
+      " 거예요 / 정오 전에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "498": {
+    "id": "o_YV7lSEbO0",
+    "start": 29456,
+    "end": 29470,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "land",
+    "meaning": "착륙하다",
+    "line": [
+      "They had to ",
+      "land",
+      " the plane on the island."
+    ],
+    "koLine": [
+      "그들은 ",
+      "착륙시켜야 했어요",
+      " / 비행기를 / 섬에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "503": {
+    "id": "o_YV7lSEbO0",
+    "start": 725,
+    "end": 739,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "check",
+    "meaning": "점검하다",
+    "line": [
+      "Let's ",
+      "check",
+      " the tools before we leave."
+    ],
+    "koLine": [
+      "",
+      "확인해요",
+      " / 도구를 / 우리가 떠나기 전에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "510": {
+    "id": "YBf9Enamu1E",
+    "start": 15550,
+    "end": 15564,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "have a good time",
+    "meaning": "즐겁게 보내다",
+    "line": [
+      "I hope you ",
+      "have a good time",
+      " at the party."
+    ],
+    "koLine": [
+      "저는 바라요 / 네가 ",
+      "즐겁게 보내기를",
+      " / 파티에서."
+    ],
+    "context": "",
+    "study": true
+  },
+  "541": {
+    "id": "YBf9Enamu1E",
+    "start": 2177,
+    "end": 2191,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "stretch",
+    "meaning": "몸을 쭉 뻗다",
+    "line": [
+      "Stand up and ",
+      "stretch",
+      " your arms."
+    ],
+    "koLine": [
+      "일어서서 / 팔을 ",
+      "쭉 뻗으세요",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "542": {
+    "id": "o_YV7lSEbO0",
+    "start": 19876,
+    "end": 19890,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "swim",
+    "meaning": "수영하다",
+    "line": [
+      "Can you ",
+      "swim",
+      " to the other side?"
+    ],
+    "koLine": [
+      "",
+      "수영해서 갈",
+      " 수 있나요 / 반대편으로?"
+    ],
+    "context": "",
+    "study": true
+  },
+  "543": {
+    "id": "YBf9Enamu1E",
+    "start": 36259,
+    "end": 36274,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "kick",
+    "meaning": "발로 차다",
+    "line": [
+      "Don't ",
+      "kick",
+      " the ball near the glass."
+    ],
+    "koLine": [
+      "공을 ",
+      "차지",
+      " 마세요 / 유리창 근처에서."
+    ],
+    "context": "",
+    "study": true
+  },
+  "547": {
+    "id": "YBf9Enamu1E",
+    "start": 10707,
+    "end": 10725,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "prize",
+    "meaning": "상, 상품",
+    "line": [
+      "The first team to finish wins a ",
+      "prize",
+      "."
+    ],
+    "koLine": [
+      "가장 먼저 끝낸 팀이 받아요 / ",
+      "상을",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "550": {
+    "id": "o_YV7lSEbO0",
+    "start": 22650,
+    "end": 22664,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "shoot",
+    "meaning": "슛을 하다",
+    "line": [
+      "Daisy will ",
+      "shoot",
+      " the ball first."
+    ],
+    "koLine": [
+      "데이지가 ",
+      "슛을 할",
+      " 거예요 / 공을 / 먼저."
+    ],
+    "context": "",
+    "study": true
+  },
+  "553": {
+    "id": "YBf9Enamu1E",
+    "start": 20408,
+    "end": 20422,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "baseball",
+    "meaning": "야구",
+    "line": [
+      "We play ",
+      "baseball",
+      " in the park on Saturdays."
+    ],
+    "koLine": [
+      "우리는 ",
+      "야구를",
+      " 해요 / 공원에서 / 토요일마다."
+    ],
+    "context": "",
+    "study": true
+  },
+  "554": {
+    "id": "YBf9Enamu1E",
+    "start": 8396,
+    "end": 8410,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "base",
+    "meaning": "야구의 루",
+    "line": [
+      "The runner slid into second ",
+      "base",
+      "."
+    ],
+    "koLine": [
+      "주자는 미끄러져 들어갔어요 / 2",
+      "루에",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "557": {
+    "id": "YBf9Enamu1E",
+    "start": 8033,
+    "end": 8047,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "throw",
+    "meaning": "던지다",
+    "line": [
+      "Please ",
+      "throw",
+      " the beanbag from behind the line."
+    ],
+    "koLine": [
+      "",
+      "던지세요",
+      " / 콩주머니를 / 선 뒤에서."
+    ],
+    "context": "",
+    "study": true
+  },
+  "558": {
+    "id": "o_YV7lSEbO0",
+    "start": 802,
+    "end": 816,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "catch",
+    "meaning": "잡다",
+    "line": [
+      "Can you ",
+      "catch",
+      " the lamb before it runs away?"
+    ],
+    "koLine": [
+      "",
+      "잡을",
+      " 수 있나요 / 새끼 양을 / 도망가기 전에?"
+    ],
+    "context": "",
+    "study": true
+  },
+  "562": {
+    "id": "o_YV7lSEbO0",
+    "start": 19441,
+    "end": 19455,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "score",
+    "meaning": "점수",
+    "line": [
+      "The ",
+      "score",
+      " was tied after two games."
+    ],
+    "koLine": [
+      "",
+      "점수는",
+      " 같았어요 / 두 경기 뒤에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "567": {
+    "id": "o_YV7lSEbO0",
+    "start": 24127,
+    "end": 24141,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "skate",
+    "meaning": "스케이트를 타다",
+    "line": [
+      "They ",
+      "skate",
+      " across the frozen pond."
+    ],
+    "koLine": [
+      "그들은 ",
+      "스케이트를 타요",
+      " / 얼어붙은 연못을 가로질러."
+    ],
+    "context": "",
+    "study": true
+  },
+  "568": {
+    "id": "o_YV7lSEbO0",
+    "start": 28444,
+    "end": 28458,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "surf",
+    "meaning": "파도를 타다",
+    "line": [
+      "Mickey wants to ",
+      "surf",
+      " when the waves get bigger."
+    ],
+    "koLine": [
+      "미키는 ",
+      "파도를 타고",
+      " 싶어 해요 / 파도가 더 높아지면."
+    ],
+    "context": "",
+    "study": true
+  },
+  "604": {
+    "id": "UOctVeOug9k",
+    "start": 4805,
+    "end": 4816,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "chef",
+    "meaning": "요리사, 주방장",
+    "context": "궁전의 요리사가 만든 음식을 맛있었다고 해요.",
+    "line": [
+      "The ",
+      "chef",
+      " prepared dinner for the royal family."
+    ],
+    "koLine": [
+      "",
+      "요리사는",
+      " 준비했어요 / 저녁을 / 왕실 가족을 위해."
+    ],
+    "study": true
+  },
+  "723": {
+    "id": "YBf9Enamu1E",
+    "start": 12697,
+    "end": 12711,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "thunder",
+    "meaning": "천둥",
+    "line": [
+      "We heard ",
+      "thunder",
+      " in the distance."
+    ],
+    "koLine": [
+      "우리는 들었어요 / ",
+      "천둥을",
+      " / 멀리서."
+    ],
+    "context": "",
+    "study": true
+  },
+  "724": {
+    "id": "YBf9Enamu1E",
+    "start": 26193,
+    "end": 26207,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "lightning",
+    "meaning": "번개",
+    "line": [
+      "A flash of ",
+      "lightning",
+      " lit up the sky."
+    ],
+    "koLine": [
+      "",
+      "번개가",
+      " 번쩍이며 / 하늘을 밝혔어요."
+    ],
+    "context": "",
+    "study": true
+  },
+  "725": {
+    "id": "YBf9Enamu1E",
+    "start": 21005,
+    "end": 21019,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "creature",
+    "meaning": "생물, 피조물",
+    "line": [
+      "The dragon is a mythical ",
+      "creature",
+      "."
+    ],
+    "koLine": [
+      "용은 신화 속 ",
+      "생물이에요",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "726": {
+    "id": "YBf9Enamu1E",
+    "start": 9759,
+    "end": 9773,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "valley",
+    "meaning": "계곡",
+    "line": [
+      "They followed the path down into the ",
+      "valley",
+      "."
+    ],
+    "koLine": [
+      "그들은 길을 따라 내려갔어요 / ",
+      "계곡으로",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "728": {
+    "id": "YBf9Enamu1E",
+    "start": 4089,
+    "end": 4103,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "breeze",
+    "meaning": "산들바람",
+    "line": [
+      "A light ",
+      "breeze",
+      " moved the curtains."
+    ],
+    "koLine": [
+      "가벼운 ",
+      "산들바람이",
+      " / 커튼을 흔들었어요."
+    ],
+    "context": "",
+    "study": true
+  },
+  "729": {
+    "id": "YBf9Enamu1E",
+    "start": 2717,
+    "end": 2735,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "cliff",
+    "meaning": "절벽",
+    "line": [
+      "The wagon stopped near the edge of the ",
+      "cliff",
+      "."
+    ],
+    "koLine": [
+      "마차가 멈췄어요 / ",
+      "절벽",
+      " 끝 가까이에서."
+    ],
+    "context": "",
+    "study": true
+  },
+  "730": {
+    "id": "YBf9Enamu1E",
+    "start": 6985,
+    "end": 7002,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "volcano",
+    "meaning": "화산",
+    "line": [
+      "They saw smoke rising from the ",
+      "volcano",
+      "."
+    ],
+    "koLine": [
+      "그들은 봤어요 / 연기가 피어오르는 걸 / ",
+      "화산에서",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "732": {
+    "id": "UOctVeOug9k",
+    "start": 18946,
+    "end": 18959,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "forest",
+    "meaning": "숲",
+    "context": "후추나무 숲을 지나 하이킹한다고 말해요.",
+    "line": [
+      "We followed a path through the ",
+      "forest",
+      "."
+    ],
+    "koLine": [
+      "우리는 길을 따라갔어요 / ",
+      "숲을",
+      " 지나가는."
+    ],
+    "study": true
+  },
+  "734": {
+    "id": "YBf9Enamu1E",
+    "start": 2525,
+    "end": 2539,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "explore",
+    "meaning": "탐험하다",
+    "line": [
+      "Let's ",
+      "explore",
+      " the island together."
+    ],
+    "koLine": [
+      "",
+      "탐험해요",
+      " / 섬을 / 함께."
+    ],
+    "context": "",
+    "study": true
+  },
+  "736": {
+    "id": "o_YV7lSEbO0",
+    "start": 3422,
+    "end": 3436,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "lake",
+    "meaning": "호수",
+    "line": [
+      "The ducks swam across the ",
+      "lake",
+      "."
+    ],
+    "koLine": [
+      "오리들이 헤엄쳤어요 / ",
+      "호수를",
+      " 가로질러."
+    ],
+    "context": "",
+    "study": true
+  },
+  "738": {
+    "id": "UOctVeOug9k",
+    "start": 15243,
+    "end": 15253,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "river",
+    "meaning": "강",
+    "context": "강을 따라가면 산을 만난다고 길을 알려줘요.",
+    "line": [
+      "A small bridge crosses the ",
+      "river",
+      "."
+    ],
+    "koLine": [
+      "작은 다리가 가로질러요 / ",
+      "강을",
+      "."
+    ],
+    "study": true
+  },
+  "745": {
+    "id": "o_YV7lSEbO0",
+    "start": 13,
+    "end": 27,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "appear",
+    "meaning": "나타나다",
+    "line": [
+      "The clubhouse will ",
+      "appear",
+      " when we say the magic words."
+    ],
+    "koLine": [
+      "클럽하우스가 ",
+      "나타날",
+      " 거예요 / 우리가 마법 주문을 말하면."
+    ],
+    "context": "",
+    "study": true
+  },
+  "749": {
+    "id": "o_YV7lSEbO0",
+    "start": 8243,
+    "end": 8259,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "find out",
+    "meaning": "알아내다",
+    "line": [
+      "Let's ",
+      "find out",
+      " what's in the box."
+    ],
+    "koLine": [
+      "",
+      "알아봐요",
+      " / 상자에 무엇이 있는지."
+    ],
+    "context": "",
+    "study": true
+  },
+  "750": {
+    "id": "o_YV7lSEbO0",
+    "start": 11990,
+    "end": 12006,
+    "source": "Disney Jr. · 미키 마우스 클럽하우스",
+    "title": "Mickey Mouse Clubhouse · Season 1",
+    "term": "right away",
+    "meaning": "곧바로, 즉시",
+    "line": [
+      "We need to go to the tower ",
+      "right away",
+      "."
+    ],
+    "koLine": [
+      "우리는 가야 해요 / 탑으로 / ",
+      "즉시",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "763": {
+    "id": "UOctVeOug9k",
+    "start": 29321,
+    "end": 29333,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "storm",
+    "meaning": "폭풍",
+    "context": "배를 만 밖으로 밀어낼 만큼 큰 폭풍을 이야기해요.",
+    "line": [
+      "A sudden ",
+      "storm",
+      " pushed the boat out to sea."
+    ],
+    "koLine": [
+      "갑작스러운 ",
+      "폭풍이",
+      " 밀어냈어요 / 배를 / 먼바다로."
+    ],
+    "study": true
+  },
+  "781": {
+    "id": "YBf9Enamu1E",
+    "start": 27825,
+    "end": 27839,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "farm",
+    "meaning": "농장",
+    "line": [
+      "We bought fresh cheese from a nearby ",
+      "farm",
+      "."
+    ],
+    "koLine": [
+      "우리는 샀어요 / 신선한 치즈를 / 근처 ",
+      "농장에서",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "783": {
+    "id": "YBf9Enamu1E",
+    "start": 8129,
+    "end": 8143,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "cowboy",
+    "meaning": "카우보이",
+    "line": [
+      "The ",
+      "cowboy",
+      " helped them get the horses ready."
+    ],
+    "koLine": [
+      "",
+      "카우보이는",
+      " 그들을 도왔어요 / 말들을 준비시키도록."
+    ],
+    "context": "",
+    "study": true
+  },
+  "785": {
+    "id": "YBf9Enamu1E",
+    "start": 16273,
+    "end": 16287,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "bull",
+    "meaning": "황소",
+    "line": [
+      "The farmer kept the ",
+      "bull",
+      " behind a strong fence."
+    ],
+    "koLine": [
+      "농부는 뒀어요 / ",
+      "황소를",
+      " / 튼튼한 울타리 뒤에."
+    ],
+    "context": "",
+    "study": true
+  },
+  "786": {
+    "id": "YBf9Enamu1E",
+    "start": 6977,
+    "end": 6991,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "chicken",
+    "meaning": "닭",
+    "line": [
+      "The ",
+      "chicken",
+      " laid an egg in the barn."
+    ],
+    "koLine": [
+      "",
+      "닭은",
+      " 낳았어요 / 알을 / 헛간에서."
+    ],
+    "context": "",
+    "study": true
+  },
+  "792": {
+    "id": "YBf9Enamu1E",
+    "start": 10609,
+    "end": 10624,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "barn",
+    "meaning": "헛간",
+    "line": [
+      "The farmer keeps his tools in the ",
+      "barn",
+      "."
+    ],
+    "koLine": [
+      "농부는 둬요 / 도구를 / ",
+      "헛간에",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "793": {
+    "id": "YBf9Enamu1E",
+    "start": 20703,
+    "end": 20719,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "hay",
+    "meaning": "건초",
+    "line": [
+      "The horses ate ",
+      "hay",
+      " while we cleaned the barn."
+    ],
+    "koLine": [
+      "말들은 먹었어요 / ",
+      "건초를",
+      " / 우리가 헛간을 청소하는 동안."
+    ],
+    "context": "",
+    "study": true
+  },
+  "812": {
+    "id": "YBf9Enamu1E",
+    "start": 6215,
+    "end": 6231,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "fruit",
+    "meaning": "과일",
+    "line": [
+      "What kind of ",
+      "fruit",
+      " is growing on that tree?"
+    ],
+    "koLine": [
+      "어떤 ",
+      "과일이",
+      " 자라고 있나요 / 저 나무에서?"
+    ],
+    "context": "",
+    "study": true
+  },
+  "815": {
+    "id": "YBf9Enamu1E",
+    "start": 19325,
+    "end": 19339,
+    "source": "Disney Jr. · 미키 마우스 펀하우스",
+    "title": "Mickey Mouse Funhouse · Season 1",
+    "term": "seed",
+    "meaning": "씨앗",
+    "line": [
+      "The bird picked up a small ",
+      "seed",
+      "."
+    ],
+    "koLine": [
+      "그 새는 주웠어요 / 작은 ",
+      "씨앗을",
+      "."
+    ],
+    "context": "",
+    "study": true
+  },
+  "1067": {
+    "id": "UOctVeOug9k",
+    "start": 9573,
+    "end": 9585,
+    "source": "Disney Jr. · 소피아 공주",
+    "title": "Sofia the First · Season 1",
+    "term": "library",
+    "meaning": "도서관",
+    "context": "공부하러 도서관에 가자고 제안해요.",
+    "line": [
+      "She went to the ",
+      "library",
+      " to study."
+    ],
+    "koLine": [
+      "그녀는 갔어요 / ",
+      "도서관에",
+      " / 공부하러."
+    ],
+    "study": true
+  }
+}

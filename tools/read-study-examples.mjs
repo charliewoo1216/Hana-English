@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import vm from 'node:vm';
+const html=fs.readFileSync('web/index.html','utf8');
+const script=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].at(-1)[1];
+const elements=new Map();
+const el=()=>({textContent:'',value:'',innerHTML:'',querySelector(sel){return (sel==='[data-official-middle]'||sel==='[data-ted-caption-play]')?{onclick:null}:null},querySelectorAll(){return []},append(){},addEventListener(){},setAttribute(){},replaceChildren(){},insertAdjacentHTML(pos,h){this.innerHTML=h+this.innerHTML}});
+const id=k=>{if(!elements.has(k))elements.set(k,el());return elements.get(k)};
+const context={URLSearchParams,location:{search:''},window:null,document:{getElementById:id,addEventListener(){},body:el()},localStorage:{getItem(){return null}},Audio:class{dataset={};pause(){}},Option:class{},addEventListener(){}};
+context.window=context;
+console.log(JSON.stringify(vm.runInNewContext(script+`;[...basicItems,...middleItems,...completeItems,...samples].filter(w=>w.example).map(({id,example})=>({id,example}))`,context)));
