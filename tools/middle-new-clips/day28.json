@@ -243,6 +243,26 @@
    "context": "구멍 난 바운스 하우스를 꿰매서 고치려는 장면이에요."
   },
   {
+   "n": 827,
+   "video": "qFVh2fTR2XA",
+   "start": 55,
+   "end": 69,
+   "cue": 63,
+   "line": "If you see a bunch of long needles growing out from the same spot, you're probably looking at a |pine tree|!",
+   "ko": "긴 바늘잎이 / 한 자리에서 / 여러 개 나와 있으면, / 아마 |소나무|를 보고 있는 거예요!",
+   "before": [
+    "Pay attention to the needles that grow out from the twig: is there just one needle growing from each spot, or are there little bunches of needles?",
+    "잔가지에서 나오는 바늘잎을 잘 보세요: / 한 자리에 하나만 났나요, / 아니면 작은 다발로 났나요?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a |pine tree|",
+   "exKo": "|소나무|",
+   "context": "나무 종류를 잎으로 구별해 봐요."
+  },
+  {
    "n": 828,
    "video": "p7rdqG8ZzK0",
    "start": 24762,
@@ -517,11 +537,6 @@
    "n": 823,
    "word": "bough",
    "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 827,
-   "word": "pine tree",
-   "reason": "한 곳뿐인데 사람을 부르는 별명(기호 이름)으로 나열한 것이라 소나무 뜻이 아님"
   }
  ],
  "notes": [

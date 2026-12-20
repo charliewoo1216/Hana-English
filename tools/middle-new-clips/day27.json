@@ -162,6 +162,26 @@
    "context": "해를 조금이라도 더 얻으려고 사람들이 일을 서두르려는 장면이에요."
   },
   {
+   "n": 795,
+   "video": "GSmBYqmz4Y4",
+   "start": 154,
+   "end": 165,
+   "cue": 154,
+   "line": "Baby whales are called |calves|, just like baby cows.",
+   "ko": "아기 고래는 |새끼|라고 불러요, / 아기 소를 송아지라고 하는 것처럼요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "And also like cows, whale calves drink the milk that their mothers make inside their bodies until they're old enough to start eating krill.",
+    "그리고 소처럼, / 아기 고래도 / 크릴을 먹을 만큼 클 때까지 / 엄마 젖을 먹어요."
+   ],
+   "exEn": "called |calves|",
+   "exKo": "|새끼|라고 불린다",
+   "context": "아기 고래와 아기 소의 공통점을 알려 줘요."
+  },
+  {
    "n": 796,
    "video": "S6vTpKRvm2w",
    "start": 3169,
@@ -285,23 +305,23 @@
   },
   {
    "n": 806,
-   "video": "PXsPu1uWBng",
-   "start": 392,
-   "end": 401,
-   "cue": 396,
-   "line": "Daddy Pig looks like a |scarecrow|.",
-   "ko": "아빠 돼지는 / |허수아비| 같아요.",
+   "video": "IKOSMzX9I6A",
+   "start": 197,
+   "end": 212,
+   "cue": 205,
+   "line": "So George borrowed an old |scarecrow| and turned it into a frightening scare-cow.",
+   "ko": "그래서 조지는 / 낡은 |허수아비|를 빌려서 / 무서운 '소 쫓는 인형'으로 / 바꿨어요.",
    "before": [
-    "Daddy's scared the birds away!",
-    "아빠가 새들을 / 쫓아냈어!"
+    "But the cows ate his act.",
+    "하지만 소들이 / 그가 하는 걸 다 먹어 버렸어요."
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "like a |scarecrow|",
-   "exKo": "|허수아비| 같은",
-   "context": "아빠가 밭에서 새를 쫓아내는 모습이 우스워요."
+   "exEn": "an old |scarecrow|",
+   "exKo": "낡은 |허수아비|",
+   "context": "소들을 쫓으려고 허수아비를 이용해요."
   },
   {
    "n": 807,
@@ -366,11 +386,6 @@
   }
  ],
  "skipped": [
-  {
-   "n": 795,
-   "word": "calf",
-   "reason": "송아지 뜻 없음. 한 곳뿐인데 늪의 물고기(catfish)를 잘못 적은 것으로 보임"
-  },
   {
    "n": 798,
    "word": "cotton",

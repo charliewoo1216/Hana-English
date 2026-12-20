@@ -328,23 +328,23 @@
   },
   {
    "n": 771,
-   "video": "WcnNYtitN2g",
-   "start": 2092,
-   "end": 2102,
-   "cue": 2092,
-   "line": "When will it stop? Let's listen to the weather |forecast|.",
-   "ko": "비가 언제 그칠까? / 일기 |예보|를 들어 보자.",
+   "video": "se_f5J-A27w",
+   "start": 587,
+   "end": 606,
+   "cue": 596,
+   "line": "What's your |forecast| for tomorrow?",
+   "ko": "내일 날씨는 어떻게 |예보하니|?",
    "before": [
-    "",
-    ""
+    "Now, that sounds like a question for an expert meteorologist. And you're in luck, Benny. We got one right here. What do you say, Lily?",
+    "자, 그건 전문 기상학자에게 / 물어볼 질문 같구나. / 운이 좋네, 베니. / 여기 한 명 있거든. / 어떻게 생각하니, 릴리?"
    ],
    "after": [
-    "This is the weather forecast. It will rain all day.",
-    "일기 예보입니다. / 하루 종일 비가 오겠습니다."
+    "Based on my weather readings, there are still a lot of clouds and high humidity, so I wouldn't be surprised if there is more rain tomorrow.",
+    "제 날씨 측정값으로 보면, / 아직 구름이 많고 습도가 높아서, / 내일 비가 더 와도 / 놀랍지 않을 거예요."
    ],
-   "exEn": "the weather |forecast|",
-   "exKo": "일기 |예보|",
-   "context": "비가 그치기를 기다리며 라디오로 날씨를 확인해요."
+   "exEn": "your |forecast| for tomorrow",
+   "exKo": "내일 날씨 |예보|",
+   "context": "날씨를 관찰하는 아이에게 내일 날씨를 물어봐요."
   },
   {
    "n": 772,
@@ -405,6 +405,26 @@
    "exEn": "|climate| change",
    "exKo": "|기후| 변화",
    "context": "기상 전문가에게 기후 변화가 날씨를 어떻게 바꾸는지 물어봐요."
+  },
+  {
+   "n": 775,
+   "video": "TtoYbMahhag",
+   "start": 512,
+   "end": 531,
+   "cue": 523,
+   "line": "So temperature is 84 |degrees|. Humidity is 5% and wind is 15mph.",
+   "ko": "그러니까 기온은 84|도|. / 습도는 5퍼센트, / 바람은 시속 15마일이에요.",
+   "before": [
+    "and the humidity is 5%. It's very dry here. The wind speed is 15mph.",
+    "그리고 습도는 5퍼센트예요. / 여기는 아주 건조해요. / 풍속은 시속 15마일이에요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "84 |degrees|",
+   "exKo": "84|도|",
+   "context": "나이지리아에 도착해 날씨를 재요."
   },
   {
    "n": 776,
@@ -522,11 +542,6 @@
    "n": 770,
    "word": "gale",
    "reason": "강풍 뜻 없음. 한 곳뿐인데 Chip and Dale의 Dale을 잘못 적은 것"
-  },
-  {
-   "n": 775,
-   "word": "degree",
-   "reason": "온도 단위 뜻 없음. 노래 가사의 college degrees(학위) 한 곳뿐"
   }
  ],
  "notes": [
