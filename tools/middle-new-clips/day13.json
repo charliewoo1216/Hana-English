@@ -125,23 +125,23 @@
   },
   {
    "n": 368,
-   "video": "Rlx1yXhMhYo",
-   "start": 5507,
-   "end": 5520,
-   "cue": 5511,
-   "line": "First, you fold a square |piece| of paper, like so.",
-   "ko": "먼저, 네모난 종이 |한 장|을 접어요, 이렇게.",
+   "video": "PNWu3Gct3Ps",
+   "start": 15211,
+   "end": 15219,
+   "cue": 15212,
+   "line": "All we need is one more |piece| of candy.",
+   "ko": "우리에게 필요한 건 / 사탕 한 |조각|만 더야.",
    "before": [
-    "Let me show you all how to make a little windmill.",
-    "여러분 모두에게 보여 줄게요 / 작은 바람개비 만드는 법을."
+    "",
+    ""
    ],
    "after": [
-    "We make a little snip from each corner...",
-    "모서리마다 가위로 살짝 자르고요..."
+    "And it's only 8:30. Perfect timing.",
+    "게다가 겨우 8시 30분이야. / 딱 맞췄어."
    ],
-   "exEn": "|piece| of paper",
-   "exKo": "종이 |한 장|",
-   "context": "가젤 선생님이 종이 바람개비 만드는 법을 알려 줘요."
+   "exEn": "one more |piece| of candy",
+   "exKo": "사탕 한 |조각| 더",
+   "context": "핼러윈 밤에 사탕을 모으며 하나만 더 있으면 된다고 해요."
   },
   {
    "n": 369,
@@ -249,23 +249,24 @@
   },
   {
    "n": 377,
-   "video": "4C4wlOAscvY",
-   "start": 117,
-   "end": 125,
-   "cue": 122,
-   "line": "But I never have |seafood| at home, actually.",
-   "ko": "그런데 사실 / 집에서는 |해산물|을 절대 안 먹어요.",
+   "video": "yNsRbQln4Vg",
+   "start": 552,
+   "end": 558,
+   "cue": 552,
+   "line": "But they still maintain comprehensive guidelines for harvesting, transporting, and storing |seafood| safely.",
+   "ko": "하지만 그들은 여전히 / 꼼꼼한 지침을 두고 있어요 / |해산물|을 / 안전하게 거두고, 옮기고, 보관하는.",
    "before": [
-    "We sometimes have fish at home. I normally have it once or twice a week.",
-    "우리는 가끔 집에서 생선을 먹어요. / 보통 일주일에 한두 번 먹죠."
+    "",
+    ""
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "never have |seafood|",
-   "exKo": "|해산물|을 절대 안 먹는다",
-   "context": "생선과 해산물을 얼마나 자주 먹는지 이야기해요."
+   "exEn": "storing |seafood| safely",
+   "exKo": "|해산물|을 안전하게 보관하다",
+   "context": "굴을 안전하게 먹는 방법을 이야기해요.",
+   "replace": true
   },
   {
    "n": 378,
@@ -410,6 +411,46 @@
    "context": "마트에서 엄마가 기둥에 소리치는 캔디스를 비꼬며 자리를 떠요."
   },
   {
+   "n": 385,
+   "video": "7u57zTsAi-U",
+   "start": 91,
+   "end": 99,
+   "cue": 91,
+   "line": "You can complement them with a nice |bundle| of leaves from outside.",
+   "ko": "여러분은 / 그것들에 / 밖에서 가져온 / 나뭇잎 한 |다발|을 / 더해 줄 수 있어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a |bundle| of leaves",
+   "exKo": "나뭇잎 한 |다발|",
+   "context": "음식물 퇴비를 잘 만드는 방법을 알려 줘요."
+  },
+  {
+   "n": 387,
+   "video": "pCPHUazfGsc",
+   "start": 383,
+   "end": 392,
+   "cue": 390,
+   "line": "That sounds like the |cash register|.",
+   "ko": "그건 / |금전등록기| 소리 같아.",
+   "before": [
+    "Did you hear that sound? Mom, what was that sound?",
+    "저 소리 들었어? / 엄마, / 저게 무슨 소리예요?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |cash register|",
+   "exKo": "|금전등록기|",
+   "context": "대니얼이 시장에서 계산대 소리를 들어요."
+  },
+  {
    "n": 388,
    "video": "70Y4YLxEhzs",
    "start": 3992,
@@ -474,17 +515,7 @@
   {
    "n": 372,
    "word": "smoked",
-   "reason": "훈제 뜻으로 쓰인 장면 없음. 자막의 \"You smoked\"는 자동 자막이 잘못 들은 것으로 보임"
-  },
-  {
-   "n": 385,
-   "word": "bundle",
-   "reason": "다발·뭉치 뜻 장면 없음. bundle of joy(아기), 상품 이름, bundled up(껴입다)뿐"
-  },
-  {
-   "n": 387,
-   "word": "cash register",
-   "reason": "효과음 설명 (CASH REGISTER BEEPING)뿐. 대사에는 register만 나옴"
+   "reason": "훈제된 뜻의 장면 없음. 담배를 피웠다는 뜻의 smoked뿐"
   }
  ],
  "notes": [

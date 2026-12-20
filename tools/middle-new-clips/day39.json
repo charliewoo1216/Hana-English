@@ -102,6 +102,26 @@
    "context": "파티의 주인공 자리를 놓고 대결이 시작돼요."
   },
   {
+   "n": 1146,
+   "video": "vpQyrDs0Tmo",
+   "start": 139,
+   "end": 144,
+   "cue": 139,
+   "line": "Not all Muslims |pray| five times a day, despite that being a pillar of the faith for many.",
+   "ko": "모든 무슬림이 / 하루에 다섯 번 / |기도하는| 건 아니에요, / 많은 이에게 그게 / 신앙의 기둥이지만요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|pray| five times a day",
+   "exKo": "하루에 다섯 번 |기도하다|",
+   "context": "이슬람교인들의 다양한 신앙생활을 소개해요."
+  },
+  {
    "n": 1147,
    "video": "13kojHv4BV4",
    "start": 889,
@@ -241,6 +261,26 @@
    "exEn": "|rule| your life",
    "exKo": "네 인생을 |지배하다|",
    "context": "고백을 망설이는 친구에게 용기를 주는 장면이에요."
+  },
+  {
+   "n": 1154,
+   "video": "3ttJmCQG57A",
+   "start": 56,
+   "end": 62,
+   "cue": 56,
+   "line": "So okay, I believe in |religious| freedom.",
+   "ko": "그래요, / 저는 |종교의| 자유를 / 믿어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|religious| freedom",
+   "exKo": "|종교의| 자유",
+   "context": "종교의 자유와 그 한계에 대해 이야기를 시작해요."
   },
   {
    "n": 1155,
@@ -566,18 +606,7 @@
    "context": "단서를 바탕으로 숨겨진 입구를 찾고 있어요."
   }
  ],
- "skipped": [
-  {
-   "n": 1146,
-   "word": "pray",
-   "reason": "기도하다 뜻으로 쓰인 장면 없음. praying mantis(사마귀)뿐"
-  },
-  {
-   "n": 1154,
-   "word": "religious",
-   "reason": "자막에 나오는 장면 없음"
-  }
- ],
+ "skipped": [],
  "notes": [
   "1152 empire: 'Ottoman Empire'(오스만 제국)와 ottoman(발 받침 의자)을 이용한 말장난 장면",
   "1166 civilization: 자연에서 돌아오며 '문명 세계'에 인사하는 한마디",

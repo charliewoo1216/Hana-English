@@ -23,23 +23,24 @@
   },
   {
    "n": 38,
-   "video": "MrCklBFENkQ",
-   "start": 11,
-   "end": 22,
-   "cue": 12,
-   "line": "And can I say Dan, you're looking very |slim| - it looks like your diet is working!",
-   "ko": "그리고 댄, 이 말 해도 될까요, / 아주 |날씬해| 보여요 / - 다이어트가 효과가 있나 봐요!",
+   "video": "bSNknhIXKZo",
+   "start": 89,
+   "end": 99,
+   "cue": 89,
+   "line": "Electric eels are long and |slim|, and they can grow up to 8 feet long.",
+   "ko": "전기뱀장어는 / 길고 |날씬해요|, / 그리고 / 8피트까지 자랄 수 있어요.",
    "before": [
-    "Hello.",
-    "안녕하세요."
+    "Even though it is called an eel, it is actually a type of knife fish.",
+    "뱀장어라고 불리지만, / 사실은 / 칼고기의 한 종류예요."
    ],
    "after": [
-    "This is my normal figure - and I have not been on a diet.",
-    "이게 원래 제 몸매예요 / - 다이어트한 적 없어요."
+    "",
+    ""
    ],
-   "exEn": "looking very |slim|",
-   "exKo": "아주 |날씬해| 보이는",
-   "context": "방송을 시작하며 진행자끼리 몸매 이야기로 농담을 주고받아요."
+   "exEn": "long and |slim|",
+   "exKo": "길고 |날씬한|",
+   "context": "신기한 물고기 전기뱀장어를 소개해요.",
+   "replace": true
   },
   {
    "n": 40,
@@ -127,24 +128,24 @@
   },
   {
    "n": 47,
-   "video": "mZZVdQyYwg0",
-   "start": 255,
-   "end": 263,
-   "cue": 259,
-   "replace": true,
-   "line": "Although genetically identical, one twin was overweight, while the other twin was skinny, or very |thin|.",
-   "ko": "유전적으로는 똑같지만, / 쌍둥이 중 한 명은 과체중이었고, / 다른 한 명은 깡마른, 즉 아주 |여윈| 몸이었어요.",
+   "video": "_9YzkKvn1CQ",
+   "start": 1923,
+   "end": 1932,
+   "cue": 1923,
+   "line": "It's got to be the sand tilefish. It's long and |thin|.",
+   "ko": "그건 / 모래 옥돔이 분명해. / 길고 |가늘거든|.",
    "before": [
     "",
     ""
    ],
    "after": [
-    "",
-    ""
+    "See how it blends and can disappear.",
+    "어떻게 주변에 섞여서 / 사라지는지 봐."
    ],
-   "exEn": "very |thin|",
-   "exKo": "아주 |여윈|",
-   "context": "일란성 쌍둥이인데도 몸무게가 크게 달랐던 연구를 소개해요."
+   "exEn": "long and |thin|",
+   "exKo": "길고 |가는|",
+   "context": "바닷속에서 모래 속에 숨는 물고기를 관찰해요.",
+   "replace": true
   },
   {
    "n": 48,
@@ -210,6 +211,26 @@
    "context": "악당이 이상한 발명품을 소개해요."
   },
   {
+   "n": 56,
+   "video": "FS38OfRp--w",
+   "start": 3475,
+   "end": 3492,
+   "cue": 3484,
+   "line": "A shining example of a grownup |middle-aged| star.",
+   "ko": "빛나는 본보기예요 / 다 자란 / |중년의| 별의.",
+   "before": [
+    "And this next one is sensational.",
+    "그리고 이 다음 별은 / 굉장해요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a |middle-aged| star",
+   "exKo": "|중년의| 별",
+   "context": "별을 파는 사람이 다 자란 중년의 별을 소개해요."
+  },
+  {
    "n": 58,
    "video": "AesgRREuCQI",
    "start": 10,
@@ -273,5 +294,11 @@
    "context": "동물마다 먹는 것이 다르다는 이야기로 시작해요."
   }
  ],
- "skipped": []
+ "skipped": [
+  {
+   "n": 55,
+   "word": "sideburns",
+   "reason": "미국 공식 채널 자막 4차례 검색(만화, PBS KIDS, Disney Channel, TED-Ed, 아서, 피니와 퍼브)에서 대사로 나온 장면 없음"
+  }
+ ]
 }

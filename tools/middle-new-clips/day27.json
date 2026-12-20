@@ -223,6 +223,26 @@
    "context": "모래밭에서 발견한 구덩이가 무엇인지 알아보는 장면이에요."
   },
   {
+   "n": 798,
+   "video": "zjK7PWmRRyg",
+   "start": 395,
+   "end": 401,
+   "cue": 395,
+   "line": "And it was those |cotton| textiles that caught the imagination of consumers and filled pockets.",
+   "ko": "그리고 / 바로 그 |면| 직물이 / 소비자들의 마음을 사로잡고 / 주머니를 채웠어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|cotton| textiles",
+   "exKo": "|면| 직물",
+   "context": "산업 혁명이 어떻게 시작됐는지 설명해요."
+  },
+  {
    "n": 799,
    "video": "YBf9Enamu1E",
    "start": 23687,
@@ -241,6 +261,46 @@
    "exEn": "help |Shepherd| Sam",
    "exKo": "|양치기| 샘을 돕다",
    "context": "말썽을 부린 늑대들이 잘못을 뉘우치는 장면이에요."
+  },
+  {
+   "n": 800,
+   "video": "Jf6IokqDsUI",
+   "start": 1940,
+   "end": 1948,
+   "cue": 1940,
+   "line": "Hey Nance, you know you're welcome to live in the |farmhouse|.",
+   "ko": "이봐 낸스, / 알다시피 / |농가|에서 / 같이 살아도 돼.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "live in the |farmhouse|",
+   "exKo": "|농가|에서 살다",
+   "context": "그린 가족이 시골로 돌아가며 할머니에게 말해요."
+  },
+  {
+   "n": 801,
+   "video": "yNsRbQln4Vg",
+   "start": 58,
+   "end": 63,
+   "cue": 58,
+   "line": "Around the first century BC, the Romans actually began to |cultivate| these bivalves.",
+   "ko": "기원전 1세기쯤, / 로마인들은 실제로 / 이 조개들을 / |기르기| 시작했어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|cultivate| these bivalves",
+   "exKo": "이 조개들을 |기르다|",
+   "context": "사람들이 굴을 먹고 기른 역사를 알려 줘요."
   },
   {
    "n": 802,
@@ -305,6 +365,26 @@
    "context": "목장 주인이 자리를 비우는 동안 일을 부탁하는 장면이에요."
   },
   {
+   "n": 805,
+   "video": "VLhtYgISrro",
+   "start": 327,
+   "end": 340,
+   "cue": 334,
+   "line": "Let's put it there next to my cow |pasture| sprint trophy.",
+   "ko": "그걸 거기에 두자 / 내 소 |목장| 달리기 / 트로피 옆에.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "my cow |pasture|",
+   "exKo": "소 |목장|",
+   "context": "트로피를 모아 둔 선반에 새 트로피를 올려요."
+  },
+  {
    "n": 806,
    "video": "IKOSMzX9I6A",
    "start": 197,
@@ -346,6 +426,26 @@
    "context": "농장 사람들이 박람회를 준비하던 이야기를 해요."
   },
   {
+   "n": 808,
+   "video": "2k7----LFJ8",
+   "start": 356,
+   "end": 366,
+   "cue": 356,
+   "line": "And many of the winemakers keep their own personal collections of fossils they find while working in their |vineyards|.",
+   "ko": "그리고 많은 포도주 농부들은 / 자기만의 화석 수집품을 / 갖고 있어요 / |포도밭|에서 일하다가 / 찾은.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "working in their |vineyards|",
+   "exKo": "|포도밭|에서 일하다",
+   "context": "화석이 많이 나오는 프랑스 쥐라 지방을 소개해요."
+  },
+  {
    "n": 809,
    "video": "p7rdqG8ZzK0",
    "start": 2496,
@@ -367,52 +467,27 @@
   },
   {
    "n": 810,
-   "video": "RizLbny9r5E",
-   "start": 2166,
-   "end": 2173,
-   "cue": 2166,
-   "line": "From now on, no one |runs away| from anyone.",
-   "ko": "지금부터는, 아무도 누구한테서도 |도망치지| 않는 거야.",
+   "video": "gJ_QQeeYOJQ",
+   "start": 917,
+   "end": 922,
+   "cue": 917,
+   "line": "I'm worried about Vivian. She |ran away| from me at lunch, and I couldn't find her all day.",
+   "ko": "비비안이 걱정돼. / 점심때 / 나한테서 |도망쳤는데|, / 하루 종일 / 찾을 수가 없었어.",
    "before": [
-    "Okay. New rule.",
-    "좋아. 새 규칙이야."
+    "",
+    ""
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "|runs away| from anyone",
-   "exKo": "누구에게서 |도망치다|",
-   "context": "다툰 친구들이 화해하면서 약속을 정하는 장면이에요."
+   "exEn": "She |ran away| from me.",
+   "exKo": "그녀가 나한테서 |도망쳤다|.",
+   "context": "수줍음 많은 친구가 사라져서 걱정해요.",
+   "replace": true
   }
  ],
- "skipped": [
-  {
-   "n": 798,
-   "word": "cotton",
-   "reason": "면 뜻 없음. cotton candy(솜사탕)이거나 자막이 깨진 곳뿐"
-  },
-  {
-   "n": 800,
-   "word": "farmhouse",
-   "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 801,
-   "word": "cultivate",
-   "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 805,
-   "word": "pasture",
-   "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 808,
-   "word": "vineyard",
-   "reason": "자막에 나오지 않음"
-  }
- ],
+ "skipped": [],
  "notes": [
   "789 buffalo: water buffalo(물소)로 쓰임. 할머니끼리 놀리는 말",
   "791 meadow: 한 문장에 meadow가 두 번 나와 첫 번째만 감쌈",

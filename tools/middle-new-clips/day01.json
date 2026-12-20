@@ -45,24 +45,24 @@
   },
   {
    "n": 15,
-   "video": "2PJwdgVyHr0",
-   "start": 1572,
-   "end": 1584,
-   "cue": 1577,
-   "replace": true,
-   "line": "Yeah, then I'll be the lion tamer, but I'm really |mean|, and that's why you want to run away.",
-   "ko": "응, 그럼 난 사자 조련사 할게, / 근데 난 진짜 |못돼서|, / 그래서 네가 도망가고 싶은 거야.",
+   "video": "uMLQBgSIMcw",
+   "start": 3408,
+   "end": 3414,
+   "cue": 3408,
+   "line": "Maybe I was |mean| to Muffy, but she only cared about herself.",
+   "ko": "어쩌면 내가 머피에게 / |못되게| 굴었는지도 몰라, / 하지만 걔는 / 자기만 생각했어.",
    "before": [
-    "I'll be a circus lion, and I want to run away back to the jungle.",
-    "난 서커스 사자 할래, / 그리고 정글로 도망가고 싶어."
+    "",
+    ""
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "really |mean|",
-   "exKo": "진짜 |못된|",
-   "context": "서커스 놀이를 하며 각자 맡을 역할을 정해요."
+   "exEn": "|mean| to Muffy",
+   "exKo": "머피에게 |못되게| 굴다",
+   "context": "친구와 다툰 프랜신이 아빠와 이야기해요.",
+   "replace": true
   },
   {
    "n": 17,

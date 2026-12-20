@@ -44,23 +44,23 @@
   },
   {
    "n": 873,
-   "video": "QwbjPAoTcts",
-   "start": 1144,
-   "end": 1161,
-   "cue": 1149,
-   "line": "And she flaps her |wings| like this.",
-   "ko": "그리고 |날개|를 이렇게 퍼덕인단다.",
+   "video": "_hJ0gHHwTuM",
+   "start": 3220,
+   "end": 3230,
+   "cue": 3220,
+   "line": "And here are his |wings|, so he can fly high in the sky.",
+   "ko": "그리고 / 이게 그의 |날개|야, / 그래서 / 하늘 높이 / 날 수 있어.",
    "before": [
-    "She moves her head, like this.",
-    "머리를 이렇게 움직이지."
+    "",
+    ""
    ],
    "after": [
-    "And she says, ahem, \"Cuckoo!\"",
-    "그리고 이렇게 말하지, 에헴, \"뻐꾹!\""
+    "",
+    ""
    ],
-   "exEn": "flaps her |wings|",
-   "exKo": "|날개|를 퍼덕이다",
-   "context": "아빠 돼지가 뻐꾸기시계의 뻐꾸기를 흉내 내요."
+   "exEn": "his |wings|",
+   "exKo": "그의 |날개|",
+   "context": "대니얼이 종이로 용 인형을 만들어요."
   },
   {
    "n": 874,
@@ -366,23 +366,23 @@
   },
   {
    "n": 889,
-   "video": "QwbjPAoTcts",
-   "start": 1134,
-   "end": 1143,
-   "cue": 1137,
-   "line": "Daddy, can we see the |cuckoo| now?",
-   "ko": "아빠, 이제 |뻐꾸기|를 볼 수 있어요?",
+   "video": "LLq5fp3SX1I",
+   "start": 8,
+   "end": 21,
+   "cue": 14,
+   "line": "There are more than 100 species of |cuckoo| birds found around the world.",
+   "ko": "전 세계에서 발견되는 / |뻐꾸기|는 / 100종이 넘어요.",
    "before": [
-    "It is nearly nine o'clock.",
-    "거의 아홉 시예요."
+    "But these birds are actually one of the cleverest creatures in the world.",
+    "하지만 / 이 새들은 / 사실 / 세상에서 가장 영리한 동물 중 하나예요."
    ],
    "after": [
-    "You'll see the cuckoo soon.",
-    "곧 뻐꾸기를 보게 될 거야."
+    "",
+    ""
    ],
-   "exEn": "see the |cuckoo|",
-   "exKo": "|뻐꾸기|를 보다",
-   "context": "뻐꾸기시계에서 뻐꾸기가 나오기를 기다려요."
+   "exEn": "|cuckoo| birds",
+   "exKo": "|뻐꾸기|",
+   "context": "다른 새 둥지에 알을 낳는 뻐꾸기를 소개해요."
   },
   {
    "n": 890,
@@ -487,6 +487,26 @@
    "context": "자기가 무서워하는 것들을 줄줄이 늘어놓아요."
   },
   {
+   "n": 895,
+   "video": "qhXNpq0M6TA",
+   "start": 763,
+   "end": 770,
+   "cue": 763,
+   "line": "It says, \"Slow down.\" Oh, and did you see that |cricket| jump?",
+   "ko": "\"천천히\"라고 쓰여 있어. / 오, / 그리고 / 저 |귀뚜라미| 뛰는 거 봤어?",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "that |cricket| jump",
+   "exKo": "그 |귀뚜라미|가 뛰는 것",
+   "context": "블리피가 과학관에서 동물 움직임을 느리게 봐요."
+  },
+  {
    "n": 896,
    "video": "wW5oU5ALh3A",
    "start": 307,
@@ -589,13 +609,7 @@
    "context": "도움을 받은 친구가 고마움을 전해요."
   }
  ],
- "skipped": [
-  {
-   "n": 895,
-   "word": "cricket",
-   "reason": "귀뚜라미 뜻으로 쓰인 대사 없음. 등장인물 이름 Cricket, 스포츠 크리켓, 효과음 설명 (CRICKETS SING)뿐"
-  }
- ],
+ "skipped": [],
  "notes": [
   "872: 자동 자막 \"which bees used to make honey\"를 \"use\"로 고쳐 적음(추정). 하이라이트 맞춤 확인 필요",
   "876: 자막의 두 문장(\"All right, Bingo. You can be the butterfly.\")을 쉼표로 이어 한 문장으로 적음",

@@ -64,6 +64,26 @@
    "context": "바다 섬에 사는 친구가 자기 보물을 자랑해요."
   },
   {
+   "n": 634,
+   "video": "S6vTpKRvm2w",
+   "start": 6985,
+   "end": 6991,
+   "cue": 6986,
+   "line": "You pesky bugs. I am trying to |tan| here.",
+   "ko": "이 성가신 벌레들. / 나 여기서 / |선탠|하려는 중이라고.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "trying to |tan|",
+   "exKo": "|선탠|하려고 하다",
+   "context": "햇볕에 몸을 태우려는데 벌레가 귀찮게 해요."
+  },
+  {
    "n": 635,
    "video": "p7rdqG8ZzK0",
    "start": 13511,
@@ -266,6 +286,26 @@
    "context": "휴가가 취소된 할아버지가 짐을 풀러 가는 장면이에요."
   },
   {
+   "n": 645,
+   "video": "nVGtEkcMPfw",
+   "start": 239,
+   "end": 245,
+   "cue": 242,
+   "line": "That's why I wear |sunscreen|.",
+   "ko": "그래서 나는 / |자외선 차단제|를 발라.",
+   "before": [
+    "Kids get too much sun, they get sunburned.",
+    "아이들은 햇볕을 너무 많이 받으면, / 햇볕에 타."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "wear |sunscreen|",
+   "exKo": "|자외선 차단제|를 바르다",
+   "context": "햇볕에 타지 않으려고 자외선 차단제를 바르는 이유를 말해요."
+  },
+  {
    "n": 646,
    "video": "PNWu3Gct3Ps",
    "start": 19454,
@@ -347,6 +387,26 @@
    "context": "배를 타고 물가로 돌아가려고 해요."
   },
   {
+   "n": 650,
+   "video": "A1dDWlj-pXQ",
+   "start": 879,
+   "end": 886,
+   "cue": 879,
+   "line": "These sure are cute. It's a whole herd |basking in the sun|.",
+   "ko": "정말 귀엽다. / 무리 전체가 / |햇볕을 쬐고| 있어.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "They're perfectly at home in the water or on land.",
+    "그들은 / 물에서도 땅에서도 / 아주 편하게 지내."
+   ],
+   "exEn": "|basking in the sun|",
+   "exKo": "|햇볕을 쬐다|",
+   "context": "크래트 형제가 카피바라 무리를 만나요."
+  },
+  {
    "n": 651,
    "video": "PNWu3Gct3Ps",
    "start": 18621,
@@ -368,23 +428,23 @@
   },
   {
    "n": 652,
-   "video": "uDiZzAxCLCc",
-   "start": 3286,
-   "end": 3294,
-   "cue": 3289,
-   "line": "It's easy to |float| because the board is super floaty!",
-   "ko": "|뜨기|는 쉬워 / 보드가 엄청 잘 뜨니까!",
+   "video": "Kl6ELuJldCA",
+   "start": 1221,
+   "end": 1228,
+   "cue": 1224,
+   "line": "Oh, you know what I've always wanted to do? Make little boats to |float| down it.",
+   "ko": "오, 내가 늘 / 해 보고 싶었던 게 뭔지 알아? / 작은 배를 만들어 / 거기에 |띄워| 보내는 거.",
    "before": [
-    "I'll teach you!",
-    "내가 가르쳐 줄게!"
+    "",
+    ""
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "easy to |float|",
-   "exKo": "|뜨기| 쉬운",
-   "context": "서핑 보드 타는 법을 가르쳐 주는 장면이에요."
+   "exEn": "boats to |float| down it",
+   "exKo": "작은 배를 |띄우다|",
+   "context": "집 안에 만든 강에 작은 배를 띄우자고 해요."
   },
   {
    "n": 653,
@@ -530,42 +590,27 @@
   },
   {
    "n": 660,
-   "video": "0nOeFSgiADc",
-   "start": 1399,
-   "end": 1404,
-   "cue": 1399,
-   "line": "You |throw| it |away|.",
-   "ko": "그건 |버리는| 거야.",
+   "video": "PNWu3Gct3Ps",
+   "start": 15590,
+   "end": 15601,
+   "cue": 15594,
+   "line": "Every year, the children of Gravity Falls |throw away| all of the rejected candy into the dump.",
+   "ko": "해마다, / 그래비티 폴스의 아이들은 / 인기 없는 사탕을 전부 / 쓰레기장에 |버려|.",
    "before": [
-    "Then what do I do with it?",
-    "그럼 이걸 어떻게 해?"
+    "",
+    ""
    ],
    "after": [
-    "Oh.",
-    "아."
+    "",
+    ""
    ],
-   "exEn": "|throw it away|",
-   "exKo": "그것을 |버리다|",
-   "context": "필요 없어진 물건을 어떻게 할지 알려 주는 장면이에요."
+   "exEn": "|throw away| the candy",
+   "exKo": "사탕을 |버리다|",
+   "context": "버려진 사탕들이 모여 복수를 꿈꾸게 된 이유를 말해요.",
+   "replace": true
   }
  ],
- "skipped": [
-  {
-   "n": 634,
-   "word": "suntan",
-   "reason": "suntan은 자막에 없음. tan(태우다)만 몇 번 나오는데 카드와 형태가 다름"
-  },
-  {
-   "n": 645,
-   "word": "sunblock",
-   "reason": "자막 전체에 sunblock이 한 번도 나오지 않음"
-  },
-  {
-   "n": 650,
-   "word": "sunbath",
-   "reason": "자막 전체에 sunbath(sunbathe 포함)가 한 번도 나오지 않음"
-  }
- ],
+ "skipped": [],
  "notes": [
   "633 shell: 자동 자막이고 화면을 확인하지 못해 조개껍데기 수집품인지는 문맥(바다 섬)으로 추정함. 다른 shell 장면은 전부 '껍데기/틀' 뜻이거나 show를 잘못 들은 것",
   "635 raft: 자동 자막의 rubbery raft를 그대로 씀(rubber raft일 수도 있음). 앞뒤 대사는 자막이 깨져 비워 둠",

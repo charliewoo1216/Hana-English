@@ -43,6 +43,26 @@
    "context": "생각지도 못한 하이힐을 선물로 받고 당황해요."
   },
   {
+   "n": 141,
+   "video": "Z8tqY8fX0Ec",
+   "start": 655,
+   "end": 662,
+   "cue": 655,
+   "line": "Also, who would want to wear knitted |stockings|?",
+   "ko": "그리고, / 누가 / 뜨개질한 |긴 양말|을 / 신고 싶겠어요?",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "knitted |stockings|",
+   "exKo": "뜨개질한 |긴 양말|",
+   "context": "옛날 소설 속 여성의 역할을 이야기해요."
+  },
+  {
    "n": 142,
    "video": "HP5OFVvy7NM",
    "start": 183,
@@ -83,6 +103,26 @@
    "exEn": "as plain as |overalls|",
    "exKo": "|멜빵바지|만큼 평범한",
    "context": "평범한 옷을 꾸미는 방법을 알려 줘요."
+  },
+  {
+   "n": 147,
+   "video": "UtDwygqO2xQ",
+   "start": 414,
+   "end": 418,
+   "cue": 414,
+   "line": "Pre-worn |sneakers| for lazy men.",
+   "ko": "미리 신어 둔 |운동화|예요 / 게으른 남자들을 위한.",
+   "before": [
+    "Today's special in our sportswear department.",
+    "오늘의 특가 상품이에요, / 스포츠 의류 매장의."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "pre-worn |sneakers|",
+   "exKo": "미리 신어 둔 |운동화|",
+   "context": "백화점에서 길을 잃은 아이들 위로 안내 방송이 나와요."
   }
  ],
  "skipped": []

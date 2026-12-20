@@ -3,23 +3,23 @@
  "clips": [
   {
    "n": 392,
-   "video": "uDiZzAxCLCc",
-   "start": 1767,
-   "end": 1776,
-   "cue": 1771,
-   "line": "No, it's too |high|.",
-   "ko": "안 돼, 너무 |높아|.",
+   "video": "UOctVeOug9k",
+   "start": 26810,
+   "end": 26820,
+   "cue": 26813,
+   "line": "We rode a Ferris wheel so |high| you could almost see the whole kingdom.",
+   "ko": "우리는 대관람차를 탔어 / 아주 |높아서| / 왕국 전체가 / 거의 보일 정도였어.",
    "before": [
-    "Let me have a go.",
-    "내가 한번 해 볼게."
+    "Oh, Sofia, you missed a great carnival.",
+    "오, 소피아, / 멋진 축제를 놓쳤어."
    ],
    "after": [
-    "What can we do?",
-    "어떻게 하지?"
+    "That high, huh?",
+    "그렇게 높았어?"
    ],
-   "exEn": "too |high|",
-   "exKo": "너무 |높은|",
-   "context": "공이 나무에 걸렸는데 손이 닿지 않아요."
+   "exEn": "so |high|",
+   "exKo": "아주 |높은|",
+   "context": "축제에서 탄 대관람차가 얼마나 높았는지 자랑해요."
   },
   {
    "n": 393,
@@ -351,6 +351,26 @@
    "context": "유니콘을 봤다는 친구에게 어떻게 생겼는지 물어봐요."
   },
   {
+   "n": 417,
+   "video": "70Y4YLxEhzs",
+   "start": 4024,
+   "end": 4031,
+   "cue": 4026,
+   "line": "We have to be nice and |firm|.",
+   "ko": "우리는 / 다정하면서도 |단호해야| 해.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "No more jumping on the couch.",
+    "소파에서 / 더는 뛰면 안 돼."
+   ],
+   "exEn": "nice and |firm|",
+   "exKo": "다정하고 |단호한|",
+   "context": "말썽 부리는 아이들에게 규칙을 단호하게 알려 줘요."
+  },
+  {
    "n": 418,
    "video": "AesgRREuCQI",
    "start": 262,
@@ -390,20 +410,29 @@
    "exEn": "|covered with| blue carbs",
    "exKo": "파란 탄수화물로 |덮인|",
    "context": "빙수를 권하자 시큰둥하게 대꾸하는 장면이에요."
-  }
- ],
- "skipped": [
-  {
-   "n": 417,
-   "word": "firm",
-   "reason": "단단한·회사 뜻 장면 없음. '단호한' 뜻 1건(70Y4YLxEhzs 4023초 \"we have to be nice and firm\")과 Ferb를 잘못 적은 것뿐"
   },
   {
    "n": 420,
-   "word": "prefer A to B",
-   "reason": "prefer ... to ... 형태로 쓰인 장면 없음. prefer 단독만 있음"
+   "video": "p_j3zzO5uvM",
+   "start": 18298,
+   "end": 18306,
+   "cue": 18299,
+   "line": "Oh, the famous film director! Well, I |prefer| the term legendary genius.",
+   "ko": "오, / 그 유명한 영화감독님! / 음, / 나는 / 전설적인 천재라는 말을 / 더 |좋아해요|.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "I |prefer| the term",
+   "exKo": "나는 그 말을 더 |좋아한다|",
+   "context": "미니가 영화감독과 전화 통화를 해요."
   }
  ],
+ "skipped": [],
  "notes": [
   "409 loose: 카드 뜻은 '헐렁한'이지만 장면은 끈이 '풀린/느슨해진' 뜻(come loose).",
   "408 tight: 비교급 tighter, 너트가 꽉 조여 있다는 뜻.",

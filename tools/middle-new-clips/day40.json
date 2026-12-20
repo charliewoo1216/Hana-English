@@ -24,23 +24,24 @@
   },
   {
    "n": 1172,
-   "video": "ssEOLoy8hcw",
-   "start": 372,
-   "end": 386,
-   "cue": 372,
-   "line": "Previous UN climate talks have led to important agreements, such as the commitment to keep |global| warming to 1.5C.",
-   "ko": "이전의 유엔 기후 회담은 / 중요한 합의로 이어졌어요, / |지구| 온난화를 1.5도로 막겠다는 약속 같은.",
+   "video": "WkvPdUtYhX8",
+   "start": 278,
+   "end": 286,
+   "cue": 278,
+   "line": "We do this by understanding some of the causes of climate change and |global| warming.",
+   "ko": "우리는 이렇게 해요 / 기후 변화와 / |지구| 온난화의 / 원인 몇 가지를 이해해서.",
    "before": [
     "",
     ""
    ],
    "after": [
-    "But critics say disagreements now will mean action doesn't happen fast enough.",
-    "하지만 비판하는 사람들은 말해요 / 지금의 의견 차이 때문에 / 행동이 충분히 빨리 이뤄지지 않을 거라고."
+    "",
+    ""
    ],
    "exEn": "|global| warming",
    "exKo": "|지구| 온난화",
-   "context": "기후 회담이 실패한 뉴스를 전하며 지난 합의를 정리해요."
+   "context": "지구가 너무 더워지지 않게 하는 방법을 설명해요.",
+   "replace": true
   },
   {
    "n": 1173,
@@ -81,6 +82,26 @@
    "exEn": "the |National| Gallery",
    "exKo": "|국립| 미술관",
    "context": "화가가 자기 그림이 어디에 전시될지 알려 줘요."
+  },
+  {
+   "n": 1175,
+   "video": "JsFolTWnyAg",
+   "start": 94,
+   "end": 102,
+   "cue": 94,
+   "line": "The Disney Conservation |Fund| helps nonprofit organizations save animals around the world.",
+   "ko": "디즈니 자연 보호 |기금|은 / 비영리 단체들이 / 전 세계 동물을 구하도록 / 도와요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the Disney Conservation |Fund|",
+   "exKo": "디즈니 자연 보호 |기금|",
+   "context": "바다거북을 지키는 활동을 소개해요."
   },
   {
    "n": 1176,
@@ -286,23 +307,23 @@
   },
   {
    "n": 1186,
-   "video": "haBBMpRV1k8",
-   "start": 2941,
-   "end": 2950,
-   "cue": 2943,
-   "line": "Oh, Peppa, sweetheart, let's get you over to the first |aid| tent.",
-   "ko": "아이고, 페파, 얘야, / 응급 |처치| 텐트로 데려다줄게.",
+   "video": "tAvA_cOeeOI",
+   "start": 0,
+   "end": 5,
+   "cue": 0,
+   "line": "This is Crash Course Economics, and today we're talking about foreign |aid|.",
+   "ko": "여기는 크래시 코스 경제학이고, / 오늘은 / 해외 |원조|에 대해 / 이야기해요.",
    "before": [
-    "Uh-oh, my knee!",
-    "아야, 내 무릎!"
+    "",
+    ""
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "first |aid| tent",
-   "exKo": "응급 |처치| 텐트",
-   "context": "넘어져 무릎을 다친 페파를 치료받게 하려는 장면이에요."
+   "exEn": "foreign |aid|",
+   "exKo": "해외 |원조|",
+   "context": "나라가 다른 나라를 돕는 돈에 대해 설명해요."
   },
   {
    "n": 1187,
@@ -404,6 +425,26 @@
    "exEn": "|rescue| Mayor Goodway",
    "exKo": "굿웨이 시장을 |구하다|",
    "context": "구조대가 위험에 빠진 시장을 구하러 가요."
+  },
+  {
+   "n": 1192,
+   "video": "Ph90tKvz4NY",
+   "start": 548,
+   "end": 562,
+   "cue": 548,
+   "line": "We were |immigrants|.",
+   "ko": "우리는 |이민자|였어.",
+   "before": [
+    "We left everything we knew to take a long boat ride to the greatest city in the world, City Island.",
+    "우리는 / 알던 모든 것을 두고 / 긴 배를 타고 왔어 / 세상에서 가장 멋진 도시, / 시티 아일랜드로."
+   ],
+   "after": [
+    "That means we moved here from another country.",
+    "그건 우리가 / 다른 나라에서 / 이곳으로 옮겨 왔다는 뜻이야."
+   ],
+   "exEn": "we were |immigrants|",
+   "exKo": "우리는 |이민자|였다",
+   "context": "에디슨이 가족이 이민 온 이야기를 들려줘요."
   },
   {
    "n": 1193,
@@ -526,6 +567,26 @@
    "context": "다른 세계에서 온 인물이 자기 세계와의 차이를 말해요."
   },
   {
+   "n": 1199,
+   "video": "7qlRjqUMX4E",
+   "start": 571,
+   "end": 579,
+   "cue": 571,
+   "line": "And when the Great War |broke out| in 1914, she set up mobile radiography units.",
+   "ko": "그리고 제1차 세계대전이 / 1914년에 |일어났을| 때, / 그녀는 / 이동식 엑스레이 부대를 / 만들었어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the Great War |broke out|",
+   "exKo": "세계대전이 |일어났다|",
+   "context": "마리 퀴리가 전쟁 중에 한 일을 알려 줘요."
+  },
+  {
    "n": 1200,
    "video": "0vbD8tg28D0",
    "start": 21196,
@@ -546,23 +607,7 @@
    "context": "볼링 경기 규칙을 설명해요."
   }
  ],
- "skipped": [
-  {
-   "n": 1175,
-   "word": "fund",
-   "reason": "fund로 쓰인 장면 없음. funding(자금 지원)만 나오고 그 장면도 문장 시작 시각이 불분명함"
-  },
-  {
-   "n": 1192,
-   "word": "immigrate",
-   "reason": "자막에 나오는 장면 없음"
-  },
-  {
-   "n": 1199,
-   "word": "break out",
-   "reason": "발발하다 뜻으로 쓰인 장면 없음. 전부 '탈출하다, 꺼내다' 뜻"
-  }
- ],
+ "skipped": [],
  "notes": [
   "1173 race: 첫 번째 뜻에 가까운 '종족' 뜻으로 쓰임(전설 속 생물의 종족). 문장이 25단어로 긴 편. 경주 뜻 장면은 아주 많음",
   "1179 population: 동물의 '개체 수' 뜻으로 쓰임(사람 인구 아님)",

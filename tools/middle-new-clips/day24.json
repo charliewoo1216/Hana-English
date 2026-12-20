@@ -333,23 +333,24 @@
   },
   {
    "n": 707,
-   "video": "nszchmr9DFw",
-   "start": 1573,
-   "end": 1581,
-   "cue": 1576,
-   "line": "Come and sit by the |campfire|.",
-   "ko": "이리 와서 |모닥불| 옆에 앉아.",
+   "video": "UOctVeOug9k",
+   "start": 19827,
+   "end": 19835,
+   "cue": 19831,
+   "line": "We'll gather big pieces of wood like we did for the |campfire| and tie them together.",
+   "ko": "큰 나무 조각들을 모으자 / |모닥불| 때처럼 / 그리고 / 그걸 함께 묶는 거야.",
    "before": [
-    "You've gotten heavy.",
-    "너 무거워졌구나."
+    "",
+    ""
    ],
    "after": [
-    "I'm trying.",
-    "그러려고 하고 있어요."
+    "",
+    ""
    ],
-   "exEn": "by the |campfire|",
-   "exKo": "|모닥불| 옆에",
-   "context": "캠핑 놀이를 하며 아이를 불러요."
+   "exEn": "for the |campfire|",
+   "exKo": "|모닥불|을 피우려고",
+   "context": "캠핑에서 배운 방법으로 뗏목을 만들자고 해요.",
+   "replace": true
   },
   {
    "n": 708,
@@ -411,6 +412,46 @@
    "exEn": "|Amusement| Park",
    "exKo": "|놀이|공원",
    "context": "놀이공원 입구에서 안내 방송이 손님을 맞이해요."
+  },
+  {
+   "n": 711,
+   "video": "UOctVeOug9k",
+   "start": 22962,
+   "end": 22971,
+   "cue": 22964,
+   "line": "Cleo's had ponies. Hildy's party had a |merry-go-round|.",
+   "ko": "클리오 파티엔 조랑말이 있었어. / 힐디 파티엔 / |회전목마|가 있었고.",
+   "before": [
+    "See for yourself, Sofia.",
+    "직접 봐, 소피아."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "had a |merry-go-round|",
+   "exKo": "|회전목마|가 있었다",
+   "context": "친구들의 생일 파티를 떠올리며 비교해요."
+  },
+  {
+   "n": 712,
+   "video": "p_j3zzO5uvM",
+   "start": 5596,
+   "end": 5606,
+   "cue": 5596,
+   "line": "Madrid's Rastro |flea market| is great! Oh Mickey, I could spend all day here just shopping.",
+   "ko": "마드리드의 라스트로 |벼룩시장|은 / 멋져! / 오 미키, / 여기서 / 하루 종일 쇼핑만 하며 / 보낼 수 있겠어.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |flea market|",
+   "exKo": "|벼룩시장|",
+   "context": "미니와 미키가 마드리드를 여행해요."
   },
   {
    "n": 713,
@@ -475,23 +516,23 @@
   },
   {
    "n": 717,
-   "video": "WZFagRjAPOc",
-   "start": 3110,
-   "end": 3123,
-   "cue": 3115,
-   "line": "Just watch out for the |rapids|!",
-   "ko": "|급류|만 조심해!",
+   "video": "QcdtyL6WFeY",
+   "start": 2214,
+   "end": 2225,
+   "cue": 2218,
+   "line": "Oh, look at it take those |rapids|. I am a master barge builder.",
+   "ko": "오, / 저게 / 저 |급류|를 타는 것 좀 봐. / 나는 / 최고의 배 만드는 사람이야.",
    "before": [
-    "Just sit back and go with the flow!",
-    "그냥 편히 앉아서 / 물살을 따라가!"
+    "",
+    ""
    ],
    "after": [
-    "It's like a fairground ride!",
-    "놀이공원 놀이 기구 같아!"
+    "",
+    ""
    ],
-   "exEn": "watch out for the |rapids|",
-   "exKo": "|급류|를 조심하다",
-   "context": "배를 타고 강을 따라 내려가며 신나게 소리를 질러요."
+   "exEn": "take those |rapids|",
+   "exKo": "그 |급류|를 타다",
+   "context": "직접 만든 배가 강물을 따라 떠내려가요."
   },
   {
    "n": 718,
@@ -556,19 +597,9 @@
  ],
  "skipped": [
   {
-   "n": 711,
-   "word": "merry-go-round",
-   "reason": "자막에 merry-go-round가 없음. carousel만 한 번 나오는데 카드와 다른 단어"
-  },
-  {
-   "n": 712,
-   "word": "flea market",
-   "reason": "한 번 나오지만 자동 자막이 깨져(oh a rro flea market is great) 문장을 확정할 수 없음"
-  },
-  {
    "n": 715,
    "word": "thermos",
-   "reason": "자막 전체에 thermos가 한 번도 나오지 않음"
+   "reason": "미국 공식 채널 자막 3차례 검색(SciShow, 아서, Molly of Denali, Curious George)에서 대사로 나온 장면 없음"
   }
  ],
  "notes": [

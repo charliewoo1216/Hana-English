@@ -104,23 +104,24 @@
   },
   {
    "n": 936,
-   "video": "MrCklBFENkQ",
-   "start": 27,
-   "end": 37,
-   "cue": 29,
-   "line": "Some of this has to do with my genes - not the ones I wear - but the |cells| in my body that control my development.",
-   "ko": "이 중 일부는 제 유전자와 관련이 있어요 / - 입는 청바지 말고요 - / 제 몸속의 |세포| 말이에요 / 제 성장을 조절하는.",
+   "video": "kcG1F88KQA0",
+   "start": 270,
+   "end": 277,
+   "cue": 270,
+   "line": "Plant and animal |cells| have many things in common as well as many differences.",
+   "ko": "식물 세포와 동물 |세포|는 / 공통점이 많고 / 차이점도 많아요.",
    "before": [
     "",
     ""
    ],
    "after": [
-    "That's what we'll be discussing in this programme.",
-    "그게 이번 방송에서 / 우리가 이야기할 내용이에요."
+    "Animal cells are squishy, moveable, and not regularly shaped.",
+    "동물 세포는 / 말랑하고, 움직이며, / 모양이 일정하지 않아요."
    ],
-   "exEn": "the |cells| in my body",
-   "exKo": "내 몸속의 |세포|",
-   "context": "몸무게가 유전자와 관련 있다는 이야기를 말장난으로 시작해요."
+   "exEn": "animal |cells|",
+   "exKo": "동물 |세포|",
+   "context": "식물 세포와 동물 세포를 비교해요.",
+   "replace": true
   },
   {
    "n": 937,
@@ -224,23 +225,23 @@
   },
   {
    "n": 942,
-   "video": "1fGpkbfo3Ns",
-   "start": 78,
-   "end": 88,
-   "cue": 82,
-   "line": "First, we need to |measure| you.",
-   "ko": "먼저, 네 치수를 |재야| 한단다.",
+   "video": "nVGtEkcMPfw",
+   "start": 195,
+   "end": 205,
+   "cue": 198,
+   "line": "A thermometer is used to |measure| how hot or cold someone is.",
+   "ko": "체온계는 쓰여 / 누가 얼마나 뜨겁거나 차가운지 / |재는| 데.",
    "before": [
-    "This is a clothes shop.",
-    "여기는 옷 가게란다."
+    "But I don't exactly know what it's used for.",
+    "하지만 그게 어디에 쓰이는지는 / 정확히 몰라."
    ],
    "after": [
-    "Now hold your arms out.",
-    "이제 팔을 쭉 뻗어 보렴."
+    "",
+    ""
    ],
-   "exEn": "|measure| you",
-   "exKo": "네 치수를 |재다|",
-   "context": "옷 가게에서 조지의 새 옷을 맞추려고 해요."
+   "exEn": "|measure| how hot",
+   "exKo": "얼마나 뜨거운지 |재다|",
+   "context": "닥이 체온계가 무엇에 쓰이는지 알려 줘요."
   },
   {
    "n": 943,
@@ -326,23 +327,23 @@
   },
   {
    "n": 947,
-   "video": "QwbjPAoTcts",
-   "start": 1900,
-   "end": 1908,
-   "cue": 1902,
-   "line": "And my |vacuum| won't work.",
-   "ko": "그리고 내 |진공|청소기가 작동을 안 해요.",
+   "video": "qZjwKOcGX2U",
+   "start": 4760,
+   "end": 4769,
+   "cue": 4760,
+   "line": "Now the pump takes the air out of the chamber, creating a |vacuum|.",
+   "ko": "이제 펌프가 / 통 안의 공기를 빼내서, / |진공|을 만들어요.",
    "before": [
-    "And the music is broken.",
-    "그리고 음악도 고장 났어요."
+    "",
+    ""
    ],
    "after": [
-    "And my computer has switched off.",
-    "그리고 내 컴퓨터도 꺼졌어."
+    "",
+    ""
    ],
-   "exEn": "my |vacuum|",
-   "exKo": "내 |진공|청소기",
-   "context": "정전이 되어 집 안의 기계들이 모두 멈춘 장면이에요."
+   "exEn": "creating a |vacuum|",
+   "exKo": "|진공|을 만들다",
+   "context": "진공 통에 마시멜로를 넣어 보는 실험을 해요."
   },
   {
    "n": 948,
@@ -387,23 +388,24 @@
   },
   {
    "n": 950,
-   "video": "0nOeFSgiADc",
-   "start": 2645,
-   "end": 2651,
-   "cue": 2647,
-   "line": "Aw, we have to |charge| it, Dad.",
-   "ko": "아, 우리 이거 |충전해야| 해요, 아빠.",
+   "video": "Iv59e3QopC4",
+   "start": 5387,
+   "end": 5395,
+   "cue": 5389,
+   "line": "My phone's dead. Guess I got to buy a new one. Just |charge| it.",
+   "ko": "내 전화기가 꺼졌네. / 새 걸 사야겠다. / 그냥 |충전해|.",
    "before": [
-    "Oh, it's out of battery.",
-    "아, 배터리가 다 됐네."
+    "",
+    ""
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "|charge| it",
-   "exKo": "그것을 |충전하다|",
-   "context": "타고 놀던 장난감이 멈추자 이유를 알아채요."
+   "exEn": "just |charge| it",
+   "exKo": "그냥 |충전하다|",
+   "context": "전화기가 꺼지자 새로 사겠다는 조카를 말려요.",
+   "replace": true
   },
   {
    "n": 951,

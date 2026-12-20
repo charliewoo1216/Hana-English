@@ -3,43 +3,45 @@
  "clips": [
   {
    "n": 601,
-   "video": "0nOeFSgiADc",
-   "start": 3646,
-   "end": 3654,
-   "cue": 3648,
-   "line": "Here, |take| this treasure.",
-   "ko": "자, 이 보물을 |받아|.",
-   "before": [
-    "You have the heart of a hero, my princess.",
-    "너는 영웅의 마음을 가졌어, / 나의 공주야."
-   ],
-   "after": [
-    "It's really magic.",
-    "이건 진짜 마법이야."
-   ],
-   "exEn": "|take| this treasure",
-   "exKo": "이 보물을 |받다|",
-   "context": "겁먹은 공주에게 마법 보물을 건네주는 장면이에요."
-  },
-  {
-   "n": 602,
-   "video": "0nOeFSgiADc",
-   "start": 1103,
-   "end": 1108,
-   "cue": 1103,
-   "line": "What would you like to |order|?",
-   "ko": "무엇을 |주문|하시겠어요?",
+   "video": "W1TBRU9tVfs",
+   "start": 1075,
+   "end": 1080,
+   "cue": 1075,
+   "line": "Here, |take| mine. This game is boring.",
+   "ko": "자, / 내 거 |받아|. / 이 게임 지루해.",
    "before": [
     "",
     ""
    ],
    "after": [
-    "And do you like my dad?",
-    "그리고 우리 아빠를 좋아하세요?"
+    "",
+    ""
    ],
-   "exEn": "like to |order|",
-   "exKo": "|주문|하고 싶다",
-   "context": "식당 놀이를 하며 손님에게 주문을 받아요."
+   "exEn": "|take| mine",
+   "exKo": "내 것을 |받다|",
+   "context": "게임을 같이 하자며 친구에게 조종기를 건네요.",
+   "replace": true
+  },
+  {
+   "n": 602,
+   "video": "0vbD8tg28D0",
+   "start": 10676,
+   "end": 10683,
+   "cue": 10677,
+   "line": "May I take your |order|?",
+   "ko": "|주문|을 / 받아도 될까요?",
+   "before": [
+    "Yes, sir.",
+    "네, 손님."
+   ],
+   "after": [
+    "Affirmative. Got it right here.",
+    "그래. / 여기 있어."
+   ],
+   "exEn": "take your |order|",
+   "exKo": "|주문|을 받다",
+   "context": "밸런타인 선물 가게에서 도널드의 주문을 받아요.",
+   "replace": true
   },
   {
    "n": 603,
@@ -185,23 +187,23 @@
   },
   {
    "n": 611,
-   "video": "Rlx1yXhMhYo",
-   "start": 2237,
-   "end": 2243,
-   "cue": 2237,
-   "line": "Let's |wipe| the table clean.",
-   "ko": "식탁을 깨끗이 |닦자|.",
+   "video": "0vbD8tg28D0",
+   "start": 9999,
+   "end": 10009,
+   "cue": 10002,
+   "line": "Let me prepare the tea. |Wipe| it with a cloth.",
+   "ko": "차를 준비할게요. / 천으로 |닦아요|.",
    "before": [
+    "Oh, we will. Thank you.",
+    "네, 그럴게요. / 고마워요."
+   ],
+   "after": [
     "",
     ""
    ],
-   "after": [
-    "And put our aprons on!",
-    "그리고 앞치마를 두르자!"
-   ],
-   "exEn": "|wipe| the table",
-   "exKo": "식탁을 |닦다|",
-   "context": "피자를 만들기 전에 준비를 해요."
+   "exEn": "|wipe| it with a cloth",
+   "exKo": "천으로 |닦다|",
+   "context": "다도 의식에서 천으로 닦으며 차를 준비해요."
   },
   {
    "n": 612,
@@ -406,23 +408,23 @@
   },
   {
    "n": 622,
-   "video": "Rlx1yXhMhYo",
-   "start": 7199,
-   "end": 7206,
-   "cue": 7201,
-   "line": "Grampy Rabbit is |wrapping| the present.",
-   "ko": "그램피 래빗이 선물을 |포장하고| 있어요.",
+   "video": "0vbD8tg28D0",
+   "start": 17612,
+   "end": 17622,
+   "cue": 17614,
+   "line": "Why, I love ice cream and rainy days, |wrapped| presents, purple daisies, purple anything.",
+   "ko": "글쎄, 난 좋아해 / 아이스크림과 비 오는 날, / |포장된| 선물, / 보라색 데이지, / 보라색이면 뭐든지.",
    "before": [
-    "I just need to wrap it up.",
-    "이제 포장만 하면 돼."
+    "What do you love, Daisy?",
+    "넌 뭘 좋아해, 데이지?"
    ],
    "after": [
-    "Finished!",
-    "다 됐다!"
+    "",
+    ""
    ],
-   "exEn": "|wrapping| the present",
-   "exKo": "선물을 |포장하는|",
-   "context": "아주 큰 선물을 만든 뒤 마무리하는 장면이에요."
+   "exEn": "|wrapped| presents",
+   "exKo": "|포장된| 선물",
+   "context": "그림으로 그릴 만큼 좋아하는 것들을 떠올려 봐요."
   },
   {
    "n": 623,

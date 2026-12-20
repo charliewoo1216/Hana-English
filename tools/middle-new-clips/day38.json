@@ -22,6 +22,26 @@
    "context": "대회 결과 발표를 앞둔 장면이에요."
   },
   {
+   "n": 1112,
+   "video": "VEmOUHxessE",
+   "start": 65,
+   "end": 70,
+   "cue": 65,
+   "line": "So let's look at three reasons why we have political |parties|.",
+   "ko": "그럼 / 세 가지 이유를 / 살펴봐요 / 왜 |정당|이 있는지.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "political |parties|",
+   "exKo": "|정당|",
+   "context": "정당이 왜 생겼는지 설명해요."
+  },
+  {
    "n": 1113,
    "video": "94GlcPlBBqg",
    "start": 267,
@@ -185,23 +205,24 @@
   },
   {
    "n": 1121,
-   "video": "MlHJCNLa__k",
-   "start": 214,
-   "end": 227,
-   "cue": 222,
-   "line": "This means policies that could encourage |illegal| migration.",
-   "ko": "이건 / |불법| 이주를 부추길 수 있는 / 정책을 말해요.",
+   "video": "6mYW0pkvYWA",
+   "start": 126,
+   "end": 134,
+   "cue": 126,
+   "line": "Thankfully, slavery became |illegal| in Missouri not too long after that.",
+   "ko": "다행히, / 그 뒤 오래지 않아 / 미주리주에서 / 노예 제도가 |불법|이 되었어요.",
    "before": [
-    "Many EU leaders also called for an urgent meeting, asking for the end of policies they believe could be pull factors to Europe.",
-    "많은 유럽연합 지도자들도 긴급회의를 요구하며, / 유럽으로 사람들을 끌어들일 수 있다고 보는 / 정책을 끝내라고 했어요."
+    "",
+    ""
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "|illegal| migration",
-   "exKo": "|불법| 이주",
-   "context": "국경을 넘는 이주민 문제를 다룬 뉴스를 설명해요."
+   "exEn": "became |illegal|",
+   "exKo": "|불법|이 되었다",
+   "context": "과학자 조지 워싱턴 카버의 어린 시절을 이야기해요.",
+   "replace": true
   },
   {
    "n": 1122,
@@ -262,6 +283,26 @@
    "exEn": "the |majority| of sounds",
    "exKo": "소리의 |대다수|",
    "context": "만화 스튜디오에서 효과음을 만드는 방법을 소개해요."
+  },
+  {
+   "n": 1125,
+   "video": "UvKHlljB4VU",
+   "start": 19,
+   "end": 26,
+   "cue": 19,
+   "line": "Children aren't immune to the virus SARS-CoV-2, but they do seem to be only a small |minority| of those who test positive.",
+   "ko": "아이들이 / 그 바이러스에 / 면역인 건 아니지만, / 양성 판정을 받은 사람 중 / 아주 |소수|일 뿐인 것 같아요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a small |minority|",
+   "exKo": "아주 |소수|",
+   "context": "코로나19가 아이들에게 어떤 영향을 주는지 설명해요."
   },
   {
    "n": 1126,
@@ -444,6 +485,46 @@
    "context": "책 읽기가 힘들다고 아빠에게 털어놓아요."
   },
   {
+   "n": 1135,
+   "video": "83eJfEFFZ74",
+   "start": 694,
+   "end": 704,
+   "cue": 694,
+   "line": "How can we |compensate| those who we purposefully left behind?",
+   "ko": "우리는 어떻게 / |보상할| 수 있을까요 / 일부러 뒤처지게 만든 / 사람들에게?",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|compensate| those",
+   "exKo": "그들에게 |보상하다|",
+   "context": "오랫동안 기회를 빼앗긴 사람들에게 어떻게 보상할지 물어요."
+  },
+  {
+   "n": 1136,
+   "video": "oRlivmumIE4",
+   "start": 684,
+   "end": 698,
+   "cue": 684,
+   "line": "So, you're a |diplomat|. I bet you've been to all sorts of interesting places.",
+   "ko": "그럼, / 당신은 |외교관|이군요. / 분명 / 온갖 흥미로운 곳에 / 가 봤겠네요.",
+   "before": [
+    "It's so refreshingly simple. Thanks.",
+    "정말 산뜻하게 / 수수하네요. / 고마워요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "you're a |diplomat|",
+   "exKo": "당신은 |외교관|이다",
+   "context": "아서 친구 집 파티에서 어른들이 인사를 나눠요."
+  },
+  {
    "n": 1137,
    "video": "KGiQM_zjE4s",
    "start": 118,
@@ -524,28 +605,7 @@
    "context": "델라 덕에 대한 자료가 거의 없다고 설명해요."
   }
  ],
- "skipped": [
-  {
-   "n": 1112,
-   "word": "party",
-   "reason": "정당 뜻으로 쓰인 장면 없음. 전부 파티(잔치) 뜻"
-  },
-  {
-   "n": 1125,
-   "word": "minority",
-   "reason": "자막에 나오는 장면 없음"
-  },
-  {
-   "n": 1135,
-   "word": "compensate",
-   "reason": "자막에 나오는 장면 없음"
-  },
-  {
-   "n": 1136,
-   "word": "diplomat",
-   "reason": "자막에 나오는 장면 없음"
-  }
- ],
+ "skipped": [],
  "notes": [
   "1118 argue: '다투다' 뜻으로 쓰임(카드의 '논하다, 주장하다'와 다름)",
   "1120 policy: 집안의 '방침' 정도의 가벼운 뜻으로 쓰임",

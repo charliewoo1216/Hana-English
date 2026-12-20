@@ -85,6 +85,46 @@
    "context": "경찰에게 차를 세우게 된 장면이에요."
   },
   {
+   "n": 103,
+   "video": "7NvrAGgoB2I",
+   "start": 879,
+   "end": 889,
+   "cue": 879,
+   "line": "He's looking for a new car |salesman|.",
+   "ko": "아빠는 찾고 있어 / 새 자동차 |판매원|을.",
+   "before": [
+    "You could work for my dad.",
+    "우리 아빠 밑에서 / 일하면 돼."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a new car |salesman|",
+   "exKo": "새 자동차 |판매원|",
+   "context": "돈을 갚으려고 일자리를 찾는 친구에게 아빠 가게를 권해요."
+  },
+  {
+   "n": 104,
+   "video": "7DMu4fVxlxY",
+   "start": 237,
+   "end": 241,
+   "cue": 237,
+   "line": "I'm handcrafted through the hard work of |carpenters|.",
+   "ko": "나는 손으로 만들어졌어 / |목수|들의 / 고된 일로.",
+   "before": [
+    "I'm not an elf. I'm a shelf.",
+    "나는 요정이 아니야. / 나는 선반이야."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the hard work of |carpenters|",
+   "exKo": "|목수|들의 고된 일",
+   "context": "목공 마을의 선반이 자기를 만든 사람들을 소개해요."
+  },
+  {
    "n": 105,
    "video": "Dp73wAtxry8",
    "start": 92,
@@ -125,6 +165,46 @@
    "exEn": "|Soldier|, you've completed boot camp.",
    "exKo": "|군인|, 훈련을 다 마쳤구나.",
    "context": "장난감 군인이 훈련을 끝냈어요."
+  },
+  {
+   "n": 113,
+   "video": "Z8tqY8fX0Ec",
+   "start": 152,
+   "end": 162,
+   "cue": 152,
+   "line": "As she wrote to the |novelist| Elizabeth Gaskell, she felt that the alias gave her daring.",
+   "ko": "그녀가 / |소설가| 엘리자베스 개스켈에게 / 쓴 것처럼, / 그녀는 / 그 가명이 / 자신에게 용기를 준다고 느꼈어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |novelist| Elizabeth Gaskell",
+   "exKo": "|소설가| 엘리자베스 개스켈",
+   "context": "『제인 에어』 작가 샬럿 브론테가 가명을 쓴 이유를 이야기해요."
+  },
+  {
+   "n": 114,
+   "video": "ziXuWy0pL9Y",
+   "start": 109,
+   "end": 121,
+   "cue": 114,
+   "line": "The night the headless |security guard| roams the mall looking for a new head.",
+   "ko": "머리 없는 |경비원|이 / 쇼핑몰을 돌아다니는 밤이야 / 새 머리를 찾아서.",
+   "before": [
+    "That means we're trapped in a dark music store on the scariest night of the year.",
+    "그 말은 / 우리가 / 일 년 중 가장 무서운 밤에 / 깜깜한 악기점에 / 갇혔다는 거야."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |security guard|",
+   "exKo": "|경비원|",
+   "context": "정전으로 가게에 갇힌 친구들이 무서운 이야기를 해요."
   },
   {
    "n": 115,

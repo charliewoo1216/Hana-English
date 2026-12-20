@@ -503,6 +503,26 @@
    "context": "사람들 앞에서 기디언의 잘못을 고발하는 장면이에요."
   },
   {
+   "n": 1106,
+   "video": "cS3jchx0JJs",
+   "start": 237,
+   "end": 244,
+   "cue": 237,
+   "line": "Probably the most famous |moral| from this story is no act of kindness is ever wasted.",
+   "ko": "아마도 / 이 이야기의 / 가장 유명한 |교훈|은 / 어떤 친절도 / 헛되지 않다는 거예요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |moral| from this story",
+   "exKo": "이 이야기의 |교훈|",
+   "context": "사자와 생쥐 우화의 교훈을 정리해요."
+  },
+  {
    "n": 1107,
    "video": "S6vTpKRvm2w",
    "start": 33194,
@@ -583,13 +603,7 @@
    "context": "무서워하면서도 미라를 찾겠다고 다짐해요."
   }
  ],
- "skipped": [
-  {
-   "n": 1106,
-   "word": "moral",
-   "reason": "moral로 쓰인 장면 없음. morally(부사)와 사람 이름 Morales뿐"
-  }
- ],
+ "skipped": [],
  "notes": [
   "1087 duty: 'on duty'(근무 중) 표현으로 쓰임",
   "1088 status: SNS의 '상태' 뜻으로 쓰임(지위 뜻 아님)",

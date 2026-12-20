@@ -23,23 +23,24 @@
   },
   {
    "n": 722,
-   "video": "EiCs_8ZKVJc",
-   "start": 28,
-   "end": 39,
-   "cue": 29,
-   "line": "Fires, heat waves, floods, |hurricanes|, droughts… the list of climate emergencies goes on and on.",
-   "ko": "산불, 폭염, 홍수, |허리케인|, 가뭄… / 기후 위기의 목록은 / 끝없이 이어져요.",
+   "video": "NhOb6Zvj98Y",
+   "start": 310,
+   "end": 316,
+   "cue": 310,
+   "line": "A |hurricane| is a very large and windy storm that can bring lots of rain and thunder.",
+   "ko": "|허리케인|은 / 아주 크고 바람이 센 폭풍이에요 / 많은 비와 천둥을 / 몰고 올 수 있는.",
    "before": [
-    "",
-    ""
+    "What even is a hurricane?",
+    "허리케인이 대체 뭐예요?"
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "floods, |hurricanes|",
-   "exKo": "홍수, |허리케인|",
-   "context": "기후 변화가 마음 건강에 주는 영향을 이야기하며 재난을 나열해요."
+   "exEn": "a |hurricane| is a storm",
+   "exKo": "|허리케인|은 폭풍이다",
+   "context": "기상 캐스터 아빠가 허리케인이 무엇인지 알려 줘요.",
+   "replace": true
   },
   {
    "n": 727,
@@ -164,23 +165,24 @@
   },
   {
    "n": 740,
-   "video": "8RQ0ZiA-mKA",
-   "start": 72,
-   "end": 80,
-   "cue": 75,
-   "line": "They splashed down into the ocean off the |coast| of Florida on Tuesday afternoon.",
-   "ko": "그들은 바다에 내려앉았어요 / 플로리다 |해안| 앞바다에 / 화요일 오후에.",
+   "video": "HhXnRfyUbeQ",
+   "start": 124,
+   "end": 131,
+   "cue": 124,
+   "line": "There are all of these fjords along the |coast|.",
+   "ko": "이 피오르들이 모두 / |해안|을 따라 / 있어요.",
    "before": [
-    "Nine months after they arrived, they're finally back.",
-    "도착한 지 아홉 달 만에, / 그들이 드디어 돌아왔어요."
-   ],
-   "after": [
     "",
     ""
    ],
-   "exEn": "off the |coast| of Florida",
-   "exKo": "플로리다 |해안| 앞바다에",
-   "context": "우주에 오래 머물던 우주비행사들이 지구로 돌아온 뉴스예요."
+   "after": [
+    "That's the part of the land that's right up against the water.",
+    "그건 / 물과 바로 맞닿은 / 땅의 부분이에요."
+   ],
+   "exEn": "along the |coast|",
+   "exKo": "|해안|을 따라",
+   "context": "뉴질랜드의 피오르 지형을 소개해요.",
+   "replace": true
   },
   {
    "n": 741,
@@ -201,6 +203,26 @@
    "exEn": "to understand |tides|",
    "exKo": "|조수 간만|을 이해하려면",
    "context": "밀물과 썰물이 생기는 원리를 설명하기 시작해요."
+  },
+  {
+   "n": 742,
+   "video": "mknStAMia0Q",
+   "start": 122,
+   "end": 135,
+   "cue": 128,
+   "line": "And as our cities and towns expand further, |landslides| become more frequent and more destructive.",
+   "ko": "그리고 도시와 마을이 / 더 넓어지면서, / |산사태|는 / 더 잦고 더 파괴적으로 / 변해요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|landslides| become more frequent",
+   "exKo": "|산사태|가 더 잦아지다",
+   "context": "사람이 땅을 바꾸면 산사태가 늘어난다고 설명해요."
   },
   {
    "n": 743,
@@ -303,13 +325,7 @@
    "context": "연못 속 동물들이 서로 먹고 먹히는 관계를 설명해요."
   }
  ],
- "skipped": [
-  {
-   "n": 742,
-   "word": "landslide",
-   "reason": "산사태 뜻 없음. 선거 압승(win in a landslide) 한 곳뿐"
-  }
- ],
+ "skipped": [],
  "notes": [
   "721 flood: 카드는 명사 '홍수'인데 장면에서는 동사(물이 넘치다)로 쓰임. 명사로 쓰인 대사는 없음",
   "727 polar: 'polar bear'(북극곰)로만 나옴. 그림 제목이라 문장이 길고 관사가 빠져 있음",

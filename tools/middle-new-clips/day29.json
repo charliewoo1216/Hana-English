@@ -163,6 +163,26 @@
    "context": "곰을 세다가 아기 곰도 있다고 알려 줘요."
   },
   {
+   "n": 849,
+   "video": "Xz02S-CizAU",
+   "start": 145,
+   "end": 149,
+   "cue": 145,
+   "line": "Those are the two halves of a |deer|'s foot, called a hoof.",
+   "ko": "그건 / |사슴| 발의 / 두 쪽이에요, / 발굽이라고 하죠.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a |deer|'s foot",
+   "exKo": "|사슴|의 발",
+   "context": "숲에서 동물 발자국을 구별하는 법을 배워요."
+  },
+  {
    "n": 850,
    "video": "_lMkyBg5rbw",
    "start": 1744,
@@ -365,6 +385,26 @@
    "exEn": "a real |dinosaur| tooth",
    "exKo": "진짜 |공룡| 이빨",
    "context": "모험 끝에 얻은 기념품을 보여 줘요."
+  },
+  {
+   "n": 860,
+   "video": "Dere6RXRwNs",
+   "start": 767,
+   "end": 775,
+   "cue": 767,
+   "line": "Mom, look how we cleaned Snowball's |cage|.",
+   "ko": "엄마, / 우리가 스노볼의 |우리|를 / 어떻게 청소했는지 / 보세요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Nice work, you two.",
+    "둘 다 / 잘했구나."
+   ],
+   "exEn": "cleaned the |cage|",
+   "exKo": "|우리|를 청소했다",
+   "context": "대니얼과 친구가 토끼 스노볼을 돌봐요."
   },
   {
    "n": 861,
@@ -571,18 +611,7 @@
    "context": "함께 여행 가기로 한 친구들이 아파서 계획이 틀어져요."
   }
  ],
- "skipped": [
-  {
-   "n": 849,
-   "word": "deer",
-   "reason": "사슴 뜻으로 쓰인 장면 없음. 지명(Deer Creek Road)이거나 자동 자막이 dear 등을 잘못 적은 것"
-  },
-  {
-   "n": 860,
-   "word": "bird cage",
-   "reason": "자막에 나오지 않음"
-  }
- ],
+ "skipped": [],
  "notes": [
   "850: 뒤 문장의 자동 자막 \"like me. Humdinger\"를 \"like Mayor Humdinger\"로 고쳐 적음(추정)",
   "851: 핵심 문장이 한 단어(\"Kangaroo.\")뿐인 동물 알아맞히기 장면",

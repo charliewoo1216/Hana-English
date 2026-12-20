@@ -63,6 +63,26 @@
    "context": "시간이 늦어서 집에 빨리 갈 방법을 찾아요."
   },
   {
+   "n": 247,
+   "video": "9zIO8VVveBU",
+   "start": 2258,
+   "end": 2275,
+   "cue": 2267,
+   "line": "This is Miss Nancy. She's the |fare| agent. I'm buying the tickets today.",
+   "ko": "이분은 낸시 씨예요. / |요금| 담당 직원이에요. / 오늘은 / 제가 표를 사요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |fare| agent",
+   "exKo": "|요금| 담당 직원",
+   "context": "기차를 타고 동물원에 가는 아이가 역 사람들을 소개해요."
+  },
+  {
    "n": 249,
    "video": "13kojHv4BV4",
    "start": 1253,
@@ -124,23 +144,23 @@
   },
   {
    "n": 253,
-   "video": "1fGpkbfo3Ns",
-   "start": 1795,
-   "end": 1800,
-   "cue": 1795,
-   "line": "The train runs on |rails|.",
-   "ko": "기차는 |철로| 위를 달리거든요.",
+   "video": "9nMi1KPB2-Y",
+   "start": 251,
+   "end": 266,
+   "cue": 258,
+   "line": "Thousands of construction workers were needed to clear land and lay |rail| tracks.",
+   "ko": "수천 명의 건설 노동자가 / 필요했어요 / 땅을 고르고 / |철로|를 놓기 위해.",
    "before": [
-    "It's fine.",
-    "괜찮아요."
+    "",
+    ""
    ],
    "after": [
-    "It can't get lost!",
-    "길을 잃을 수가 없어요!"
+    "",
+    ""
    ],
-   "exEn": "runs on |rails|",
-   "exKo": "|철로| 위를 달리다",
-   "context": "기차 운전사가 운전석을 비운 것을 걱정하자 대답해요."
+   "exEn": "lay |rail| tracks",
+   "exKo": "|철로|를 놓다",
+   "context": "미국에 철도가 놓이던 시대를 설명해요."
   },
   {
    "n": 254,
@@ -409,13 +429,7 @@
    "context": "보물을 찾아가는 험한 길을 설명해요."
   }
  ],
- "skipped": [
-  {
-   "n": 247,
-   "word": "fare",
-   "reason": "자막에 fare가 나오는 장면 없음(검색된 1건은 farming을 잘못 적은 것)"
-  }
- ],
+ "skipped": [],
  "notes": [
   "242 stop: 버스 정류장이 아니라 '다음 정차지(들를 곳)' 뜻의 Next stop. bus stop으로 쓰인 대사는 자막에 없음",
   "265 gas: 휘발유 뜻으로 쓰인 것은 노래 가사뿐이라 노래 장면을 씀(manual 자막). 대사에는 'hit the gas'(액셀을 밟다)만 있음",

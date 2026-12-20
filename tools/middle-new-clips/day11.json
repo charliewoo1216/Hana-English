@@ -106,6 +106,47 @@
    "context": "새해 자정까지 깨어 있고 싶다고 졸라요."
   },
   {
+   "n": 317,
+   "video": "Iv59e3QopC4",
+   "start": 14515,
+   "end": 14522,
+   "cue": 14515,
+   "line": "|Turn| right. I said right, Louie, right.",
+   "ko": "오른쪽으로 |돌아|. / 오른쪽이라고 했잖아, 루이, 오른쪽.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "I'm not controlling the armor.",
+    "내가 갑옷을 / 조종하는 게 아니야."
+   ],
+   "exEn": "|turn| right",
+   "exKo": "오른쪽으로 |돌다|",
+   "context": "제멋대로 움직이는 갑옷 안에서 방향을 외쳐요.",
+   "replace": true
+  },
+  {
+   "n": 318,
+   "video": "8R0RBWa46-Y",
+   "start": 59,
+   "end": 68,
+   "cue": 59,
+   "line": "Which you can find at the |drugstore|.",
+   "ko": "그건 살 수 있어요 / |약국|에서.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "So pretty much anyone can use mouth tape.",
+    "그래서 거의 누구나 / 입 테이프를 쓸 수 있어요."
+   ],
+   "exEn": "at the |drugstore|",
+   "exKo": "|약국|에서",
+   "context": "잠잘 때 입에 붙이는 순한 테이프를 어디서 사는지 알려 줘요."
+  },
+  {
    "n": 319,
    "video": "PNWu3Gct3Ps",
    "start": 724,
@@ -128,23 +169,106 @@
   },
   {
    "n": 320,
-   "video": "mZZVdQyYwg0",
-   "start": 1204,
-   "end": 1216,
-   "cue": 1204,
-   "line": "For example, when I walk through the perfume area of a |department store| I always feel a bit nostalgic because I can smell the perfume my first girlfriend used to wear.",
-   "ko": "예를 들어, / |백화점| 향수 코너를 지나갈 때면 / 늘 조금 옛 생각이 나요 / 첫 여자 친구가 뿌리던 향수 냄새가 나서요.",
+   "video": "7DMu4fVxlxY",
+   "start": 126,
+   "end": 138,
+   "cue": 126,
+   "line": "It ought to be. It's a |department store|.",
+   "ko": "그럴 만하지. / 여긴 |백화점|이니까.",
+   "before": [
+    "Wow, this place is huge!",
+    "와, 여기 엄청 크다!"
+   ],
+   "after": [
+    "Well, a department store has different sections for things you can buy.",
+    "음, 백화점에는 / 살 수 있는 물건별로 / 여러 매장이 있어."
+   ],
+   "exEn": "It's a |department store|.",
+   "exKo": "여긴 |백화점|이다.",
+   "context": "망토를 사러 커다란 가게에 들어가요.",
+   "replace": true
+  },
+  {
+   "n": 322,
+   "video": "VsZIYj7evaA",
+   "start": 41,
+   "end": 49,
+   "cue": 41,
+   "line": "Other lights adjust their timing depending on the situation, like if a pedestrian presses a |crosswalk| button.",
+   "ko": "다른 신호등은 / 상황에 따라 / 시간을 바꿔요, / 예를 들어 / 보행자가 |횡단보도| 버튼을 / 누를 때처럼요.",
    "before": [
     "",
     ""
    ],
    "after": [
-    "It's a powerful sensation.",
-    "강렬한 느낌이에요."
+    "",
+    ""
    ],
-   "exEn": "a |department store|",
-   "exKo": "|백화점|",
-   "context": "냄새가 옛 기억을 떠올리게 하는 경험을 이야기해요."
+   "exEn": "a |crosswalk| button",
+   "exKo": "|횡단보도| 버튼",
+   "context": "신호등이 언제 바뀌는지 원리를 설명해요."
+  },
+  {
+   "n": 323,
+   "video": "epHRVoTFuVM",
+   "start": 10,
+   "end": 18,
+   "cue": 10,
+   "line": "So you're sitting at an |intersection| in rush hour traffic, waiting for that light to turn green.",
+   "ko": "여러분이 / 출퇴근 시간에 / |교차로|에 서 있다고 해 봐요, / 신호가 / 초록불로 바뀌기를 / 기다리면서.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "at an |intersection|",
+   "exKo": "|교차로|에서",
+   "context": "신호가 바뀌어도 차가 바로 못 가는 이유를 알아봐요."
+  },
+  {
+   "n": 324,
+   "video": "KGiQM_zjE4s",
+   "start": 2661,
+   "end": 2667,
+   "cue": 2661,
+   "line": "Meanwhile, we will keep |patrolling| the city and won't rest until we've captured him.",
+   "ko": "그동안, / 우리는 / 계속 도시를 |순찰하고| / 그를 잡을 때까지 / 쉬지 않을 거예요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "keep |patrolling| the city",
+   "exKo": "계속 도시를 |순찰하다|",
+   "context": "악당이 풀려나자 시민들에게 안심하라고 방송해요.",
+   "replace": true
+  },
+  {
+   "n": 325,
+   "video": "o_YV7lSEbO0",
+   "start": 11118,
+   "end": 11126,
+   "cue": 11119,
+   "line": "Beep beep. It's Goofy's emergency |signal|!",
+   "ko": "삐 삐. / 구피의 비상 |신호|야!",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Right, but where's it coming from?",
+    "맞아, / 그런데 어디서 나는 거지?"
+   ],
+   "exEn": "emergency |signal|",
+   "exKo": "비상 |신호|",
+   "context": "달에서 구피가 보낸 신호 소리를 들어요.",
+   "replace": true
   },
   {
    "n": 328,

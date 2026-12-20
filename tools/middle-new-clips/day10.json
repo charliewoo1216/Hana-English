@@ -23,23 +23,24 @@
   },
   {
    "n": 274,
-   "video": "0nOeFSgiADc",
-   "start": 741,
-   "end": 748,
-   "cue": 743,
-   "line": "This is my |desk|.",
-   "ko": "여기가 내 |책상|이야.",
+   "video": "Iv59e3QopC4",
+   "start": 20077,
+   "end": 20084,
+   "cue": 20077,
+   "line": "Sir, I was cleaning out my |desk| when suddenly the prototype armor burst from the chamber.",
+   "ko": "사장님, / 제가 |책상|을 정리하고 있었는데 / 갑자기 / 시제품 갑옷이 / 방에서 튀어나왔어요.",
    "before": [
-    "I'm the library lady.",
-    "난 도서관 사서야."
+    "",
+    ""
    ],
    "after": [
-    "I've got a stamp and a computer.",
-    "도장이랑 컴퓨터도 있어."
+    "",
+    ""
    ],
-   "exEn": "my |desk|",
-   "exKo": "내 |책상|",
-   "context": "도서관 놀이를 하며 자기 자리를 소개해요."
+   "exEn": "cleaning out my |desk|",
+   "exKo": "|책상|을 정리하다",
+   "context": "발명가 자이로가 사고가 난 이유를 해명해요.",
+   "replace": true
   },
   {
    "n": 276,
@@ -125,43 +126,44 @@
   },
   {
    "n": 281,
-   "video": "iwfLPYyPSv0",
-   "start": 2476,
-   "end": 2488,
-   "cue": 2480,
-   "line": "Now we put the drawings in an |envelope| and post them to Mr. Potato.",
-   "ko": "이제 그림들을 |봉투|에 넣어서 / 미스터 포테이토에게 부치자.",
+   "video": "qoIbFcYgLOM",
+   "start": 3163,
+   "end": 3178,
+   "cue": 3168,
+   "line": "First, your letter has to go in an |envelope|.",
+   "ko": "먼저, / 네 편지는 / |봉투| 안에 / 들어가야 해.",
    "before": [
-    "Oh, excellent!",
-    "오, 훌륭해!"
+    "Now, let's get your letter ready to mail.",
+    "이제, / 편지를 부칠 준비를 하자."
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "in an |envelope|",
-   "exKo": "|봉투|에",
-   "context": "채소 그림을 그려 방송국에 보내려고 해요."
+   "exEn": "go in an |envelope|",
+   "exKo": "|봉투| 안에 들어가다",
+   "context": "아빠에게 보낼 편지를 엄마와 함께 부칠 준비를 해요."
   },
   {
    "n": 282,
-   "video": "w5HVWjxuTAo",
-   "start": 0,
-   "end": 10,
-   "cue": 0,
-   "line": "Here's how you make a DIY four-part art |folder|.",
-   "ko": "직접 만드는 네 칸짜리 미술 |서류철|은 / 이렇게 만들어요.",
+   "video": "158aX-gyHU4",
+   "start": 368,
+   "end": 372,
+   "cue": 368,
+   "line": "Now that you're all organized, you can put all of this information into your college preparation |folder|!",
+   "ko": "이제 / 다 정리했으니, / 이 모든 정보를 / 대학 준비 |서류철|에 / 넣으면 돼요!",
    "before": [
     "",
     ""
    ],
    "after": [
-    "Fold the first piece of card vertically in half like this.",
-    "첫 번째 판지를 / 이렇게 세로로 반 접으세요."
+    "",
+    ""
    ],
-   "exEn": "art |folder|",
-   "exKo": "미술 |서류철|",
-   "context": "그림을 넣어 둘 서류철을 직접 만드는 방법을 알려 줘요."
+   "exEn": "a college preparation |folder|",
+   "exKo": "대학 준비 |서류철|",
+   "context": "대학 지원 서류를 정리하는 방법을 알려 줘요.",
+   "replace": true
   },
   {
    "n": 283,
@@ -306,24 +308,45 @@
    "context": "낯선 기계가 날아다니는 것을 보고 물어봐요."
   },
   {
-   "n": 293,
-   "video": "w5HVWjxuTAo",
-   "start": 17,
-   "end": 27,
-   "cue": 22,
-   "line": "Secure the edges by |stapling| the ends like this.",
-   "ko": "끝부분을 이렇게 |스테이플러로 찍어서| / 가장자리를 고정하세요.",
+   "n": 292,
+   "video": "g2BrTenhkX4",
+   "start": 8,
+   "end": 19,
+   "cue": 11,
+   "line": "That's what our contestants will be doing today on three epic stunt courses constructed from ordinary |school supplies|.",
+   "ko": "그게 바로 / 오늘 / 참가자들이 할 일이에요 / 평범한 |학용품|으로 만든 / 세 개의 멋진 묘기 코스에서.",
    "before": [
-    "Open the card out and place the first piece of card inside.",
-    "판지를 펼치고 / 첫 번째 판지를 안에 넣으세요."
+    "With summer coming to a close, it's time to hit the books!",
+    "여름이 끝나 가니, / 공부할 시간이에요!"
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "|stapling| the ends",
-   "exKo": "끝을 |스테이플러로 고정하기|",
-   "context": "종이 서류철의 가장자리를 단단히 붙이는 단계예요."
+   "exEn": "ordinary |school supplies|",
+   "exKo": "평범한 |학용품|",
+   "context": "자동차들이 학용품으로 만든 코스에서 묘기 대회를 열어요."
+  },
+  {
+   "n": 293,
+   "video": "S6vTpKRvm2w",
+   "start": 17868,
+   "end": 17875,
+   "cue": 17870,
+   "line": "Quick, could you hand me that |staple| gun right over there? Thank you.",
+   "ko": "빨리, / 저기 있는 / |스테이플| 건 좀 / 건네줄래? / 고마워.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a |staple| gun",
+   "exKo": "|스테이플| 건",
+   "context": "박사가 딸의 생일 선물을 만들어요.",
+   "replace": true
   },
   {
    "n": 294,
@@ -386,6 +409,46 @@
    "context": "선생님이 직업 체험 행사를 안내해요."
   },
   {
+   "n": 297,
+   "video": "P_KgSWBMYXU",
+   "start": 39,
+   "end": 47,
+   "cue": 39,
+   "line": "NASA mailed astronauts the print file for a wrench, and astronauts |printed it out| in space.",
+   "ko": "NASA는 / 우주비행사들에게 / 렌치 출력 파일을 보냈고, / 우주비행사들은 / 우주에서 그걸 |출력했어요|.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|printed it out|",
+   "exKo": "그것을 |출력했다|",
+   "context": "3D 프린터로 무엇을 만들 수 있는지 알려 줘요."
+  },
+  {
+   "n": 298,
+   "video": "juLEHLdS4r0",
+   "start": 100,
+   "end": 111,
+   "cue": 108,
+   "line": "Oh my gosh, Mabel, I think this |copier| can copy human beings.",
+   "ko": "세상에, / 메이블, / 이 |복사기|는 / 사람을 복사할 수 있나 봐.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "this |copier|",
+   "exKo": "이 |복사기|",
+   "context": "딥퍼가 이상한 복사기를 발견해요."
+  },
+  {
    "n": 299,
    "video": "KGiQM_zjE4s",
    "start": 5035,
@@ -426,23 +489,7 @@
    "context": "아이들이 낸 서류를 살펴본 어른이 감탄하며 말해요."
   }
  ],
- "skipped": [
-  {
-   "n": 292,
-   "word": "stationery",
-   "reason": "자막에 나오는 장면 없음"
-  },
-  {
-   "n": 297,
-   "word": "printout",
-   "reason": "자막에 나오는 장면 없음"
-  },
-  {
-   "n": 298,
-   "word": "photocopy",
-   "reason": "자막에 나오는 장면 없음"
-  }
- ],
+ "skipped": [],
  "notes": [
   "293 staple: 카드 뜻은 동사 '스테이플러로 고정시키다'인데 장면은 명사 'staple gun'(철심을 박는 도구). staple이 동사로 쓰인 대사는 자막에 없음. 맞지 않으면 빼도 됨",
   "285 seal: 도장이 아니라 '봉인' 뜻(미라를 가둬 둔 봉인선)",

@@ -106,6 +106,27 @@
    "context": "손가락에 닿으면 멈추는 안전 톱을 설명해요."
   },
   {
+   "n": 346,
+   "video": "YBf9Enamu1E",
+   "start": 11179,
+   "end": 11187,
+   "cue": 11179,
+   "line": "That looks like a long list of |chores| to do, Mickey. Why don't you let us help?",
+   "ko": "그건 / 해야 할 |집안일| 목록이 / 길어 보이네, 미키. / 우리가 / 도와주면 어때?",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Thanks, Goof.",
+    "고마워, 구피."
+   ],
+   "exEn": "a long list of |chores|",
+   "exKo": "긴 |집안일| 목록",
+   "context": "성의 일을 혼자 맡은 미키를 친구들이 도우려 해요.",
+   "replace": true
+  },
+  {
    "n": 348,
    "video": "YBf9Enamu1E",
    "start": 10629,

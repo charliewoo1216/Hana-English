@@ -65,5 +65,11 @@
    "context": "운동과 마음 건강에 대한 이야기를 마무리해요."
   }
  ],
- "skipped": []
+ "skipped": [
+  {
+   "n": 88,
+   "word": "amused",
+   "reason": "형용사 amused가 대사로 쓰인 장면 없음. 자막의 (AMUSED CHUCKLE) 같은 효과음 표시, 라이브 쇼 이름뿐"
+  }
+ ]
 }

@@ -45,23 +45,23 @@
   },
   {
    "n": 663,
-   "video": "Rlx1yXhMhYo",
-   "start": 3207,
-   "end": 3217,
-   "cue": 3210,
-   "line": "|Blow| out the candles, Grandpa!",
-   "ko": "촛불을 |불어서| 끄세요, 할아버지!",
+   "video": "jEOFc6Zok2o",
+   "start": 1030,
+   "end": 1048,
+   "cue": 1038,
+   "line": "The faster the wind |blows|, the higher the kite can fly.",
+   "ko": "바람이 더 빨리 |불수록|, / 연은 더 높이 / 날 수 있어.",
    "before": [
-    "Happy birthday, Grandpa Pig!",
-    "생신 축하해요, 할아버지 돼지!"
+    "Now the wind is blowing faster. And now the kite is flying higher.",
+    "이제 바람이 더 빨리 불어. / 그리고 이제 연이 더 높이 날아."
    ],
    "after": [
-    "Hooray!",
-    "만세!"
+    "",
+    ""
    ],
-   "exEn": "|blow| out the candles",
-   "exKo": "촛불을 |불어| 끄다",
-   "context": "생일 케이크가 나오자 아이들이 외쳐요."
+   "exEn": "the wind |blows|",
+   "exKo": "바람이 |분다|",
+   "context": "바람의 세기와 연이 나는 높이를 관찰해요."
   },
   {
    "n": 664,
@@ -229,23 +229,24 @@
   },
   {
    "n": 672,
-   "video": "nszchmr9DFw",
-   "start": 4448,
-   "end": 4452,
-   "cue": 4448,
-   "line": "The |Easter| Bunny's coming.",
-   "ko": "|부활절| 토끼가 올 거야.",
+   "video": "70Y4YLxEhzs",
+   "start": 7284,
+   "end": 7292,
+   "cue": 7288,
+   "line": "They're all gone, even my messy one. No eggs means no |Easter| egg hunt.",
+   "ko": "다 사라졌어, / 내 엉망인 것까지. / 달걀이 없으면 / |부활절| 달걀 찾기도 없어.",
    "before": [
-    "Big sleep tonight, kids.",
-    "오늘 밤은 푹 자야 해, 얘들아."
+    "",
+    ""
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "the |Easter| Bunny",
-   "exKo": "|부활절| 토끼",
-   "context": "부활절 전날 밤 아이들을 재우며 말해요."
+   "exEn": "|Easter| egg hunt",
+   "exKo": "|부활절| 달걀 찾기",
+   "context": "색칠한 달걀이 모두 사라져 걱정해요.",
+   "replace": true
   },
   {
    "n": 673,

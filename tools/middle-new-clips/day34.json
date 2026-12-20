@@ -64,6 +64,26 @@
    "context": "산속에서 길을 찾고 있어요."
   },
   {
+   "n": 994,
+   "video": "WkvPdUtYhX8",
+   "start": 302,
+   "end": 312,
+   "cue": 302,
+   "line": "Fossil fuels are natural fuels found in and on earth, such as oil, |coal|, and natural gas.",
+   "ko": "화석 연료는 / 땅속과 땅 위에서 찾는 / 천연 연료예요, / 석유, |석탄|, 천연가스 같은.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "oil, |coal|, and natural gas",
+   "exKo": "석유, |석탄|, 천연가스",
+   "context": "기후 변화의 원인으로 화석 연료를 설명해요."
+  },
+  {
    "n": 995,
    "video": "YBf9Enamu1E",
    "start": 24171,
@@ -330,6 +350,26 @@
    "context": "텍사스 겨울 폭풍 때 전기가 끊긴 이유를 설명해요."
   },
   {
+   "n": 1008,
+   "video": "kWxnadQI5Qw",
+   "start": 122,
+   "end": 133,
+   "cue": 125,
+   "line": "For the most part, zebras are |abundant|, but one of the species is endangered.",
+   "ko": "대체로, / 얼룩말은 |많지만|, / 한 종은 / 멸종 위기예요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "zebras are |abundant|",
+   "exKo": "얼룩말이 |풍부하다|",
+   "context": "얼룩말의 종류와 수를 알려 줘요."
+  },
+  {
    "n": 1009,
    "video": "bqEWEQX2ukI",
    "start": 367,
@@ -389,6 +429,26 @@
    "exEn": "sonic |transmissions|",
    "exKo": "소리 |전송|",
    "context": "강아지의 생각을 말로 바꾸는 장치를 설명해요."
+  },
+  {
+   "n": 1012,
+   "video": "vJzcWmi0erk",
+   "start": 205,
+   "end": 210,
+   "cue": 205,
+   "line": "Her |radioactive| fingerprints can still be seen on these things today.",
+   "ko": "그녀의 |방사능을 띤| 지문은 / 오늘날에도 / 이 물건들에서 볼 수 있어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|radioactive| fingerprints",
+   "exKo": "|방사능을 띤| 지문",
+   "context": "마리 퀴리가 남긴 물건들의 방사능을 이야기해요."
   },
   {
    "n": 1013,
@@ -535,24 +595,9 @@
  ],
  "skipped": [
   {
-   "n": 994,
-   "word": "coal",
-   "reason": "한 번 나오는데 자동 자막이 다른 말을 coal로 잘못 적은 것"
-  },
-  {
-   "n": 1008,
-   "word": "abundant",
-   "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 1012,
-   "word": "radioactive",
-   "reason": "자막에 나오지 않음"
-  },
-  {
    "n": 1017,
    "word": "authorized",
-   "reason": "자막에 나오지 않음"
+   "reason": "authorized/unauthorized가 대사로 나온 장면 없음. allowed, permission 같은 다른 표현뿐"
   }
  ],
  "notes": [

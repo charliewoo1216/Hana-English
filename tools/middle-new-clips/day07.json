@@ -83,23 +83,24 @@
   },
   {
    "n": 185,
-   "video": "0nOeFSgiADc",
-   "start": 4611,
-   "end": 4620,
-   "cue": 4614,
-   "line": "Here's a |knife|.",
-   "ko": "여기 |칼| 있어.",
+   "video": "YXxjvR5wL9U",
+   "start": 361,
+   "end": 366,
+   "cue": 361,
+   "line": "Let's see if we can cut this bread with this |knife|.",
+   "ko": "한번 보자 / 이 빵을 / 이 |칼|로 / 자를 수 있는지.",
    "before": [
-    "You're making a baby sandwich.",
-    "넌 아기 샌드위치를 만드는 거야."
+    "",
+    ""
    ],
    "after": [
-    "It's not a knife.",
-    "그건 칼이 아니야."
+    "Yeah.",
+    "응."
    ],
-   "exEn": "Here's a |knife|",
-   "exKo": "여기 |칼|이 있다",
-   "context": "샌드위치 만들기 놀이에서 자를 것을 건네줘요."
+   "exEn": "with this |knife|",
+   "exKo": "이 |칼|로",
+   "context": "상어 이빨처럼 톱니 모양 칼로 빵을 잘라 봐요.",
+   "replace": true
   },
   {
    "n": 187,
@@ -124,23 +125,24 @@
   },
   {
    "n": 188,
-   "video": "0nOeFSgiADc",
-   "start": 2288,
-   "end": 2296,
-   "cue": 2288,
-   "line": "Okay, let's get the |lid| on.",
-   "ko": "좋아, |뚜껑|을 닫자.",
+   "video": "p7rdqG8ZzK0",
+   "start": 9169,
+   "end": 9177,
+   "cue": 9172,
+   "line": "We've really got to get a |lid| for that gravy.",
+   "ko": "우리는 정말 / 그 그레이비에 맞는 / |뚜껑|을 구해야겠어.",
    "before": [
+    "Okay, but not too fast.",
+    "좋아, / 하지만 너무 빠르지 않게."
+   ],
+   "after": [
     "",
     ""
    ],
-   "after": [
-    "Clunk. Now, switch the juicer on.",
-    "철컥. 이제 주서기를 켜 봐."
-   ],
-   "exEn": "get the |lid| on",
-   "exKo": "|뚜껑|을 닫다",
-   "context": "주스 만들기 놀이를 하며 주서기를 돌릴 준비를 해요."
+   "exEn": "a |lid| for that gravy",
+   "exKo": "그레이비에 맞는 |뚜껑|",
+   "context": "그레이비가 넘쳐흐르자 뚜껑이 필요하다고 해요.",
+   "replace": true
   },
   {
    "n": 189,
@@ -185,23 +187,23 @@
   },
   {
    "n": 191,
-   "video": "Rlx1yXhMhYo",
-   "start": 2284,
-   "end": 2299,
-   "cue": 2291,
-   "line": "And we |roll| them flat with a rolling pin.",
-   "ko": "그리고 이걸 납작하게 |미는| 거야 / 밀대로.",
+   "video": "NzddAEkSSf0",
+   "start": 854,
+   "end": 864,
+   "cue": 854,
+   "line": "Now |roll| out the dough to make it flat.",
+   "ko": "이제 / 반죽을 |밀어서| / 납작하게 만들어.",
    "before": [
-    "Let's make the dough into four balls... One, two, three, four!",
-    "반죽을 공 네 개로 만들자... / 하나, 둘, 셋, 넷!"
+    "",
+    ""
    ],
    "after": [
-    "Ah! It looks like a pizza now!",
-    "아! 이제 피자처럼 보여요!"
+    "",
+    ""
    ],
-   "exEn": "|roll| them flat",
-   "exKo": "납작하게 |밀다|",
-   "context": "피자 반죽을 만드는 장면이에요."
+   "exEn": "|roll| out the dough",
+   "exKo": "반죽을 |밀다|",
+   "context": "대니얼이 쿠키 반죽을 밀어요."
   },
   {
    "n": 192,
@@ -245,6 +247,27 @@
    "context": "그림을 칭찬한 뒤 한 가지 고민을 털어놓아요."
   },
   {
+   "n": 195,
+   "video": "1ZQIqNJPBuE",
+   "start": 867,
+   "end": 875,
+   "cue": 871,
+   "line": "It's supposed to be a |bowl| with twelve grapes, to celebrate Año Nuevo.",
+   "ko": "그건 원래 / 포도 열두 알이 담긴 / |그릇|이어야 해요, / 새해를 축하하려고요.",
+   "before": [
+    "He accidentally broke my ice sculpture when he came by.",
+    "그가 왔다가 / 실수로 / 내 얼음 조각을 깨뜨렸어요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a |bowl| with twelve grapes",
+   "exKo": "포도 열두 알이 담긴 |그릇|",
+   "context": "새해맞이 얼음 조각이 깨져서 속상해해요.",
+   "replace": true
+  },
+  {
    "n": 196,
    "video": "p_j3zzO5uvM",
    "start": 9153,
@@ -284,6 +307,26 @@
    "exEn": "from the |pan|",
    "exKo": "|팬|에서 나온",
    "context": "구피가 구운 팬케이크를 친구들과 나눠요."
+  },
+  {
+   "n": 200,
+   "video": "CUBciV4iPzs",
+   "start": 734,
+   "end": 750,
+   "cue": 742,
+   "line": "So let's take the fork and let's |whisk| the egg.",
+   "ko": "그럼 / 포크를 들고 / 달걀을 |휘저어 섞자|.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Whoa, did you see how the yolk broke up and now it's all mixed up?",
+    "와, / 노른자가 깨져서 / 이제 다 섞인 거 봤어?"
+   ],
+   "exEn": "|whisk| the egg",
+   "exKo": "달걀을 |휘저어 섞다|",
+   "context": "블리피가 요리하면서 달걀을 풀어요."
   },
   {
    "n": 202,
@@ -367,23 +410,23 @@
   },
   {
    "n": 206,
-   "video": "1fGpkbfo3Ns",
-   "start": 1221,
-   "end": 1233,
-   "cue": 1222,
-   "line": "Okay, I will unlock the glitter |cabinet|.",
-   "ko": "좋아요, 반짝이 |보관장|을 열어 줄게요.",
+   "video": "UOctVeOug9k",
+   "start": 4718,
+   "end": 4727,
+   "cue": 4720,
+   "line": "Well, you missed a spot by the potion |cabinet|.",
+   "ko": "음, 한 군데를 빠뜨렸어 / 물약 |진열장| 옆에.",
    "before": [
-    "We promise.",
-    "약속할게요."
+    "Sorry your spell didn't work right.",
+    "주문이 제대로 안 돼서 / 안됐어."
    ],
    "after": [
-    "Madame Gazelle keeps the glitter safely locked away.",
-    "가젤 선생님은 반짝이를 / 안전하게 잠가서 보관해요."
+    "",
+    ""
    ],
-   "exEn": "the glitter |cabinet|",
-   "exKo": "반짝이 |보관장|",
-   "context": "아이들이 조심해서 쓰겠다고 약속하자 선생님이 허락해요."
+   "exEn": "the potion |cabinet|",
+   "exKo": "물약 |진열장|",
+   "context": "청소 주문이 놓친 곳을 짚어 줘요."
   },
   {
    "n": 208,
@@ -450,14 +493,9 @@
  ],
  "skipped": [
   {
-   "n": 200,
-   "word": "beat",
-   "reason": "휘저어 섞다 뜻으로 쓰인 장면 없음. 전부 이기다·때리다 뜻"
-  },
-  {
    "n": 201,
    "word": "steam",
-   "reason": "찌다 뜻으로 쓰인 장면 없음. 'Full steam ahead', 'steam power' 등 증기 뜻의 명사뿐"
+   "reason": "찌다 뜻으로 쓰인 장면 없음. 증기 기관차, steam power 등 증기 뜻의 명사뿐(4차례 검색)"
   }
  ],
  "notes": [

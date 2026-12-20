@@ -23,6 +23,26 @@
    "context": "핼러윈 밤에 친구의 감기가 나은 걸 알아차려요."
   },
   {
+   "n": 452,
+   "video": "6OBsFscxhj4",
+   "start": 8,
+   "end": 15,
+   "cue": 8,
+   "line": "He has a terrible flu. You know what that means: |fever|, chills, fluids.",
+   "ko": "그 애가 / 독감이 심하게 걸렸어. / 그게 무슨 뜻인지 알지: / |열|, 오한, 수분 보충.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|fever| and chills",
+   "exKo": "|열|과 오한",
+   "context": "결석한 친구에게 쾌유 카드를 써 주려고 해요."
+  },
+  {
    "n": 453,
    "video": "0vbD8tg28D0",
    "start": 10112,
@@ -45,23 +65,23 @@
   },
   {
    "n": 454,
-   "video": "QwbjPAoTcts",
-   "start": 2048,
-   "end": 2056,
-   "cue": 2050,
-   "line": "Mummy, will you |cut| a hole in this box for me?",
-   "ko": "엄마, 구멍을 |잘라| 내 줄래요 / 이 상자에?",
+   "video": "cLEdznnTT8s",
+   "start": 16,
+   "end": 24,
+   "cue": 16,
+   "line": "Luckily, I wasn't hurt too badly, but I did get a big |cut| on my elbow.",
+   "ko": "다행히, / 많이 다치진 않았지만, / 팔꿈치에 / 큰 |상처|가 났어요.",
    "before": [
-    "What is Peppa doing?",
-    "페파가 무엇을 하고 있을까요?"
+    "",
+    ""
    ],
    "after": [
-    "What for?",
-    "뭐 하려고?"
+    "",
+    ""
    ],
-   "exEn": "|cut| a hole",
-   "exKo": "구멍을 |잘라| 내다",
-   "context": "정전이 되자 페파가 상자로 무언가를 만들려고 해요."
+   "exEn": "a big |cut| on my elbow",
+   "exKo": "팔꿈치의 큰 |상처|",
+   "context": "자전거를 타다 넘어져 생긴 상처 이야기를 해요."
   },
   {
    "n": 455,
@@ -247,23 +267,23 @@
   },
   {
    "n": 467,
-   "video": "LtHLUjVjRv4",
-   "start": 654,
-   "end": 662,
-   "cue": 654,
-   "line": "But the breakfast is smelling a little |burnt|.",
-   "ko": "그런데 아침밥에서 살짝 |탄| 냄새가 나요.",
+   "video": "2A9Rlta7W2o",
+   "start": 178,
+   "end": 183,
+   "cue": 178,
+   "line": "That could cause a |burn| if you touched it.",
+   "ko": "그건 |화상|을 입힐 수 있어요 / 만약 만지면.",
    "before": [
     "",
     ""
    ],
    "after": [
-    "The toast, Daddy. The toast.",
-    "토스트요, 아빠. 토스트."
+    "",
+    ""
    ],
-   "exEn": "a little |burnt|",
-   "exKo": "살짝 |탄|",
-   "context": "아빠가 아침을 준비하다가 토스트를 태워요."
+   "exEn": "cause a |burn|",
+   "exKo": "|화상|을 입히다",
+   "context": "캐러멜을 만들기 전에 뜨거운 냄비를 조심하라고 해요."
   },
   {
    "n": 468,
@@ -307,43 +327,44 @@
   },
   {
    "n": 470,
-   "video": "2PJwdgVyHr0",
-   "start": 127,
-   "end": 144,
-   "cue": 134,
-   "line": "Especially her lasagna. It is like eating |vomit|.",
-   "ko": "특히 엄마의 라자냐요. / 그건 꼭 |토한 것|을 먹는 것 같아요.",
+   "video": "pRkA6c5jvqg",
+   "start": 113,
+   "end": 118,
+   "cue": 113,
+   "line": "A final thing that might lead to all this |vomiting| is that kids have a lower pain threshold.",
+   "ko": "이 모든 |구토|로 이어질 수 있는 / 마지막 이유는 / 아이들이 / 통증을 더 쉽게 느낀다는 거예요.",
    "before": [
-    "But I don't like the food she cooks. It tastes disgusting.",
-    "하지만 엄마가 만든 음식은 / 좋아하지 않아요. / 맛이 끔찍해요."
+    "",
+    ""
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "eating |vomit|",
-   "exKo": "|토한 것|을 먹는",
-   "context": "엄마에 대한 글을 읽다가 솔직한 음식 평을 해서 모두 웃어요."
+   "exEn": "all this |vomiting|",
+   "exKo": "이 모든 |구토|",
+   "context": "아이들이 어른보다 더 자주 토하는 이유를 설명해요.",
+   "replace": true
   },
   {
    "n": 472,
-   "video": "E660YrTDYrk",
-   "start": 163,
-   "end": 171,
-   "cue": 166,
-   "line": "Oh, dear. You're going to have a big |bruise| there.",
-   "ko": "저런. / 거기에 큰 |멍|이 들겠구나.",
+   "video": "dIfGR1rkuKA",
+   "start": 640,
+   "end": 650,
+   "cue": 640,
+   "line": "A contusion means you have a small |bruise| on your forehead.",
+   "ko": "타박상이란 / 네 이마에 / 작은 |멍|이 있다는 뜻이야.",
    "before": [
-    "Let's have a look.",
-    "어디 한번 보자."
+    "",
+    ""
    ],
    "after": [
-    "Can you wiggle it?",
-    "움직일 수 있겠니?"
+    "I'm sure a brave bulb like you will heal up in no time.",
+    "너처럼 용감한 전구는 / 분명 금방 나을 거야."
    ],
-   "exEn": "a big |bruise|",
-   "exKo": "큰 |멍|",
-   "context": "발을 다친 아이를 의사 선생님이 살펴봐요."
+   "exEn": "a small |bruise|",
+   "exKo": "작은 |멍|",
+   "context": "병원에서 의사가 다친 전구 와트에게 진단을 설명해요."
   },
   {
    "n": 473,
@@ -488,13 +509,7 @@
    "context": "지느러미를 다쳤다는 말에 깜짝 놀라 진찰을 받으라고 해요."
   }
  ],
- "skipped": [
-  {
-   "n": 452,
-   "word": "fever",
-   "reason": "'열' 뜻 장면 없음. 지어낸 병 이름 ice fever, hay fever(꽃가루 알레르기), spring fever뿐"
-  }
- ],
+ "skipped": [],
  "notes": [
   "454 cut: '베인 상처/상처를 내다' 뜻 장면은 없음. 가위로 '자르다' 뜻(cut a hole)으로 쓰인 장면을 고름.",
   "460 disease: 실제 병이 아니라 무언가에 빠진 것을 병에 빗댄 농담.",

@@ -2,6 +2,26 @@
  "day": 6,
  "clips": [
   {
+   "n": 153,
+   "video": "6Lsd4vOLETk",
+   "start": 66,
+   "end": 77,
+   "cue": 74,
+   "line": "Rotten eggs and |jam| are upon this plate.",
+   "ko": "썩은 달걀과 |잼|이 / 이 접시 위에 있어.",
+   "before": [
+    "I would eat them in a pig sty. I would eat them with this big guy.",
+    "돼지우리에서도 / 그걸 먹을 거야. / 이 덩치 큰 친구랑도 / 그걸 먹을 거야."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "rotten eggs and |jam|",
+   "exKo": "썩은 달걀과 |잼|",
+   "context": "오스카가 지저분한 음식 이야기책을 읽어 줘요."
+  },
+  {
    "n": 159,
    "video": "1ZQIqNJPBuE",
    "start": 816,
@@ -63,6 +83,26 @@
    "exEn": "a healthy |diet|",
    "exKo": "건강한 |식단|",
    "context": "먹는 음식이 마음 건강과도 관련 있다고 말해요."
+  },
+  {
+   "n": 171,
+   "video": "KGiQM_zjE4s",
+   "start": 6675,
+   "end": 6685,
+   "cue": 6676,
+   "line": "You know, Marinette, on your birthday, it's a tradition that you try to slurp the longest |noodle| possible without breaking it.",
+   "ko": "있잖아, 마리네뜨, / 네 생일에는, / 전통이야 / 가장 긴 |국수|를 / 끊지 않고 / 후루룩 먹어 보는 게.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "As it represents longevity.",
+    "그게 장수를 뜻하거든."
+   ],
+   "exEn": "the longest |noodle|",
+   "exKo": "가장 긴 |국수|",
+   "context": "중국 할아버지가 생일 국수 전통을 알려 줘요."
   },
   {
    "n": 172,
@@ -146,6 +186,46 @@
    "exEn": "one |side dish|",
    "exKo": "|곁들이는 요리| 하나",
    "context": "추수감사절 음식 중 가장 좋아하는 것을 말해요."
+  },
+  {
+   "n": 177,
+   "video": "2wcxaFPe0Wk",
+   "start": 71,
+   "end": 78,
+   "cue": 71,
+   "line": "We'll need an |appetizer|, two main courses, dessert, and after-dinner entertainment.",
+   "ko": "우리는 / |애피타이저| 하나, / 주요리 두 개, / 디저트, / 그리고 식후 공연이 / 필요해요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "an |appetizer|",
+   "exKo": "|애피타이저| 하나",
+   "context": "친구를 위한 파티 음식을 요리사에게 주문해요."
+  },
+  {
+   "n": 180,
+   "video": "nwRpmZYU5-A",
+   "start": 133,
+   "end": 141,
+   "cue": 133,
+   "line": "Really? Never did care much for |eating out|.",
+   "ko": "정말요? / 나는 원래 / |외식하는| 걸 / 별로 안 좋아했어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "care for |eating out|",
+   "exKo": "|외식하는| 것을 좋아하다",
+   "context": "동네 가게가 패스트푸드점에 팔린다는 소식에 놀라요."
   }
  ],
  "skipped": []

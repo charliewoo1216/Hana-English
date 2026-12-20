@@ -44,23 +44,43 @@
   },
   {
    "n": 814,
-   "video": "53PtlzrDjGI",
-   "start": 3553,
-   "end": 3562,
-   "cue": 3556,
-   "line": "It's an overgrown |weed|.",
-   "ko": "그건 너무 자란 |잡초|야.",
+   "video": "ejcF54RLnVU",
+   "start": 188,
+   "end": 192,
+   "cue": 188,
+   "line": "Rock gardening also puts the kibosh on pesky |weeds|.",
+   "ko": "돌 정원은 / 성가신 |잡초|도 / 막아 줘요.",
    "before": [
-    "This bush has been here since I was a little piggy.",
-    "이 덤불은 여기 있었단다 / 내가 어린 돼지였을 때부터."
+    "",
+    ""
    ],
    "after": [
-    "I should have cut it down years ago.",
-    "몇 년 전에 베어 버렸어야 했는데."
+    "",
+    ""
    ],
-   "exEn": "an overgrown |weed|",
-   "exKo": "너무 자란 |잡초|",
-   "context": "할아버지가 블랙베리 덤불을 못마땅해하는 장면이에요."
+   "exEn": "pesky |weeds|",
+   "exKo": "성가신 |잡초|",
+   "context": "돌을 깔아 농사짓는 방법의 좋은 점을 알려 줘요."
+  },
+  {
+   "n": 816,
+   "video": "ujcukZ2qlFc",
+   "start": 1041,
+   "end": 1047,
+   "cue": 1041,
+   "line": "Oh. Some buds are starting to |sprout| on this maple sapling.",
+   "ko": "오. / 이 어린 단풍나무에 / |싹이 돋기| 시작했어.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "starting to |sprout|",
+   "exKo": "|싹이 나기| 시작하다",
+   "context": "릴리가 봄이 오는 신호를 찾아 사진을 찍어요."
   },
   {
    "n": 817,
@@ -181,6 +201,26 @@
    "exEn": "the pattern of the |branches|",
    "exKo": "|나뭇가지|들의 규칙",
    "context": "큰 나무를 오르려고 가지가 놓인 순서를 살펴보는 장면이에요."
+  },
+  {
+   "n": 823,
+   "video": "Dere6RXRwNs",
+   "start": 1474,
+   "end": 1483,
+   "cue": 1474,
+   "line": "He's climbing that tree. Maybe he's going to explore all the |branches|.",
+   "ko": "그 애가 / 저 나무를 오르고 있어. / 어쩌면 / 모든 |가지|를 / 탐험하려나 봐.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "all the |branches|",
+   "exKo": "모든 |가지|",
+   "context": "대니얼이 나무 타는 다람쥐 그림책을 봐요."
   },
   {
    "n": 824,
@@ -468,23 +508,24 @@
   },
   {
    "n": 838,
-   "video": "RizLbny9r5E",
-   "start": 1754,
-   "end": 1759,
-   "cue": 1754,
-   "line": "Jean-Luc, you're supposed to |cut| him |off|.",
-   "ko": "장뤽, 네가 그 애 앞을 |가로막아야| 하는 거잖아.",
+   "video": "p7rdqG8ZzK0",
+   "start": 4922,
+   "end": 4929,
+   "cue": 4926,
+   "line": "She got |cut off|.",
+   "ko": "전화가 |끊겼어|.",
    "before": [
-    "That wasn't the plan.",
-    "그건 계획이 아니었잖아."
+    "Can't talk long. This cave gets terrible phone reception.",
+    "오래 못 말해. / 이 동굴은 / 전화가 잘 안 터져."
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "|cut him off|",
-   "exKo": "그의 앞을 |가로막다|",
-   "context": "멧돼지 잡기 놀이에서 작전이 틀어지자 친구에게 말해요."
+   "exEn": "got |cut off|",
+   "exKo": "|끊겼다|",
+   "context": "동굴 속 친구와 통화하다 전화가 끊겨요.",
+   "replace": true
   },
   {
    "n": 839,
@@ -529,14 +570,9 @@
  ],
  "skipped": [
   {
-   "n": 816,
-   "word": "sprout",
-   "reason": "새싹 뜻 없음. Brussels sprout(방울양배추)과 소스 이름뿐"
-  },
-  {
-   "n": 823,
-   "word": "bough",
-   "reason": "자막에 나오지 않음"
+   "n": 840,
+   "word": "day by day",
+   "reason": "막힌 영상을 뺀 뒤 미국식 대체 장면 없음. every single day 같은 다른 표현뿐"
   }
  ],
  "notes": [

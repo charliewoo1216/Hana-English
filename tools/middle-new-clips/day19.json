@@ -162,24 +162,44 @@
    "context": "스모 시합이 시작되기 직전에 설명해 주는 장면이에요."
   },
   {
-   "n": 559,
-   "video": "cjBmuCd1u0c",
-   "start": 846,
-   "end": 854,
-   "cue": 850,
-   "line": "Suzy has two tennis |rackets|.",
-   "ko": "수지는 테니스 |라켓|을 두 개 갖고 있어요.",
+   "n": 556,
+   "video": "WCMFNENDSWc",
+   "start": 40,
+   "end": 50,
+   "cue": 47,
+   "line": "|Batter| up, and swing!",
+   "ko": "|타자| 나와서, / 휘둘러!",
    "before": [
-    "Here is Peppa's best friend, Suzy Sheep.",
-    "페파의 가장 친한 친구, / 수지 양이 왔어요."
+    "Now let's step up to home plate and swing that baseball bat.",
+    "이제 / 홈 플레이트로 가서 / 야구 방망이를 휘둘러 보자."
    ],
    "after": [
-    "Hello, Peppa!",
-    "안녕, 페파!"
+    "",
+    ""
    ],
-   "exEn": "two tennis |rackets|",
-   "exKo": "테니스 |라켓| 두 개",
-   "context": "친구가 테니스를 치자며 라켓을 들고 찾아와요."
+   "exEn": "|batter| up",
+   "exKo": "|타자| 준비",
+   "context": "여러 운동 동작을 따라 해 봐요."
+  },
+  {
+   "n": 559,
+   "video": "cZA8hxpAtE4",
+   "start": 735,
+   "end": 744,
+   "cue": 735,
+   "line": "For example, this guitar is made from a tennis |racket| and a bunch of other small objects.",
+   "ko": "예를 들어, / 이 기타는 / 테니스 |라켓|과 / 다른 작은 물건들로 / 만들어졌어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a tennis |racket|",
+   "exKo": "테니스 |라켓|",
+   "context": "여러 물건을 합쳐 새 악기를 만드는 사람을 만나요."
   },
   {
    "n": 560,
@@ -324,32 +344,26 @@
   },
   {
    "n": 570,
-   "video": "53PtlzrDjGI",
-   "start": 3062,
-   "end": 3071,
-   "cue": 3063,
-   "line": "Are you going to practise jumping |up and down|?",
-   "ko": "연습할 거예요 / |위아래로| 뛰는 걸?",
+   "video": "p_Ob1q_a4xo",
+   "start": 151,
+   "end": 155,
+   "cue": 151,
+   "line": "This temperature change makes the sap move |up and down| the trunk.",
+   "ko": "이 온도 변화는 / 수액을 / 나무줄기 |위아래로| / 움직이게 해요.",
    "before": [
-    "Daddy...",
-    "아빠..."
+    "",
+    ""
    ],
    "after": [
-    "No, Peppa. I must be at one with the puddle.",
-    "아니, 페파. 아빠는 웅덩이와 하나가 되어야 해."
+    "",
+    ""
    ],
-   "exEn": "jumping |up and down|",
-   "exKo": "|위아래로| 뛰기",
-   "context": "웅덩이 뛰기에 다시 도전하는 아빠에게 페파가 물어요."
+   "exEn": "move |up and down|",
+   "exKo": "|위아래로| 움직이다",
+   "context": "봄이 오면 단풍나무 수액이 왜 흐르는지 알려 줘요."
   }
  ],
- "skipped": [
-  {
-   "n": 556,
-   "word": "batter",
-   "reason": "타자 뜻으로 쓰인 장면 없음. 전부 반죽(batter) 뜻이거나 batteries, 자막이 깨진 줄"
-  }
- ],
+ "skipped": [],
  "notes": [
   "546 bowling: 뒤 문장의 Bratwurst는 자막 'broughtwurst'를 고친 것",
   "549 goal: 문장 첫머리의 감탄사는 자막에 'A'로 적혀 있어 'Aw'로 적음",

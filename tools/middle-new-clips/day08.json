@@ -268,23 +268,43 @@
   },
   {
    "n": 235,
-   "video": "Rlx1yXhMhYo",
-   "start": 609,
-   "end": 619,
-   "cue": 612,
-   "line": "Ooh! Magic moving |stairs|!",
-   "ko": "우와! 움직이는 마법 |계단|이다!",
+   "video": "UOctVeOug9k",
+   "start": 3058,
+   "end": 3066,
+   "cue": 3060,
+   "line": "These |stairs| are a little steep.",
+   "ko": "이 |계단|은 / 조금 가팔라.",
    "before": [
-    "It's just shops and shops and...",
-    "그냥 가게, 또 가게뿐인데..."
+    "Wow, it's beautiful.",
+    "와, 아름답다."
    ],
    "after": [
-    "That, Peppa, is an escalator.",
-    "페파, 저건 에스컬레이터란다."
+    "Watch your step.",
+    "발밑을 조심해."
    ],
-   "exEn": "magic moving |stairs|",
-   "exKo": "움직이는 마법 |계단|",
-   "context": "쇼핑센터에서 에스컬레이터를 처음 보고 신기해해요."
+   "exEn": "these |stairs|",
+   "exKo": "이 |계단|",
+   "context": "멋진 곳으로 내려가며 계단을 조심하라고 해요."
+  },
+  {
+   "n": 236,
+   "video": "x4NQB3T-Yz8",
+   "start": 6,
+   "end": 23,
+   "cue": 6,
+   "line": "Hey, it's me, Blippi, and look at what I have here. Whoa, this is a |scale|.",
+   "ko": "안녕, / 나 블리피야, / 내가 가진 걸 봐. / 와, / 이건 |저울|이야.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "You put one thing on this side and one thing on this side.",
+    "이쪽에 하나를 올리고 / 저쪽에 하나를 올려."
+   ],
+   "exEn": "this is a |scale|",
+   "exKo": "이건 |저울|이다",
+   "context": "블리피가 양팔 저울로 무게를 비교해요."
   },
   {
    "n": 237,
@@ -308,23 +328,23 @@
   },
   {
    "n": 238,
-   "video": "1fGpkbfo3Ns",
-   "start": 1720,
-   "end": 1729,
-   "cue": 1723,
-   "line": "There's a little basin with little |taps|!",
-   "ko": "작은 세면대가 있어 / 작은 |수도꼭지|가 달린!",
+   "video": "YBf9Enamu1E",
+   "start": 4529,
+   "end": 4539,
+   "cue": 4530,
+   "line": "Maybe we need somebody stronger to tighten the |faucet|.",
+   "ko": "아마 우리는 필요해 / 더 힘센 누군가가 / |수도꼭지|를 조이려면.",
    "before": [
-    "A magic bathroom!",
-    "마법 욕실이다!"
+    "I don't want to make you feel bad, Donald,",
+    "기분 나쁘게 하고 싶진 않지만, 도널드,"
    ],
    "after": [
-    "And that's not all!",
-    "그게 다가 아니야!"
+    "",
+    ""
    ],
-   "exEn": "little |taps|",
-   "exKo": "작은 |수도꼭지|",
-   "context": "침대 기차 안을 구경하며 신기해해요."
+   "exEn": "tighten the |faucet|",
+   "exKo": "|수도꼭지|를 조이다",
+   "context": "새는 수도꼭지를 고칠 힘센 친구를 찾아요."
   },
   {
    "n": 239,
@@ -348,32 +368,26 @@
   },
   {
    "n": 240,
-   "video": "Rlx1yXhMhYo",
-   "start": 7242,
-   "end": 7249,
-   "cue": 7245,
-   "line": "I just need to fix it |in place|.",
-   "ko": "이걸 |제자리에| 고정하기만 하면 돼.",
+   "video": "nVGtEkcMPfw",
+   "start": 496,
+   "end": 505,
+   "cue": 496,
+   "line": "What if we use something stiff to hold Lamb's arm |in place|?",
+   "ko": "뭔가 딱딱한 걸 쓰면 어떨까 / 램의 팔을 / |제자리에| 고정하려고?",
    "before": [
-    "Er... What is it exactly?",
-    "어... 이게 정확히 뭐예요?"
-   ],
-   "after": [
     "",
     ""
    ],
-   "exEn": "fix it |in place|",
-   "exKo": "|제자리에| 고정하다",
-   "context": "새로 들여온 물건을 설치하는 장면이에요."
+   "after": [
+    "Great thinking, Bella. We can make a splint.",
+    "좋은 생각이야, 벨라. / 부목을 만들면 되겠다."
+   ],
+   "exEn": "hold the arm |in place|",
+   "exKo": "팔을 |제자리에| 고정하다",
+   "context": "다친 인형의 팔을 고정할 방법을 생각해요."
   }
  ],
- "skipped": [
-  {
-   "n": 236,
-   "word": "scale",
-   "reason": "체중계·저울 뜻으로 쓰인 장면 없음. 'on a scale of 1 to 10'(척도), 'scale a wall'(오르다), 축척 뜻뿐"
-  }
- ],
+ "skipped": [],
  "notes": [
   "214 knock: 'knock on the door' 꼴의 대사는 자막에 없음. 문을 두드리는 대신 입으로 'Knock knock.'이라고 말하는 장면을 씀(나머지는 knock down 넘어뜨리다, knock yourself out 등)",
   "225 water: 첫 번째 뜻(물, 명사)으로 쓰인 장면. 앞 문장에도 water가 한 번 더 나옴",

@@ -143,23 +143,24 @@
   },
   {
    "n": 908,
-   "video": "uE9Ik3ISYBc",
-   "start": 309,
-   "end": 322,
-   "cue": 314,
-   "line": "Today we're talking about an increase in |global| obesity.",
-   "ko": "오늘 우리는 이야기해요 / |세계적인| 비만 증가에 대해.",
+   "video": "FXplXFR6gMY",
+   "start": 1298,
+   "end": 1301,
+   "cue": 1298,
+   "line": "In a |global| industry predicted to be worth over 7 billion dollars in the next four years.",
+   "ko": "|세계적인| 산업에서요 / 앞으로 4년 안에 / 70억 달러가 넘을 것으로 / 예상되는.",
    "before": [
-    "This is Learning English from the News, our podcast about the news headlines.",
-    "뉴스로 배우는 영어입니다, / 뉴스 헤드라인을 다루는 저희 팟캐스트죠."
+    "",
+    ""
    ],
    "after": [
-    "As we heard earlier, the study looked into obesity trends in more than 200 countries.",
-    "앞에서 들었듯이, / 그 연구는 비만 추세를 조사했어요 / 200개가 넘는 나라에서."
+    "",
+    ""
    ],
-   "exEn": "|global| obesity",
-   "exKo": "|세계적인| 비만",
-   "context": "세계 비만 인구가 늘고 있다는 뉴스를 다시 정리해요."
+   "exEn": "a |global| industry",
+   "exKo": "|세계적인| 산업",
+   "context": "소방차를 만드는 산업의 규모를 알려 줘요.",
+   "replace": true
   },
   {
    "n": 909,
@@ -528,6 +529,26 @@
    "context": "구멍이 많이 난 곳을 껌으로 막자는 꾀를 내요."
   },
   {
+   "n": 927,
+   "video": "aD4_rzzAlNw",
+   "start": 332,
+   "end": 348,
+   "cue": 340,
+   "line": "You are |using too much| filling. Use a smaller amount, like so.",
+   "ko": "너는 / 속을 / |너무 많이 쓰고| 있어. / 이렇게, / 더 적은 양을 써.",
+   "before": [
+    "The samosa is a splooshy-oozy mess! The filling won't stay in.",
+    "사모사가 / 질척질척 엉망이야! / 속이 / 안에 있질 않아."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|use too much|",
+   "exKo": "|너무 많이 쓰다|",
+   "context": "친구들이 사모사 만드는 법을 배워요."
+  },
+  {
    "n": 928,
    "video": "UOctVeOug9k",
    "start": 21153,
@@ -590,13 +611,7 @@
    "context": "눈송이 춤 동작을 어떻게 하는지 알려 줘요."
   }
  ],
- "skipped": [
-  {
-   "n": 927,
-   "word": "overuse",
-   "reason": "자막에 나오지 않음"
-  }
- ],
+ "skipped": [],
  "notes": [
   "904: 자동 자막 \"do have a moment\"를 \"do you have a moment\"로 고쳐 적음(추정). 하이라이트 맞춤 확인 필요",
   "907: 카드는 동사 destroy, 영상은 수동형 is destroyed",

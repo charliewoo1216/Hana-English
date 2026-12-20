@@ -63,6 +63,46 @@
    "replace": true
   },
   {
+   "n": 1024,
+   "video": "FS38OfRp--w",
+   "start": 19,
+   "end": 27,
+   "cue": 22,
+   "line": "Destination: Walkerville, USA. The |elementary| school.",
+   "ko": "목적지: / 미국 워커빌. / |초등|학교.",
+   "before": [
+    "A rogue asteroid is on a collision course with Earth.",
+    "떠돌이 소행성이 / 지구와 부딪힐 길로 / 오고 있어요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |elementary| school",
+   "exKo": "|초등|학교",
+   "context": "소행성이 학교 쪽으로 날아온다는 경보가 울려요."
+  },
+  {
+   "n": 1025,
+   "video": "4f3LsMKzxdg",
+   "start": 144,
+   "end": 153,
+   "cue": 144,
+   "line": "Some of the wealthier city families were able to hire |tutors| for their children.",
+   "ko": "더 부유한 도시 가정 몇몇은 / 아이들을 위해 / |가정교사|를 / 고용할 수 있었어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "hire |tutors|",
+   "exKo": "|가정교사|를 고용하다",
+   "context": "식민지 시대 아이들이 어떻게 공부했는지 알려 줘요."
+  },
+  {
    "n": 1026,
    "video": "S6vTpKRvm2w",
    "start": 21923,
@@ -263,6 +303,26 @@
    "context": "악당이 지난 실패들을 되돌아보는 장면이에요."
   },
   {
+   "n": 1036,
+   "video": "hxhbOvR2TGk",
+   "start": 96,
+   "end": 101,
+   "cue": 96,
+   "line": "But those two questions alone aren't enough to properly |evaluate| information.",
+   "ko": "하지만 그 두 질문만으로는 / 정보를 제대로 / |평가하기|에 / 충분하지 않아요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|evaluate| information",
+   "exKo": "정보를 |평가하다|",
+   "context": "인터넷 정보를 믿기 전에 증거를 따져 보자고 해요."
+  },
+  {
    "n": 1037,
    "video": "UOctVeOug9k",
    "start": 22988,
@@ -404,6 +464,26 @@
    "replace": true
   },
   {
+   "n": 1044,
+   "video": "O77IFewBxcg",
+   "start": 28,
+   "end": 36,
+   "cue": 28,
+   "line": "Well, I was introduced to the |academic| study of religion as a freshman in college.",
+   "ko": "음, 저는 처음 접했어요 / 종교에 대한 |학문적| 연구를 / 대학 1학년 때.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |academic| study",
+   "exKo": "|학문적| 연구",
+   "context": "진행자가 종교학을 처음 공부한 계기를 말해요."
+  },
+  {
    "n": 1045,
    "video": "Rlx1yXhMhYo",
    "start": 6489,
@@ -422,6 +502,46 @@
    "exEn": "two new |pupils|",
    "exKo": "새로운 |학생| 두 명",
    "context": "선생님이 새로 온 친구들을 소개하는 장면이에요."
+  },
+  {
+   "n": 1046,
+   "video": "ZBhEp1dU300",
+   "start": 322,
+   "end": 340,
+   "cue": 331,
+   "line": "Five: has the |intelligence| and memory to find them again.",
+   "ko": "다섯째, / 그걸 다시 찾을 / |지능|과 기억력이 있어요.",
+   "before": [
+    "Four: hides food all around the forest in special places.",
+    "넷째, / 숲 곳곳의 특별한 장소에 / 먹이를 숨겨요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |intelligence| and memory",
+   "exKo": "|지능|과 기억력",
+   "context": "겨울을 나는 새의 특징을 하나씩 세어 봐요."
+  },
+  {
+   "n": 1047,
+   "video": "L6cjyTaExCQ",
+   "start": 331,
+   "end": 336,
+   "cue": 331,
+   "line": "|Scholarships| are amazing opportunities for you to earn money for school that you don't have to pay back.",
+   "ko": "|장학금|은 / 멋진 기회예요 / 학교에 쓸 돈을 / 얻을 수 있는 / 갚지 않아도 되는.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "earn a |scholarship|",
+   "exKo": "|장학금|을 받다",
+   "context": "대학 학비를 마련하는 방법을 설명해요."
   },
   {
    "n": 1048,
@@ -487,34 +607,9 @@
  ],
  "skipped": [
   {
-   "n": 1024,
-   "word": "elementary",
-   "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 1025,
-   "word": "tutor",
-   "reason": "한 번 나오는데 자동 자막이 말장난 대사를 잘못 적은 것"
-  },
-  {
-   "n": 1036,
-   "word": "evaluate",
-   "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 1044,
-   "word": "academic",
-   "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 1046,
-   "word": "intelligence",
-   "reason": "지능 뜻 장면은 자막이 깨져 문장을 확정할 수 없음. 나머지는 '첩보, 정보' 뜻"
-  },
-  {
-   "n": 1047,
-   "word": "scholarship",
-   "reason": "자막에 나오지 않음"
+   "n": 1045,
+   "word": "pupil",
+   "reason": "학생 뜻의 장면 없음. 눈동자 뜻의 pupils(Pixar)뿐"
   }
  ],
  "notes": [

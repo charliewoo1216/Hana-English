@@ -43,6 +43,26 @@
    "context": "파리를 구경할 생각에 들떠 있어요."
   },
   {
+   "n": 484,
+   "video": "4XQXiCLzyAw",
+   "start": 416,
+   "end": 421,
+   "cue": 416,
+   "line": "Doesn't take an Einstein to figure maybe you want to expand the H-1B |visa| program.",
+   "ko": "아인슈타인이 아니어도 / 알 수 있죠 / H-1B |비자| 제도를 / 늘리는 게 좋겠다는 걸.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |visa| program",
+   "exKo": "|비자| 제도",
+   "context": "외국인 기술 인력 이민에 대해 설명해요."
+  },
+  {
    "n": 486,
    "video": "Iv59e3QopC4",
    "start": 4032,
@@ -61,6 +81,26 @@
    "exEn": "a topographical |landscape|",
    "exKo": "지형이 드러난 |풍경|",
    "context": "지도에 없는 곳을 찾기가 얼마나 어려운지 말하는 장면이에요."
+  },
+  {
+   "n": 487,
+   "video": "Iv59e3QopC4",
+   "start": 21226,
+   "end": 21236,
+   "cue": 21231,
+   "line": "I'd really love to destroy you before our dinner |reservation| at 6.",
+   "ko": "정말이지 / 너를 무찌르고 싶어 / 6시 저녁 |예약| 전에.",
+   "before": [
+    "As much as I enjoy watching this hilarious scene of rejection,",
+    "이 우스운 거절 장면을 / 보는 것도 즐겁지만,"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "dinner |reservation|",
+   "exKo": "저녁 |예약|",
+   "context": "악당이 바쁜 척하며 결투를 서둘러요."
   },
   {
    "n": 488,
@@ -263,6 +303,26 @@
    "context": "선생님이 여행 숙소에서 학생들에게 지시해요."
   },
   {
+   "n": 501,
+   "video": "bCErY0Yu1Pg",
+   "start": 327,
+   "end": 344,
+   "cue": 337,
+   "line": "Oh, I have a lot of |luggage|. We gotta put it on the train.",
+   "ko": "오, / 나 |짐|이 많아. / 그걸 기차에 / 실어야 해.",
+   "before": [
+    "I want to ride in this one, but it looks like we need to put our luggage in one of the freight trains.",
+    "이걸 타고 싶은데, / 짐을 화물칸에 / 실어야 할 것 같아."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a lot of |luggage|",
+   "exKo": "많은 |짐|",
+   "context": "블리피가 기차 박물관에서 짐 싣는 칸을 알아봐요."
+  },
+  {
    "n": 502,
    "video": "Iv59e3QopC4",
    "start": 16966,
@@ -406,23 +466,7 @@
    "context": "유명한 손님이 동네 식당을 칭찬해요."
   }
  ],
- "skipped": [
-  {
-   "n": 484,
-   "word": "visa",
-   "reason": "자막에 단어가 나오지 않음"
-  },
-  {
-   "n": 487,
-   "word": "reserve",
-   "reason": "예약하다 뜻의 동사 장면 없음. 한 번 나오는 것은 'reserve sign'(자동 자막, reserved를 잘못 들은 것으로 보임)이고 나머지는 reservation"
-  },
-  {
-   "n": 501,
-   "word": "baggage",
-   "reason": "노래 가사 한 번뿐이고 비유적인 뜻(짐 뜻 아님). luggage는 다른 단어"
-  }
- ],
+ "skipped": [],
  "notes": [
   "486 landscape: 'topographical landscape'(지형)로 쓰여 카드의 '풍경'과 조금 다르고 문장이 어려움. landscape가 나오는 다른 장면은 'landscape contractor'(조경)뿐",
   "483 sightseeing: 자동 자막이라 시작 줄(31775초) 앞머리에 앞 대사의 끝 단어 'up'이 붙어 있음",

@@ -85,23 +85,24 @@
   },
   {
    "n": 431,
-   "video": "KLf25wR7bNQ",
-   "start": 168,
-   "end": 178,
-   "cue": 174,
-   "line": "But then it gets really |bitter|.",
-   "ko": "그런데 그러면 / 정말 |써져요|.",
+   "video": "_xl_inefbHE",
+   "start": 92,
+   "end": 97,
+   "cue": 92,
+   "line": "What they are sure of, though, is that it's really, really, really |bitter|.",
+   "ko": "그래도 그들이 확신하는 건, / 그게 정말, 정말, 정말 / |쓰다|는 거예요.",
    "before": [
-    "The longer you leave it, the stronger you can taste the tea.",
-    "오래 우려 둘수록 / 차 맛이 더 진해져요."
+    "",
+    ""
    ],
    "after": [
-    "Yeah, but I quite like it better.",
-    "맞아요, 그래도 / 저는 그게 더 좋아요."
+    "",
+    ""
    ],
    "exEn": "really |bitter|",
    "exKo": "정말 |쓴|",
-   "context": "차를 오래 우리면 맛이 어떻게 변하는지 이야기해요."
+   "context": "세상에서 가장 쓴 물질을 소개해요.",
+   "replace": true
   },
   {
    "n": 432,

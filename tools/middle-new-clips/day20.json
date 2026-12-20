@@ -104,23 +104,24 @@
   },
   {
    "n": 576,
-   "video": "0nOeFSgiADc",
-   "start": 3441,
-   "end": 3449,
-   "cue": 3441,
-   "line": "We still have to |sell| all these burgers.",
-   "ko": "우린 아직 |팔아야| 해 / 이 햄버거를 전부.",
+   "video": "1ZQIqNJPBuE",
+   "start": 1119,
+   "end": 1125,
+   "cue": 1122,
+   "line": "That's one thing I don't |sell| in my store.",
+   "ko": "그건 / 우리 가게에서 / 안 |파는| / 물건이에요.",
    "before": [
-    "But we're not finished.",
-    "하지만 우린 아직 안 끝났어."
+    "No, I'm sorry, I don't.",
+    "아뇨, 미안하지만, / 없어요."
    ],
    "after": [
-    "Okay, I'll take all of these.",
-    "좋아, 이거 내가 전부 살게."
+    "",
+    ""
    ],
-   "exEn": "|sell| all these burgers",
-   "exKo": "이 햄버거를 전부 |팔다|",
-   "context": "햄버거 가게 놀이를 하던 아이들이 아직 할 일이 남았다고 해요."
+   "exEn": "I don't |sell|",
+   "exKo": "나는 |팔지| 않는다",
+   "context": "새해 전야 공을 찾는 친구에게 가게 주인이 대답해요.",
+   "replace": true
   },
   {
    "n": 577,
@@ -408,23 +409,24 @@
   },
   {
    "n": 591,
-   "video": "whb80ZkoxRY",
-   "start": 1719,
-   "end": 1736,
-   "cue": 1724,
-   "line": "I asked according to the UK's Office for National Statistics, at the end of 2018, what percentage of all |retail| sales took place online?",
-   "ko": "제가 물었죠 / 영국 통계청에 따르면, / 2018년 말에 / 전체 |소매| 판매 중 몇 퍼센트가 / 온라인에서 이뤄졌는지요?",
+   "video": "DUyyS2rjpJY",
+   "start": 18,
+   "end": 26,
+   "cue": 18,
+   "line": "Those bins are just one of the tricks |retailers| use to get you to impulse buy.",
+   "ko": "그 진열통들은 / |소매상|들이 쓰는 / 속임수 중 하나일 뿐이에요 / 여러분이 충동구매를 하게 만드는.",
    "before": [
-    "Well, your question earlier was about the rise in online shopping, so what's the answer, Neil?",
-    "아까 질문은 / 온라인 쇼핑의 증가에 관한 거였죠, / 그래서 답이 뭐예요, 닐?"
+    "",
+    ""
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "all |retail| sales",
-   "exKo": "전체 |소매| 판매",
-   "context": "온라인 쇼핑에 관한 퀴즈의 답을 확인해요."
+   "exEn": "the tricks |retailers| use",
+   "exKo": "|소매상|들이 쓰는 속임수",
+   "context": "계산대 앞 물건들이 왜 거기 있는지 알려 줘요.",
+   "replace": true
   },
   {
    "n": 592,
@@ -465,6 +467,26 @@
    "exEn": "the |receipt| for the ties",
    "exKo": "넥타이 |영수증|",
    "context": "선물로 산 넥타이의 영수증을 건네요."
+  },
+  {
+   "n": 594,
+   "video": "PNWu3Gct3Ps",
+   "start": 5058,
+   "end": 5068,
+   "cue": 5061,
+   "line": "From now on, it's all |name brand| foods and clown paintings.",
+   "ko": "이제부터는, / 전부 |유명 상표| 음식과 / 광대 그림이야.",
+   "before": [
+    "This is living, brother.",
+    "이게 사는 거지, 형제."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|name brand| foods",
+   "exKo": "|유명 상표| 음식",
+   "context": "돈이 생기자 비싼 물건만 사겠다고 들떠요."
   },
   {
    "n": 595,
@@ -565,20 +587,29 @@
    "exEn": "let's |look around|",
    "exKo": "|둘러보자|",
    "context": "도와줄 사람을 찾아 주변을 살펴보기로 하는 장면이에요."
-  }
- ],
- "skipped": [
-  {
-   "n": 594,
-   "word": "brand-name",
-   "reason": "자막에 단어가 나오지 않음"
   },
   {
    "n": 600,
-   "word": "drop by",
-   "reason": "자막에 표현이 나오지 않음"
+   "video": "b79xio8qgiY",
+   "start": 242,
+   "end": 250,
+   "cue": 244,
+   "line": "We're so happy that you |dropped by|.",
+   "ko": "우리는 정말 기뻐요 / 여러분이 |들러| 줘서.",
+   "before": [
+    "Thanks for joining me on SciShow Kids.",
+    "사이쇼 키즈에 / 함께해 줘서 고마워요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "you |dropped by|",
+   "exKo": "여러분이 |들렀다|",
+   "context": "과학 쇼를 마치며 찾아와 준 친구들에게 인사해요."
   }
  ],
+ "skipped": [],
  "notes": [
   "573 cheap: 부사처럼 쓰임(got them very cheap). 앞 문장의 Perry는 자막 'Barry'를 고친 것. 핵심 문장 바로 앞에 자막이 'Get in.'으로 적은 짧은 말이 있는데 확정할 수 없어 뺌",
   "574 expensive: 'Cause는 자막 'Cuz'를 고쳐 적은 것",
