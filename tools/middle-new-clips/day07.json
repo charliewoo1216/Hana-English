@@ -43,23 +43,23 @@
   },
   {
    "n": 183,
-   "video": "uDiZzAxCLCc",
-   "start": 2241,
-   "end": 2250,
-   "cue": 2244,
-   "line": "If you want to |boil| an egg, fill a pan full of water.",
-   "ko": "달걀을 |삶고| 싶으면 / 냄비에 물을 가득 채우렴.",
+   "video": "nhpKDDkzpp0",
+   "start": 204,
+   "end": 221,
+   "cue": 204,
+   "line": "All right, check this out. Someone is |boiling| water and they're adding pasta.",
+   "ko": "자, 이것 봐요. / 누군가 물을 |끓이고| 있고 / 파스타를 넣고 있어요.",
    "before": [
-    "I know what it is, Granny Pig.",
-    "그게 뭔지는 알아요, 할머니 돼지."
+    "",
+    ""
    ],
    "after": [
-    "Yes, yes... I know.",
-    "네, 네... 알아요."
+    "That's going to be so tasty.",
+    "정말 맛있겠어요."
    ],
-   "exEn": "|boil| an egg",
-   "exKo": "달걀을 |삶다|",
-   "context": "할머니 돼지가 요리하는 법을 하나하나 일러 주는 장면이에요."
+   "exEn": "|boiling| water",
+   "exKo": "물을 |끓이는|",
+   "context": "물이 끓는 온도를 배우기 전에 요리 장면을 봐요."
   },
   {
    "n": 184,
@@ -327,43 +327,43 @@
   },
   {
    "n": 204,
-   "video": "Rlx1yXhMhYo",
-   "start": 5618,
-   "end": 5631,
-   "cue": 5624,
-   "line": "Mr. Bull is boiling a |kettle|.",
-   "ko": "황소 아저씨가 |주전자|에 물을 끓이고 있어요.",
+   "video": "Y0e7zGF5Ows",
+   "start": 173,
+   "end": 184,
+   "cue": 173,
+   "line": "If we put a |kettle| or pot of water on the stove, we can see steam rising from it.",
+   "ko": "|주전자|나 물 냄비를 / 가스레인지에 올리면, / 김이 올라오는 걸 / 볼 수 있어요.",
    "before": [
-    "Yes! And we're using the electricity for something very important!",
-    "그래! 그리고 우리는 그 전기를 / 아주 중요한 일에 쓰고 있지!"
+    "",
+    ""
    ],
    "after": [
-    "Tea break, lads!",
-    "차 마실 시간이야, 다들!"
+    "",
+    ""
    ],
-   "exEn": "boiling a |kettle|",
-   "exKo": "|주전자|에 물을 끓이는",
-   "context": "풍차로 만든 전기를 어디에 쓰는지 보여 줘요."
+   "exEn": "a |kettle| or pot of water",
+   "exKo": "|주전자|나 물 냄비",
+   "context": "팝콘이 터지는 이유를 김(수증기)으로 설명해요."
   },
   {
    "n": 205,
-   "video": "uDiZzAxCLCc",
-   "start": 2237,
-   "end": 2244,
-   "cue": 2240,
-   "line": "It's a tin |opener|.",
-   "ko": "이건 깡통 |따개|야.",
+   "video": "NhOb6Zvj98Y",
+   "start": 1019,
+   "end": 1034,
+   "cue": 1024,
+   "line": "Oh, wouldn't that be terrible if we had cans and cans of food and no can |opener|?",
+   "ko": "아, 통조림은 잔뜩 있는데 / 깡통 |따개|가 없으면 / 정말 큰일이지 않겠어?",
    "before": [
-    "To get the food out, you will need this.",
-    "음식을 꺼내려면 / 이게 필요할 거야."
+    "We've got lots of canned foods. Oh, and a can opener?",
+    "통조림은 많이 있어. / 아, 그리고 깡통 따개는?"
    ],
    "after": [
-    "I know what it is, Granny Pig.",
-    "그게 뭔지는 알아요, 할머니 돼지."
+    "",
+    ""
    ],
-   "exEn": "a tin |opener|",
-   "exKo": "깡통 |따개|",
-   "context": "할머니 돼지가 부엌 도구를 하나하나 설명해요."
+   "exEn": "no can |opener|",
+   "exKo": "깡통 |따개|가 없는",
+   "context": "비상용품 목록을 하나씩 확인해요."
   },
   {
    "n": 206,

@@ -44,6 +44,26 @@
    "context": "하루 동안 어디 있었는지 서로 물어봐요."
   },
   {
+   "n": 98,
+   "video": "oyKPLkQhm38",
+   "start": 23,
+   "end": 30,
+   "cue": 23,
+   "line": "No, what I do at my job. I'm an |architect|. I build buildings.",
+   "ko": "아니, 내가 직장에서 하는 일 말이야. / 나는 |건축가|야. / 건물을 짓지.",
+   "before": [
+    "You mean take naps, lose the remote, and make sandwiches?",
+    "낮잠 자고, 리모컨 잃어버리고, / 샌드위치 만드는 거요?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "I'm an |architect|.",
+   "exKo": "나는 |건축가|야.",
+   "context": "엄마 직장에 따라간 날, 엄마가 하는 일을 소개해요."
+  },
+  {
    "n": 99,
    "video": "PNWu3Gct3Ps",
    "start": 18045,
@@ -127,6 +147,26 @@
    "context": "오리가 범인이었다며 탐정에게 농담을 해요."
   },
   {
+   "n": 118,
+   "video": "ltOaIsWXpHA",
+   "start": 6,
+   "end": 16,
+   "cue": 6,
+   "line": "My name is Christian Robinson, I am an author and |illustrator| of books for children.",
+   "ko": "제 이름은 크리스천 로빈슨이에요, / 저는 어린이 책의 / 작가이자 |삽화가|예요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Welcome to PBS Kids Read-Along.",
+    "PBS 키즈 함께 읽기에 오신 걸 환영해요."
+   ],
+   "exEn": "an author and |illustrator|",
+   "exKo": "작가이자 |삽화가|",
+   "context": "그림책 작가가 자기를 소개해요."
+  },
+  {
    "n": 119,
    "video": "p7rdqG8ZzK0",
    "start": 28053,
@@ -146,6 +186,26 @@
    "exEn": "|be good at| everything",
    "exKo": "모든 걸 |잘하다|",
    "context": "자신 없어하는 미키를 미니가 격려해요."
+  },
+  {
+   "n": 120,
+   "video": "frF5VVZMGks",
+   "start": 1305,
+   "end": 1316,
+   "cue": 1305,
+   "line": "I would definitely recommend for girls that are |interested in| engineering to try it out.",
+   "ko": "저는 꼭 권하고 싶어요 / 공학에 |관심이 있는| 여학생들에게 / 한번 해 보라고요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|interested in| engineering",
+   "exKo": "공학에 |관심이 있는|",
+   "context": "엔지니어가 공학에 관심 있는 학생들에게 조언해요."
   }
  ],
  "skipped": []

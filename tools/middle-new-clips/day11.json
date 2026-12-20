@@ -2,6 +2,26 @@
  "day": 11,
  "clips": [
   {
+   "n": 303,
+   "video": "vaokwhGmaLk",
+   "start": 736,
+   "end": 744,
+   "cue": 736,
+   "line": "Oh wow, you kids are the first to arrive. Well, the |fire station| only has an open house once a year.",
+   "ko": "와, 너희가 제일 먼저 왔구나. / 음, |소방서|는 / 1년에 한 번만 / 문을 열어 구경시켜 주거든.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |fire station|",
+   "exKo": "|소방서|",
+   "context": "아이들이 소방서 공개 행사에 일찍 도착했어요."
+  },
+  {
    "n": 304,
    "video": "Syjls_1iUzE",
    "start": 907,

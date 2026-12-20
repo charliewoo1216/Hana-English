@@ -23,8 +23,9 @@ const BLOCK = ['song', 'nursery', 'karaoke', 'sing-along', 'sing along', 'lyrics
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const readJson = async (f, d) => { try { return JSON.parse(await fs.readFile(f, 'utf8')); } catch { return d; } };
 
-const task = await useTaskSpace('1220-01 clip check');
-const page = task.page('p2');
+const SPACE = globalThis.GROW_SPACE || 'caption warehouse';
+let task; try { task = await useTaskSpace(SPACE); } catch { task = await createTaskSpace(SPACE); }
+const page = (await task.pages())[0] || await task.newPage('p1');
 if (!(await page.url()).includes('youtube.com')) await page.goto('https://www.youtube.com/?hl=en');
 
 const log = await readJson(CAPS + '/@search-log.json', {});
@@ -60,7 +61,45 @@ function parse(text) {
   return cues;
 }
 
+// The watch page's "Show transcript" panel still loads while the caption file (timedtext) answers 429,
+// so read the captions from that panel: the same lines a viewer sees, with the start time of each line.
+async function fetchTranscript(vid) {
+  await page.goto('https://www.youtube.com/watch?v=' + vid + '&hl=en');
+  await page.waitForSelector('video', { timeout: 30000 });
+  await sleep(3000);
+  const r = await page.evaluate(async () => {
+    const wait = ms => new Promise(r => setTimeout(r, ms));
+    document.querySelector('#description-inline-expander #expand, tp-yt-paper-button#expand')?.click();
+    await wait(1500);
+    const b = Array.from(document.querySelectorAll('ytd-video-description-transcript-section-renderer button, button'))
+      .find(x => /show transcript|transcript|스크립트/i.test(x.textContent));
+    if (!b) return { why: 'no transcript' };
+    b.click();
+    let segs = [];
+    for (let i = 0; i < 20; i++) {
+      await wait(1000);
+      segs = Array.from(document.querySelectorAll('ytd-transcript-segment-renderer, transcript-segment-view-model'));
+      if (segs.length && i > 3) break;
+    }
+    const lang = document.querySelector('ytd-transcript-footer-renderer yt-dropdown-menu, ytd-transcript-footer-renderer')?.innerText || '';
+    return { lang, rows: segs.map(s => {
+      const t = (s.querySelector('.segment-timestamp, [class*=timestamp]')?.innerText || s.innerText.split('\n')[0]).trim();
+      const txt = (s.querySelector('.segment-text, yt-formatted-string.segment-text, [class*=segment-text], span[role=text]')?.innerText || '').trim();
+      return [t, txt || s.innerText];
+    }) };
+  });
+  if (!r.rows) return [null, r.why];
+  const sec = t => (t.match(/^\d+(?::\d+)+/) || ['0'])[0].split(':').map(Number).reverse().reduce((a, v, i) => a + v * 60 ** i, 0);
+  const clean = (t, x) => x.replace(/^\s*\d+(?::\d+)+\s*/, '').replace(/^(\d+\s*(시간|분|초|hours?|minutes?|seconds?),?\s*)+/i, '').replace(/\s+/g, ' ').trim();
+  const rows = r.rows.map(([t, x]) => [sec(t), clean(t, x)]).filter(([, x]) => x);
+  if (!rows.length) return [null, 'empty transcript'];
+  if (r.lang && !/english/i.test(r.lang) && !/영어/.test(r.lang)) return [null, 'transcript not English: ' + r.lang.slice(0, 30)];
+  const cues = rows.map(([t, x], i) => [t, Math.max(0.5, Math.min(10, (rows[i + 1]?.[0] ?? t + 3) - t)), x]);
+  return [{ video: vid, kind: /auto/i.test(r.lang) ? 'asr' : 'transcript', lang: 'en', asr: null, source: 'transcript panel', cues }, 'ok'];
+}
+
 async function fetchCaps(vid) {
+  if (globalThis.GROW_VIA_TRANSCRIPT !== false) return fetchTranscript(vid);
   const body = JSON.stringify({ context: { client: { clientName: 'ANDROID', clientVersion: '20.10.38', androidSdkVersion: 30, hl: 'en' } }, videoId: vid });
   const r = await page.fetch('/youtubei/v1/player?prettyPrint=false', { method: 'POST', headers: { 'content-type': 'application/json' }, body });
   if (r.status === 429) throw new Error('429');

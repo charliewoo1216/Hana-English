@@ -268,24 +268,64 @@
    "context": "생선과 해산물을 얼마나 자주 먹는지 이야기해요."
   },
   {
-   "n": 379,
-   "video": "haBBMpRV1k8",
-   "start": 8849,
-   "end": 8861,
-   "cue": 8853,
-   "line": "Because we have to make space in the |freezer| by eating these first.",
-   "ko": "왜냐하면 |냉동고|에 자리를 만들어야 하거든 / 이것들을 먼저 먹어서.",
+   "n": 378,
+   "video": "HeNmDEch-cE",
+   "start": 12,
+   "end": 27,
+   "cue": 21,
+   "line": "You can be the |cashier| and help me buy everything. Let's play.",
+   "ko": "네가 |계산원|이 되어서 / 내가 전부 사는 걸 / 도와줘. / 놀이 시작!",
    "before": [
-    "Aw, why not?",
-    "에이, 왜 안 돼요?"
+    "Say, would you like to play grocery store with me and help me get everything for the tea party? Great.",
+    "저기, 나랑 식료품점 놀이 하면서 / 티 파티에 필요한 걸 / 다 사는 거 도와줄래? / 좋아."
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "space in the |freezer|",
-   "exKo": "|냉동고| 안의 자리",
-   "context": "아이스바를 더 만들고 싶어 하는 아이들에게 안 되는 이유를 설명해요."
+   "exEn": "be the |cashier|",
+   "exKo": "|계산원|이 되다",
+   "context": "티 파티 장보기를 가게 놀이로 해요."
+  },
+  {
+   "n": 379,
+   "video": "zckl-ptz6iA",
+   "start": 652,
+   "end": 666,
+   "cue": 661,
+   "line": "In here! Is it okay if I keep her in the |freezer|, Mommy? Please?",
+   "ko": "여기 안에! / 엄마, 얘를 |냉동고|에 / 넣어 둬도 돼요? / 네?",
+   "before": [
+    "I figured if she can't stay cold outside, she can stay cold in here. Not in here...",
+    "밖에서 차갑게 있을 수 없으면, / 여기 안에서 있으면 되겠다고 생각했어. / 여기 말고..."
+   ],
+   "after": [
+    "Of course, Pinkalicious.",
+    "물론이지, 핑칼리셔스."
+   ],
+   "exEn": "in the |freezer|",
+   "exKo": "|냉동고|에",
+   "context": "작은 눈사람이 녹지 않게 냉동고에 넣자고 해요."
+  },
+  {
+   "n": 380,
+   "video": "UtDwygqO2xQ",
+   "start": 649,
+   "end": 662,
+   "cue": 655,
+   "line": "Maybe we should move away from the |frozen food|.",
+   "ko": "|냉동식품| 쪽에서는 / 좀 떨어지는 게 / 좋겠어.",
+   "before": [
+    "We're alone and hungry and freezing.",
+    "우린 외롭고 배고프고 / 꽁꽁 얼었어."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |frozen food|",
+   "exKo": "|냉동식품|",
+   "context": "가게에서 길을 잃은 아이들이 추워서 자리를 옮겨요."
   },
   {
    "n": 381,
@@ -435,16 +475,6 @@
    "n": 372,
    "word": "smoked",
    "reason": "훈제 뜻으로 쓰인 장면 없음. 자막의 \"You smoked\"는 자동 자막이 잘못 들은 것으로 보임"
-  },
-  {
-   "n": 378,
-   "word": "cashier",
-   "reason": "자막에 없음"
-  },
-  {
-   "n": 380,
-   "word": "frozen food",
-   "reason": "자막에 없음"
   },
   {
    "n": 385,

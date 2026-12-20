@@ -19,12 +19,14 @@ def main():
     ap.add_argument('--only'); ap.add_argument('--days')
     ap.add_argument('--american', action='store_true', help='skip British and Australian sources (Peppa Pig, Bluey, BBC, ...)')
     ap.add_argument('--skip-videos', default='', help='comma-separated video ids to leave out (e.g. embed-blocked)')
+    ap.add_argument('--meta', help='extra @videos.json-style file to merge (channel labels)')
     a = ap.parse_args()
     items = json.loads(Path(a.queries).read_text(encoding='utf-8'))
     if a.only: items = [i for i in items if str(i['n']) in a.only.split(',')]
     if a.days:
         lo, hi = map(int, a.days.split('-')); items = [i for i in items if lo <= (i['n'] - 1) // 30 + 1 <= hi]
     meta = json.loads((CAPS / '@videos.json').read_text(encoding='utf-8')) if (CAPS / '@videos.json').exists() else {}
+    if a.meta: meta = {**json.loads(Path(a.meta).read_text(encoding='utf-8')), **meta}
     srcs = json.loads((ROOT / 'tools' / 'middle-video-sources.json').read_text(encoding='utf-8'))
     caps = {p.stem: json.loads(p.read_text(encoding='utf-8')) for p in CAPS.glob('*.json') if not p.stem.startswith('@')}
     label = lambda v: (meta.get(v, {}).get('channel') or (srcs.get(v) or ['?'])[0])

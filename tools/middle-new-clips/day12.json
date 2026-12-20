@@ -86,6 +86,26 @@
    "context": "공사 도구를 망가뜨려 다퉈요."
   },
   {
+   "n": 344,
+   "video": "EOPyIbDumqg",
+   "start": 82,
+   "end": 90,
+   "cue": 82,
+   "line": "So, the flesh-sensing technology consists of a weak current that runs through the |saw| blade.",
+   "ko": "그래서, 살을 감지하는 기술은 / |톱|날에 흐르는 / 약한 전류로 / 이루어져 있어요.",
+   "before": [
+    "And it works thanks to one key fact: Your body conducts electricity, but dry wood does not.",
+    "이건 한 가지 중요한 사실 덕분에 작동해요: / 몸은 전기가 통하지만, / 마른 나무는 통하지 않아요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |saw| blade",
+   "exKo": "|톱|날",
+   "context": "손가락에 닿으면 멈추는 안전 톱을 설명해요."
+  },
+  {
    "n": 348,
    "video": "YBf9Enamu1E",
    "start": 10629,

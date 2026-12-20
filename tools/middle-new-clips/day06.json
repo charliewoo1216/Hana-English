@@ -103,6 +103,26 @@
    "exEn": "the most important |meal|",
    "exKo": "가장 중요한 |식사|",
    "context": "우리가 왜 음식을 먹어야 하는지 설명해요."
+  },
+  {
+   "n": 176,
+   "video": "jgf_vCeeb8Y",
+   "start": 56,
+   "end": 67,
+   "cue": 56,
+   "line": "But there's one |side dish| on Thanksgiving that is my absolute favorite, and that is stuffing.",
+   "ko": "그런데 추수감사절에 / 제가 가장 좋아하는 / |곁들이는 요리|가 하나 있어요, / 바로 스터핑이에요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "one |side dish|",
+   "exKo": "|곁들이는 요리| 하나",
+   "context": "추수감사절 음식 중 가장 좋아하는 것을 말해요."
   }
  ],
  "skipped": []

@@ -326,6 +326,46 @@
    "context": "종이 서류철의 가장자리를 단단히 붙이는 단계예요."
   },
   {
+   "n": 294,
+   "video": "ccCJvQELOs0",
+   "start": 63,
+   "end": 71,
+   "cue": 63,
+   "line": "Step three, carefully stack and line up your pages, use a hole |punch| to |punch| at least two holes through the stack.",
+   "ko": "세 번째, 종이를 / 조심스럽게 쌓아서 맞추고, / 구멍 |펀치|로 / 적어도 구멍 두 개를 |뚫어요|.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a hole |punch|",
+   "exKo": "구멍 |펀치|",
+   "context": "자연 관찰 일기장을 만드는 순서를 알려 줘요."
+  },
+  {
+   "n": 295,
+   "video": "IPlKpmOEt3A",
+   "start": 85,
+   "end": 95,
+   "cue": 85,
+   "line": "Lots of stuff contains phosphors: |highlighter| ink, glow-in-the-dark toys, neon paints, tonic water.",
+   "ko": "많은 물건에 형광 물질이 들어 있어요: / |형광펜| 잉크, / 어두운 곳에서 빛나는 장난감, / 네온 물감, 토닉워터요.",
+   "before": [
+    "In other words, they glow.",
+    "다시 말해, 빛이 나요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|highlighter| ink",
+   "exKo": "|형광펜| 잉크",
+   "context": "자외선 등을 비추면 빛나는 물건을 소개해요."
+  },
+  {
    "n": 296,
    "video": "575lggh0mbY",
    "start": 36,
@@ -390,16 +430,6 @@
   {
    "n": 292,
    "word": "stationery",
-   "reason": "자막에 나오는 장면 없음"
-  },
-  {
-   "n": 294,
-   "word": "punch",
-   "reason": "구멍 뚫는 펀치 뜻으로 쓰인 장면 없음. 전부 주먹으로 치다 뜻이거나 'Punch it'(속도를 내) 같은 표현"
-  },
-  {
-   "n": 295,
-   "word": "highlighter",
    "reason": "자막에 나오는 장면 없음"
   },
   {
