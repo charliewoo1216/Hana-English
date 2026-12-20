@@ -104,23 +104,24 @@
   },
   {
    "n": 876,
-   "video": "0nOeFSgiADc",
-   "start": 340,
-   "end": 345,
-   "cue": 340,
-   "line": "All right, Bingo, you can be the |butterfly|.",
-   "ko": "좋아, 빙고, 네가 |나비|를 해.",
+   "video": "13kojHv4BV4",
+   "start": 734.5,
+   "end": 742.3,
+   "cue": 737.1,
+   "line": "My |butterfly| can't be flying around this huge driveway all by herself.",
+   "ko": "내 |나비|가 / 이 넓은 진입로를 / 혼자 날아다니게 할 순 없어.",
    "before": [
+    "Now what should I draw, Marabelle?",
+    "이제 뭘 그릴까, / 마라벨?"
+   ],
+   "after": [
     "",
     ""
    ],
-   "after": [
-    "Actually, I want to be the catcher.",
-    "사실, 난 잡는 사람을 하고 싶어."
-   ],
-   "exEn": "be the |butterfly|",
-   "exKo": "|나비|가 되다",
-   "context": "나비 잡기 놀이에서 역할을 정해요."
+   "exEn": "my |butterfly|",
+   "exKo": "내 |나비|",
+   "context": "낸시가 진입로에 분필로 나비를 그려요.",
+   "replace": true
   },
   {
    "n": 877,
@@ -426,23 +427,24 @@
   },
   {
    "n": 892,
-   "video": "0nOeFSgiADc",
-   "start": 206,
-   "end": 212,
-   "cue": 208,
-   "line": "Or maybe an |ostrich| or a big duck.",
-   "ko": "아니면 어쩌면 |타조|이거나 큰 오리일 수도 있어.",
+   "video": "TIGVbuvFZik",
+   "start": 141,
+   "end": 144.5,
+   "cue": 141,
+   "line": "Yes, |ostriches| still have wings and feathers.",
+   "ko": "맞아요, / |타조|도 / 날개와 깃털이 있어요.",
    "before": [
-    "That's an emu.",
-    "저건 에뮤야."
+    "",
+    ""
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "maybe an |ostrich|",
-   "exKo": "어쩌면 |타조|",
-   "context": "몸짓을 보고 무슨 동물인지 알아맞히는 장면이에요."
+   "exEn": "|ostriches| still have wings",
+   "exKo": "|타조|도 날개가 있다",
+   "context": "타조와 다른 새들의 같은 점을 찾아봐요.",
+   "replace": true
   },
   {
    "n": 893,
@@ -486,23 +488,44 @@
   },
   {
    "n": 896,
-   "video": "nszchmr9DFw",
-   "start": 3163,
-   "end": 3171,
-   "cue": 3163,
-   "line": "First, the |caterpillar| crawls along the ground.",
-   "ko": "먼저, |애벌레|가 땅 위를 기어가.",
+   "video": "wW5oU5ALh3A",
+   "start": 307,
+   "end": 310,
+   "cue": 307,
+   "line": "Here's a |caterpillar| of a swallowtail butterfly.",
+   "ko": "여기 / 호랑나비의 / |애벌레|가 있어요.",
    "before": [
     "",
     ""
    ],
    "after": [
-    "Then it gets in the cocoon.",
-    "그다음에 고치 속으로 들어가."
+    "",
+    ""
    ],
-   "exEn": "the |caterpillar| crawls",
-   "exKo": "|애벌레|가 기어가다",
-   "context": "나비 놀이를 어떻게 하는지 순서대로 알려 줘요."
+   "exEn": "a |caterpillar| of a swallowtail",
+   "exKo": "호랑나비의 |애벌레|",
+   "context": "포식자를 속이는 애벌레들을 소개해요.",
+   "replace": true
+  },
+  {
+   "n": 897,
+   "video": "NQ9Y1w6shCE",
+   "start": 939,
+   "end": 946,
+   "cue": 939,
+   "line": "Oh, any sign of a |hummingbird|? Nothing yet.",
+   "ko": "오, / |벌새| 흔적 있어? / 아직 없어.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a sign of a |hummingbird|",
+   "exKo": "|벌새|의 흔적",
+   "context": "크래트 형제가 벌새 둥지를 찾고 있어요."
   },
   {
    "n": 898,
@@ -571,11 +594,6 @@
    "n": 895,
    "word": "cricket",
    "reason": "귀뚜라미 뜻으로 쓰인 대사 없음. 등장인물 이름 Cricket, 스포츠 크리켓, 효과음 설명 (CRICKETS SING)뿐"
-  },
-  {
-   "n": 897,
-   "word": "hummingbird",
-   "reason": "자막에 나오지 않음"
   }
  ],
  "notes": [

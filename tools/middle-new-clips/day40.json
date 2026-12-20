@@ -3,23 +3,24 @@
  "clips": [
   {
    "n": 1171,
-   "video": "SZ9PD-s2k4w",
-   "start": 1326,
-   "end": 1332,
-   "cue": 1326,
-   "line": "I think I am |different|.",
-   "ko": "나는 |다른| 것 같아요.",
+   "video": "z9TIlM96lT8",
+   "start": 109.7,
+   "end": 117.9,
+   "cue": 113.6,
+   "line": "Say you have two little plastic cups filled with potting soil, and you planted a lima bean seed in each one, then you give each plant a |different| amount of food.",
+   "ko": "작은 플라스틱 컵 두 개에 / 흙을 채우고 / 각각 리마콩 씨앗을 심은 다음, / 식물마다 / |다른| 양의 양분을 준다고 해 봐요.",
    "before": [
     "",
     ""
    ],
    "after": [
-    "I'm the only one of my friends who doesn't watch movies.",
-    "친구들 중에서 저만 / 영화를 안 보거든요."
+    "",
+    ""
    ],
-   "exEn": "I am |different|",
-   "exKo": "나는 |다르다|",
-   "context": "빙고가 자기는 친구들과 다른 것 같다고 아빠에게 말해요."
+   "exEn": "a |different| amount",
+   "exKo": "|다른| 양",
+   "context": "식물 실험을 설계하는 방법을 알려 줘요.",
+   "replace": true
   },
   {
    "n": 1172,
@@ -182,13 +183,33 @@
    "context": "회사 대표가 사무실의 미끄럼틀을 자랑해요."
   },
   {
+   "n": 1181,
+   "video": "Ybk7E7SLbWw",
+   "start": 186,
+   "end": 197,
+   "cue": 190,
+   "line": "That's when the overall diversity of the microbiome |decreases|, and there's less variation between individual people.",
+   "ko": "그때가 바로 / 미생물의 전체 다양성이 / |줄어들고|, / 사람 사이의 차이도 / 적어지는 때예요.",
+   "before": [
+    "Your microbiome doesn't really stop changing until you reach old age.",
+    "장내 미생물은 / 나이가 들 때까지 / 계속 변해요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "diversity |decreases|",
+   "exKo": "다양성이 |줄어든다|",
+   "context": "나이에 따라 장내 미생물이 변하는 과정을 설명해요."
+  },
+  {
    "n": 1182,
-   "video": "EiCs_8ZKVJc",
-   "start": 350,
-   "end": 363,
-   "cue": 351,
-   "line": "And finally, |urban| greenspaces are areas in towns and cities which are reserved for parks, trees and wildlife.",
-   "ko": "그리고 마지막으로, / |도시의| 녹지는 / 소도시와 대도시 안의 구역이에요 / 공원, 나무, 야생 동물을 위해 남겨 둔.",
+   "video": "vBjB_BlIr7U",
+   "start": 149,
+   "end": 160,
+   "cue": 156,
+   "line": "Here's another great picture of an |urban| area. All the people, all the buildings, everything's close together, everything's crowded. This is an |urban| area.",
+   "ko": "여기 |도시| 지역의 / 멋진 사진이 또 있어요. / 사람들, 건물들, / 모든 게 가까이 붙어 있고 / 붐벼요. / 이게 |도시| 지역이에요.",
    "before": [
     "",
     ""
@@ -197,9 +218,30 @@
     "",
     ""
    ],
-   "exEn": "|urban| greenspaces",
-   "exKo": "|도시의| 녹지",
-   "context": "방송에서 나온 단어를 마지막으로 정리해요."
+   "exEn": "an |urban| area",
+   "exKo": "|도시| 지역",
+   "context": "도시, 교외, 시골 지역을 구분해요.",
+   "replace": true
+  },
+  {
+   "n": 1183,
+   "video": "vBjB_BlIr7U",
+   "start": 294,
+   "end": 306,
+   "cue": 294,
+   "line": "The third and final type of area is |rural|. A |rural| area is away from the cities and suburbs where everything is spread out.",
+   "ko": "세 번째이자 마지막 지역 유형은 / |시골|이에요. / |시골| 지역은 / 도시와 교외에서 떨어져 있고 / 모든 게 넓게 퍼져 있어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a |rural| area",
+   "exKo": "|시골| 지역",
+   "context": "도시, 교외, 시골 지역을 구분해요."
   },
   {
    "n": 1184,
@@ -223,12 +265,12 @@
   },
   {
    "n": 1185,
-   "video": "MlHJCNLa__k",
-   "start": 44,
-   "end": 52,
-   "cue": 44,
-   "line": "About 60,000 migrants managed to break through the |border| between Morocco and the Spanish territory of Ceuta last week.",
-   "ko": "약 6만 명의 이주민이 / |국경|을 뚫고 넘어갔어요 / 모로코와 스페인 영토 세우타 사이의 / 지난주에.",
+   "video": "8vv23GC-lhs",
+   "start": 293,
+   "end": 307,
+   "cue": 301,
+   "line": "So, in a collaborative effort that eventually involved the U.S., Mexico, and all of Central America, a transcontinental screwworm barrier was established in the 1990s at the Darien Gap, a stretch of land on the Panama-Colombia |border|.",
+   "ko": "그래서 / 미국, 멕시코, 중미 전체가 / 함께한 노력으로, / 대륙을 가로지르는 / 나사벌레 방벽이 / 1990년대에 다리엔 갭에 세워졌어요, / 파나마-콜롬비아 |국경|의 / 한 지역이죠.",
    "before": [
     "",
     ""
@@ -237,9 +279,10 @@
     "",
     ""
    ],
-   "exEn": "the |border| between",
-   "exKo": "~ 사이의 |국경|",
-   "context": "국경에서 일어난 큰 사건을 전하는 뉴스예요."
+   "exEn": "the Panama-Colombia |border|",
+   "exKo": "파나마-콜롬비아 |국경|",
+   "context": "해충을 막는 방벽을 세운 이야기예요.",
+   "replace": true
   },
   {
    "n": 1186,
@@ -383,6 +426,26 @@
    "context": "남은 식량으로 얼마나 버틸 수 있는지 계산해요."
   },
   {
+   "n": 1194,
+   "video": "cl3U9nILozc",
+   "start": 517,
+   "end": 521,
+   "cue": 517,
+   "line": "They used the authors' last names as a way to gauge the amount of |ethnic| diversity.",
+   "ko": "연구진은 / 저자들의 성을 이용해 / |민족적| 다양성의 정도를 / 가늠했어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|ethnic| diversity",
+   "exKo": "|민족적| 다양성",
+   "context": "다양한 연구 팀에 대한 연구를 소개해요."
+  },
+  {
    "n": 1195,
    "video": "S6vTpKRvm2w",
    "start": 27664,
@@ -401,6 +464,26 @@
    "exEn": "saved this |organization|",
    "exKo": "이 |조직|을 구했다",
    "context": "임무를 마친 요원 P에게 고마움을 전해요."
+  },
+  {
+   "n": 1196,
+   "video": "zGBjN6hKW1I",
+   "start": 372,
+   "end": 380,
+   "cue": 372,
+   "line": "In fact, according to my |statistics|, the only desk warmer than this one is yours, Binky.",
+   "ko": "사실, / 내 |통계|에 따르면, / 이 책상보다 더 더운 책상은 / 네 것뿐이야, 빙키.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Hey, that's not fair. But it's true!",
+    "야, 그건 불공평해. / 하지만 사실인걸!"
+   ],
+   "exEn": "according to my |statistics|",
+   "exKo": "내 |통계|에 따르면",
+   "context": "브레인이 자리를 옮기고 투덜거려요."
   },
   {
    "n": 1197,
@@ -470,29 +553,9 @@
    "reason": "fund로 쓰인 장면 없음. funding(자금 지원)만 나오고 그 장면도 문장 시작 시각이 불분명함"
   },
   {
-   "n": 1181,
-   "word": "decrease",
-   "reason": "자막에 나오는 장면 없음"
-  },
-  {
-   "n": 1183,
-   "word": "rural",
-   "reason": "자막에 나오는 장면 없음"
-  },
-  {
    "n": 1192,
    "word": "immigrate",
    "reason": "자막에 나오는 장면 없음"
-  },
-  {
-   "n": 1194,
-   "word": "ethnic",
-   "reason": "자막에 나오는 장면 없음"
-  },
-  {
-   "n": 1196,
-   "word": "statistic",
-   "reason": "statistic으로 쓰인 장면 없음. statistically(부사)만 나옴"
   },
   {
    "n": 1199,

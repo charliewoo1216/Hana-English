@@ -225,23 +225,24 @@
   },
   {
    "n": 853,
-   "video": "0nOeFSgiADc",
-   "start": 3362,
-   "end": 3371,
-   "cue": 3362,
-   "line": "The last time I saw you, |zebras| were your favorite animal.",
-   "ko": "내가 너를 마지막으로 봤을 때는, / |얼룩말|이 네가 가장 좋아하는 동물이었잖아.",
+   "video": "S6vTpKRvm2w",
+   "start": 21514,
+   "end": 21521,
+   "cue": 21518,
+   "line": "That would explain the talking |zebra|.",
+   "ko": "그러면 / 말하는 |얼룩말|도 / 설명이 되네.",
    "before": [
-    "Sorry, Bluey.",
-    "미안, 블루이."
+    "Wait a minute. That's it. I'm dreaming.",
+    "잠깐만. / 바로 그거야. / 나 꿈꾸는 중이야."
    ],
    "after": [
-    "They used to be, but I changed to cheetahs 4 years ago.",
-    "예전엔 그랬지만, / 치타로 바꿨어요 / 4년 전에."
+    "",
+    ""
    ],
-   "exEn": "|zebras| were your favorite",
-   "exKo": "|얼룩말|이 네가 가장 좋아하는 것이었다",
-   "context": "오랜만에 만난 어른이 블루이의 취향을 잘못 알고 있어요."
+   "exEn": "the talking |zebra|",
+   "exKo": "말하는 |얼룩말|",
+   "context": "캔디스가 이상한 일이 꿈이라는 걸 깨달아요.",
+   "replace": true
   },
   {
    "n": 854,
@@ -448,23 +449,24 @@
   },
   {
    "n": 865,
-   "video": "SZ9PD-s2k4w",
-   "start": 926,
-   "end": 934,
-   "cue": 929,
-   "line": "He must weigh the same as a |hippo|.",
-   "ko": "아빠는 |하마|만큼 무게가 나가나 봐.",
+   "video": "QpYHnyO4-_U",
+   "start": 196,
+   "end": 204,
+   "cue": 200,
+   "line": "They can withstand the weight of a pygmy |hippo|.",
+   "ko": "이건 견딜 수 있어요 / 피그미 |하마|의 무게도.",
    "before": [
-    "We're still not heavy enough.",
-    "우리 아직도 충분히 무겁지 않아."
+    "They're made of Helmutite, an alloy of my own creation.",
+    "헬무타이트로 만들었어요, / 제가 직접 만든 합금이죠."
    ],
    "after": [
-    "That's it. I'm calling Mom.",
-    "됐어. 엄마 부를 거야."
+    "",
+    ""
    ],
-   "exEn": "the same as a |hippo|",
-   "exKo": "|하마|와 똑같이",
-   "context": "여럿이 올라타도 상대가 꿈쩍하지 않자 투덜거려요."
+   "exEn": "a pygmy |hippo|",
+   "exKo": "피그미 |하마|",
+   "context": "발명가가 자기가 만든 튼튼한 물건을 자랑해요.",
+   "replace": true
   },
   {
    "n": 866,
@@ -488,23 +490,24 @@
   },
   {
    "n": 867,
-   "video": "nszchmr9DFw",
-   "start": 954,
-   "end": 961,
-   "cue": 954,
-   "line": "And there's |crocodiles| in the sea.",
-   "ko": "그리고 바다에는 |악어|가 있어.",
+   "video": "575lggh0mbY",
+   "start": 848,
+   "end": 852.5,
+   "cue": 848.6,
+   "line": "But dad, |crocodiles| know how to swim.",
+   "ko": "하지만 아빠, / |악어|는 / 수영할 줄 알아요.",
    "before": [
     "",
     ""
    ],
    "after": [
-    "You can't touch the water or you get bitten by crocodile.",
-    "물에 닿으면 안 돼, / 안 그러면 악어한테 물려."
+    "I didn't when I was a kid.",
+    "난 어릴 때 못 했는데."
    ],
-   "exEn": "|crocodiles| in the sea",
-   "exKo": "바다에 있는 |악어|",
-   "context": "그림자 밟기 놀이의 규칙을 정하는 장면이에요."
+   "exEn": "|crocodiles| know how to swim",
+   "exKo": "|악어|는 수영할 줄 안다",
+   "context": "아빠에게 악어도 헤엄칠 수 있다고 말해요.",
+   "replace": true
   },
   {
    "n": 868,

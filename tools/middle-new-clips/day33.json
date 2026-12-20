@@ -65,23 +65,23 @@
   },
   {
    "n": 964,
-   "video": "1fGpkbfo3Ns",
-   "start": 1162,
-   "end": 1170,
-   "cue": 1165,
-   "line": "It is the |solar| system, with all the planets.",
-   "ko": "이건 |태양|계예요 / 모든 행성이 다 있는.",
+   "video": "aCHurTLXIFk",
+   "start": 473,
+   "end": 486,
+   "cue": 480,
+   "line": "\"When will |solar| flares happen?\"",
+   "ko": "\"|태양| 플레어는 / 언제 일어날까?\"",
    "before": [
-    "And what mask is yours, Edmond?",
-    "그럼 네 가면은 뭐니, 에드먼드?"
+    "So how can we find out when solar flares happen? Hmm.",
+    "그럼 태양 플레어가 언제 일어나는지 / 어떻게 알 수 있을까? / 흠."
    ],
    "after": [
-    "I see.",
-    "그렇구나."
+    "",
+    ""
    ],
-   "exEn": "the |solar| system",
-   "exKo": "|태양|계",
-   "context": "에드먼드가 자기가 만든 가면을 설명하는 장면이에요."
+   "exEn": "|solar| flares",
+   "exKo": "|태양| 플레어",
+   "context": "오로라를 보려고 태양 플레어를 검색해요."
   },
   {
    "n": 965,
@@ -185,23 +185,24 @@
   },
   {
    "n": 970,
-   "video": "nszchmr9DFw",
-   "start": 1820,
-   "end": 1825,
-   "cue": 1822,
-   "line": "|Mercury|.",
-   "ko": "|수성|이요.",
+   "video": "e8YzKyot4Pc",
+   "start": 198,
+   "end": 204,
+   "cue": 198,
+   "line": "Oh, and guess what? |Mercury| has no moons.",
+   "ko": "아, 그리고 그거 알아요? / |수성|은 / 달이 없어요.",
    "before": [
-    "And what's this planet called?",
-    "그럼 이 행성은 이름이 뭐지?"
+    "",
+    ""
    ],
    "after": [
-    "Good.",
-    "잘했어."
+    "",
+    ""
    ],
-   "exEn": "|Mercury|",
-   "exKo": "|수성|",
-   "context": "잠자리에서 행성 책을 보며 이름을 맞히는 장면이에요."
+   "exEn": "|Mercury| has no moons",
+   "exKo": "|수성|은 달이 없다",
+   "context": "태양계 행성을 하나씩 소개해요.",
+   "replace": true
   },
   {
    "n": 971,
@@ -225,23 +226,44 @@
   },
   {
    "n": 972,
-   "video": "0nOeFSgiADc",
-   "start": 2933,
-   "end": 2942,
-   "cue": 2936,
-   "line": "Yeah, to get to |Mars|, we need a chief scientist to put us into hypersleep.",
-   "ko": "응, |화성|에 가려면 / 수석 과학자가 필요해 / 우리를 초수면 상태에 들게 해 줄.",
+   "video": "YBf9Enamu1E",
+   "start": 3451.5,
+   "end": 3457.2,
+   "cue": 3451.7,
+   "line": "Howdy, space neighbors. Welcome to |Mars|, our home planet.",
+   "ko": "안녕하세요, 우주 이웃 여러분. / |화성|에 오신 걸 환영해요, / 우리 고향 행성이에요.",
    "before": [
-    "Well, I'm not sure we can pretend that.",
-    "글쎄, 우리가 그런 척을 할 수 있을지 모르겠어."
+    "",
+    ""
    ],
    "after": [
-    "Oh, okay.",
-    "아, 알았어."
+    "Nice planet you got here.",
+    "멋진 행성이네요."
    ],
-   "exEn": "get to |Mars|",
-   "exKo": "|화성|에 가다",
-   "context": "아이들이 우주 탐험 놀이의 역할을 정하는 장면이에요."
+   "exEn": "welcome to |Mars|",
+   "exKo": "|화성|에 온 걸 환영해",
+   "context": "미키와 친구들이 화성인을 만나요.",
+   "replace": true
+  },
+  {
+   "n": 973,
+   "video": "43CsIpzkF0c",
+   "start": 17,
+   "end": 25,
+   "cue": 17,
+   "line": "|Jupiter| is the largest planet in our solar system.",
+   "ko": "|목성|은 / 우리 태양계에서 / 가장 큰 행성이에요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|Jupiter| is the largest planet",
+   "exKo": "|목성|은 가장 큰 행성",
+   "context": "태양에서 다섯 번째 행성을 소개해요."
   },
   {
    "n": 974,
@@ -324,6 +346,46 @@
    "exEn": "The |telescope| will help",
    "exKo": "|망원경|이 도와줄 것이다",
    "context": "멀리 있는 친구를 찾으려고 도구를 꺼내요."
+  },
+  {
+   "n": 978,
+   "video": "ppajpMosxQI",
+   "start": 41,
+   "end": 49,
+   "cue": 41,
+   "line": "And why is the |Milky Way| milky?",
+   "ko": "그리고 |은하수|는 / 왜 우윳빛일까요?",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Well, when you look up at the sky at night and see the Milky Way, you're actually seeing part of the galaxy that we live in.",
+    "음, 밤하늘을 올려다보며 / 은하수를 보면, / 사실은 우리가 사는 은하의 / 일부를 보는 거예요."
+   ],
+   "exEn": "the |Milky Way|",
+   "exKo": "|은하수|",
+   "context": "밤하늘의 은하수가 무엇인지 알아봐요."
+  },
+  {
+   "n": 979,
+   "video": "oSw1TQxkA_M",
+   "start": 5,
+   "end": 16,
+   "cue": 13,
+   "line": "Look! I drew the |space shuttle|.",
+   "ko": "봐요! / |우주 왕복선|을 그렸어요.",
+   "before": [
+    "Oh, hi there! Squeaks and I were doing some art projects. We are drawing pictures of things found in space!",
+    "오, 안녕하세요! / 스퀵스와 저는 / 미술 활동을 하고 있었어요. / 우주에 있는 것들을 / 그리고 있어요!"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |space shuttle|",
+   "exKo": "|우주 왕복선|",
+   "context": "우주에 있는 것들을 그림으로 그려요."
   },
   {
    "n": 980,
@@ -447,6 +509,26 @@
    "context": "혜성 이름이 어디서 왔는지 아빠가 알려 주는 장면이에요."
   },
   {
+   "n": 988,
+   "video": "c0q1p4toRa8",
+   "start": 233,
+   "end": 241,
+   "cue": 233,
+   "line": "The furthest it has seen is over 10 billion |light years| to create the Hubble deep field image.",
+   "ko": "허블이 가장 멀리 본 거리는 / 100억 |광년| 이상이에요, / 허블 딥 필드 사진을 만들 때요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "10 billion |light years|",
+   "exKo": "100억 |광년|",
+   "context": "허블 우주 망원경이 본 먼 우주를 소개해요."
+  },
+  {
    "n": 989,
    "video": "UOctVeOug9k",
    "start": 9999,
@@ -489,21 +571,6 @@
  ],
  "skipped": [
   {
-   "n": 973,
-   "word": "Jupiter",
-   "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 978,
-   "word": "Milky Way",
-   "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 979,
-   "word": "space shuttle",
-   "reason": "자막에 나오지 않음"
-  },
-  {
    "n": 985,
    "word": "astronomy",
    "reason": "자막에 나오지 않음"
@@ -512,11 +579,6 @@
    "n": 987,
    "word": "Big Bang",
    "reason": "한 번 나오는데 'get a big bang out of this'(큰 재미)라는 다른 뜻"
-  },
-  {
-   "n": 988,
-   "word": "light year",
-   "reason": "자막에 나오지 않음"
   }
  ],
  "notes": [

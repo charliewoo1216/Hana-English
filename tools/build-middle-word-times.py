@@ -148,7 +148,7 @@ def main():
         times, matched, total = align(clip, caps)
         if not times or matched / total < 0.6:
             print(f'{n:>4} {clip["term"]:18} SKIPPED matched {matched}/{total}'); skipped += 1; continue
-        start = min(clip['start'], math.floor(times[0] - 0.8))
+        start = max(0, min(clip['start'], math.floor(times[0] - 0.8)))
         end = max(clip['end'], math.ceil(times[-1] + 1.2))
         if end - start > 20:  # keep long clips close to the spoken lines
             start, end = max(start, math.floor(times[0] - 1.5)), min(end, math.ceil(times[-1] + 1.5))
@@ -156,7 +156,7 @@ def main():
         clip['wordTimes'] = times
         clip['start'], clip['end'] = start, end
         if 'contextRange' in clip:
-            clip['contextRange'] = [min(clip['contextRange'][0], start), max(clip['contextRange'][1], end + 1)]
+            clip['contextRange'] = [max(0, min(clip['contextRange'][0], start)), max(clip['contextRange'][1], end + 1)]
         saved[n] = {'term': clip['term'], 'id': clip['id'], 'start': start, 'end': end, 'matched': matched, 'words': total, 'wordTimes': times, **({'estimated': True} if clip['id'] in ESTIMATED else {})}
         print(f'{n:>4} {clip["term"]:18} matched {matched}/{total}{note}' + (' (estimated from manual captions)' if clip['id'] in ESTIMATED else '')); done += 1
     html = html[:m.start(1)] + json.dumps(clips, ensure_ascii=False, separators=(',', ':')) + html[m.end(1):]

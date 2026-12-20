@@ -43,23 +43,24 @@
   },
   {
    "n": 1023,
-   "video": "6Bzmb8uFQz4",
-   "start": 115,
-   "end": 129,
-   "cue": 120,
-   "line": "Well, when I finished |university|, I wanted to travel more than anything else.",
-   "ko": "음, |대학교|를 마쳤을 때, / 저는 무엇보다 / 여행을 하고 싶었어요.",
+   "video": "frF5VVZMGks",
+   "start": 1160,
+   "end": 1164,
+   "cue": 1160,
+   "line": "I went to a |university| program, actually, in my high school junior year.",
+   "ko": "사실 저는 / 고등학교 2학년 때 / |대학| 프로그램에 / 갔어요.",
    "before": [
-    "But how or when did you decide to become an English teacher instead?",
-    "그런데 어떻게, 언제 / 대신 영어 교사가 되기로 했나요?"
+    "",
+    ""
    ],
    "after": [
-    "And I wanted to live in foreign countries, not just go on holiday.",
-    "그리고 외국에서 살고 싶었어요, / 그냥 휴가로 가는 게 아니라."
+    "",
+    ""
    ],
-   "exEn": "finished |university|",
-   "exKo": "|대학교|를 마쳤다",
-   "context": "영어 교사가 된 계기를 이야기해요."
+   "exEn": "a |university| program",
+   "exKo": "|대학| 프로그램",
+   "context": "엔지니어가 진로를 정한 계기를 이야기해요.",
+   "replace": true
   },
   {
    "n": 1026,
@@ -383,23 +384,24 @@
   },
   {
    "n": 1043,
-   "video": "PVMCRMIgGcM",
-   "start": 285,
-   "end": 295,
-   "cue": 286,
-   "line": "And plant-based milk |alternatives| such as almond milk are often ultra-processed.",
-   "ko": "그리고 식물성 우유 |대체품|은 / 아몬드 우유 같은 / 초가공 식품인 경우가 많아요.",
+   "video": "BLq6JhZGbQQ",
+   "start": 105,
+   "end": 107.5,
+   "cue": 105,
+   "line": "But algae can provide an |alternative|.",
+   "ko": "하지만 조류가 / |대안|이 될 수 있어요.",
    "before": [
     "",
     ""
    ],
    "after": [
-    "But this is because important vitamins such as calcium are added to them for health reasons.",
-    "하지만 그건 / 칼슘 같은 중요한 영양소가 / 건강을 위해 더해졌기 때문이에요."
+    "",
+    ""
    ],
-   "exEn": "milk |alternatives|",
-   "exKo": "우유 |대체품|",
-   "context": "가공식품이라고 다 나쁜 것은 아니라는 연구를 소개해요."
+   "exEn": "provide an |alternative|",
+   "exKo": "|대안|이 되다",
+   "context": "자외선 차단제 성분을 대신할 것을 찾아요.",
+   "replace": true
   },
   {
    "n": 1045,
@@ -463,23 +465,24 @@
   },
   {
    "n": 1050,
-   "video": "Aktz1IsFXAg",
-   "start": 1205,
-   "end": 1214,
-   "cue": 1205,
-   "line": "Some people are more likely to feel lonely than others because our genes |play a role in| this tendency.",
-   "ko": "어떤 사람들은 다른 사람보다 / 외로움을 더 잘 느껴요 / 유전자가 이런 경향에 |역할을 하기| 때문이죠.",
+   "video": "HP5OFVvy7NM",
+   "start": 87,
+   "end": 92,
+   "cue": 87,
+   "line": "Not only that, but going barefoot as a child may even |play a role in| the shape of your feet, too.",
+   "ko": "그뿐 아니라, / 어릴 때 맨발로 다니는 것이 / 발 모양에도 / |영향을 줄| 수 있어요.",
    "before": [
     "",
     ""
    ],
    "after": [
-    "I wonder if I inherited loneliness genes.",
-    "나도 외로움 유전자를 / 물려받았는지 궁금하네요."
+    "",
+    ""
    ],
-   "exEn": "|play a role in| this tendency",
-   "exKo": "이런 경향에 |역할을 하다|",
-   "context": "사람마다 외로움을 느끼는 정도가 다른 이유를 설명해요."
+   "exEn": "|play a role in| the shape of your feet",
+   "exKo": "발 모양에 |역할을 하다|",
+   "context": "맨발로 다니는 것이 발에 주는 영향을 이야기해요.",
+   "replace": true
   }
  ],
  "skipped": [

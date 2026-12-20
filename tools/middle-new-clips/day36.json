@@ -42,6 +42,26 @@
    "context": "바닥에 그림을 그리다가 재료가 떨어져 속상해하는 장면이에요."
   },
   {
+   "n": 1053,
+   "video": "ly8K257P2BI",
+   "start": 26,
+   "end": 31,
+   "cue": 26,
+   "line": "When we started discovering fossils of animals like these hundreds of years ago, we lumped them together in our |textbooks|.",
+   "ko": "수백 년 전 / 이런 동물들의 화석을 / 발견하기 시작했을 때, / 우리는 |교과서|에서 / 이들을 한데 묶었어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "in our |textbooks|",
+   "exKo": "우리 |교과서|에서",
+   "context": "공룡이라는 말이 생긴 과정을 설명해요."
+  },
+  {
    "n": 1054,
    "video": "gJ_QQeeYOJQ",
    "start": 792,
@@ -181,6 +201,46 @@
    "exEn": "|locker| neighbors",
    "exKo": "|사물함| 이웃",
    "context": "파티에 먼저 초대받지 못해 전화로 투덜대는 장면이에요."
+  },
+  {
+   "n": 1061,
+   "video": "ltOaIsWXpHA",
+   "start": 484,
+   "end": 498,
+   "cue": 489,
+   "line": "So I'm gonna use this |chalk board| right here, but you can use whatever materials you have.",
+   "ko": "저는 여기 있는 / 이 |칠판|을 쓸 건데, / 여러분은 / 가진 재료 아무거나 / 써도 돼요.",
+   "before": [
+    "Speaking of drawing, would you like to draw something together, yeah?",
+    "그림 얘기가 나왔으니, / 같이 뭔가 그려 볼까요?"
+   ],
+   "after": [
+    "If you have paper, crayons, markers.",
+    "종이, 크레용, 마커가 있다면요."
+   ],
+   "exEn": "this |chalk board|",
+   "exKo": "이 |칠판|",
+   "context": "그림책 작가가 함께 그림을 그려요."
+  },
+  {
+   "n": 1062,
+   "video": "QqS9znUkZoM",
+   "start": 285,
+   "end": 299,
+   "cue": 293,
+   "line": "Sketch pad. |Markers|. Another tiara. Books.",
+   "ko": "스케치북. / |마커|. / 또 왕관. / 책.",
+   "before": [
+    "But... Where did I put them? Crayons. Pencils. Tiara.",
+    "그런데... / 어디 뒀더라? / 크레용. / 연필. / 왕관."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|markers|",
+   "exKo": "|마커|",
+   "context": "핑칼리셔스가 특별한 물감을 찾아 물건을 뒤져요."
   },
   {
    "n": 1063,
@@ -405,6 +465,26 @@
    "context": "교수님이 외출해야 해서 도움을 청하는 장면이에요."
   },
   {
+   "n": 1077,
+   "video": "qfjgHs9FYYk",
+   "start": 13,
+   "end": 28,
+   "cue": 21,
+   "line": "We write them down or take pictures and we put them in a |bulletin board| so they don't run away.",
+   "ko": "우리는 아이디어를 적거나 / 사진을 찍어서 / |게시판|에 붙여요 / 달아나지 않게요.",
+   "before": [
+    "We're Girl Scouts and we're full of ideas to inspire other girls. We have a million of them everywhere.",
+    "우리는 걸스카우트이고 / 다른 여자아이들에게 / 힘을 줄 아이디어가 가득해요. / 사방에 엄청 많아요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "in a |bulletin board|",
+   "exKo": "|게시판|에",
+   "context": "걸스카우트 사촌들이 아이디어를 모으는 방법을 말해요."
+  },
+  {
    "n": 1078,
    "video": "k188_aGDklQ",
    "start": 556,
@@ -468,21 +548,6 @@
  ],
  "skipped": [
   {
-   "n": 1053,
-   "word": "textbook",
-   "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 1061,
-   "word": "chalk board",
-   "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 1062,
-   "word": "marker",
-   "reason": "자막에 나오지 않음"
-  },
-  {
    "n": 1071,
    "word": "schoolmate",
    "reason": "자막에 나오지 않음"
@@ -490,11 +555,6 @@
   {
    "n": 1073,
    "word": "auditorium",
-   "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 1077,
-   "word": "bulletin board",
    "reason": "자막에 나오지 않음"
   }
  ],

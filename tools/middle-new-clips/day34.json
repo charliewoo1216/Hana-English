@@ -146,43 +146,65 @@
   },
   {
    "n": 999,
-   "video": "0nOeFSgiADc",
-   "start": 2645,
-   "end": 2651,
-   "cue": 2645,
-   "line": "Oh, it's out of |battery|.",
-   "ko": "아, |배터리|가 다 됐네.",
+   "video": "YBf9Enamu1E",
+   "start": 26186,
+   "end": 26193.9,
+   "cue": 26191.3,
+   "line": "Two, attach cables to the |battery|.",
+   "ko": "둘, / |배터리|에 / 케이블을 연결해.",
    "before": [
-    "What's going on?",
-    "무슨 일이지?"
-   ],
-   "after": [
-    "Aw, we have to charge it, Dad.",
-    "에이, 충전해야 해요, 아빠."
-   ],
-   "exEn": "out of |battery|",
-   "exKo": "|배터리|가 다 된",
-   "context": "갖고 놀던 장난감이 갑자기 멈춘 장면이에요."
-  },
-  {
-   "n": 1001,
-   "video": "9DXq7SRkD54",
-   "start": 776,
-   "end": 785,
-   "cue": 779,
-   "line": "Approximately how much was |generated| by eSports and video games in the last year?",
-   "ko": "대략 얼마가 / e스포츠와 비디오 게임으로 |생겨났을까요| / 지난 한 해 동안?",
-   "before": [
-    "Before we press 'play' on the subject though, a question.",
-    "하지만 이 주제를 시작하기 전에, / 질문 하나 할게요."
+    "Well, number one, I need someone to steer my balloon.",
+    "자, 첫째, / 내 열기구를 / 조종할 사람이 필요해."
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "how much was |generated|",
-   "exKo": "얼마가 |생겨났는지|",
-   "context": "게임 산업이 벌어들이는 돈에 대한 퀴즈를 내요."
+   "exEn": "attach cables to the |battery|",
+   "exKo": "|배터리|에 케이블을 연결하다",
+   "context": "번개를 잡을 계획을 하나씩 말해요.",
+   "replace": true
+  },
+  {
+   "n": 1000,
+   "video": "u4g38uWvYGk",
+   "start": 697,
+   "end": 709,
+   "cue": 697,
+   "line": "One spittle bug can |consume| 280 times their own body mass in xylem sap in a 24-hour period.",
+   "ko": "거품벌레 한 마리는 / 24시간 동안 / 자기 몸무게의 280배나 되는 / 수액을 / |먹어 치울| 수 있어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|consume| 280 times their body mass",
+   "exKo": "몸무게의 280배를 |먹어 치우다|",
+   "context": "거품벌레가 얼마나 많이 먹는지 알려 줘요."
+  },
+  {
+   "n": 1001,
+   "video": "bSNknhIXKZo",
+   "start": 101,
+   "end": 107,
+   "cue": 101,
+   "line": "Their unique adaptation is the ability to |generate| shocks.",
+   "ko": "전기뱀장어의 특별한 적응은 / 전기 충격을 / |만들어 내는| 능력이에요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|generate| shocks",
+   "exKo": "충격을 |만들어 내다|",
+   "context": "전기뱀장어의 특징을 소개해요.",
+   "replace": true
   },
   {
    "n": 1002,
@@ -228,23 +250,24 @@
   },
   {
    "n": 1004,
-   "video": "nszchmr9DFw",
-   "start": 5614,
-   "end": 5626,
-   "cue": 5614,
-   "line": "So, this boat's gone through a huge storm, braved rough seas, a |tidal| wave, and snappy turtles to see a whale who lies there eating corn chips.",
-   "ko": "그러니까, 이 배는 엄청난 폭풍을 뚫고, / 거친 바다와 |조수|의 큰 파도(해일)와 무는 거북이들을 견뎌 냈는데, / 고래를 보려고 그런 거네 / 저기 누워서 옥수수 칩이나 먹는.",
+   "video": "0sNYdSg1fL8",
+   "start": 309,
+   "end": 314,
+   "cue": 309,
+   "line": "Small variations in the real signal lined up with the |tidal| cycles in the fjord.",
+   "ko": "실제 신호의 작은 변화가 / 피오르의 / |조수| 주기와 / 맞아떨어졌어요.",
    "before": [
     "",
     ""
    ],
    "after": [
-    "It would seem so.",
-    "그런 것 같네."
+    "",
+    ""
    ],
-   "exEn": "a |tidal| wave",
-   "exKo": "|조수|의 큰 파도(해일)",
-   "context": "힘든 항해 끝에 만난 고래가 시시해서 어이없어하는 장면이에요."
+   "exEn": "the |tidal| cycles",
+   "exKo": "|조수| 주기",
+   "context": "피오르에 갇힌 해일이 지구를 흔든 이야기예요.",
+   "replace": true
   },
   {
    "n": 1005,
@@ -287,6 +310,66 @@
    "context": "소피아가 왜 인어가 되었는지 깨닫는 장면이에요."
   },
   {
+   "n": 1007,
+   "video": "bqEWEQX2ukI",
+   "start": 274,
+   "end": 278,
+   "cue": 274,
+   "line": "Once they realized it, they tried to kick on more oil and |natural gas|.",
+   "ko": "그걸 깨닫자, / 석유와 |천연가스| 발전을 / 더 돌리려고 했어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "oil and |natural gas|",
+   "exKo": "석유와 |천연가스|",
+   "context": "텍사스 겨울 폭풍 때 전기가 끊긴 이유를 설명해요."
+  },
+  {
+   "n": 1009,
+   "video": "bqEWEQX2ukI",
+   "start": 367,
+   "end": 374,
+   "cue": 367,
+   "line": "Storms bring down trees that crash into power lines or |utility poles|, and snow and ice weigh wires down until they snap.",
+   "ko": "폭풍은 나무를 쓰러뜨려 / 송전선이나 |전신주|에 부딪히게 하고, / 눈과 얼음은 / 끊어질 때까지 / 전선을 짓눌러요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "power lines or |utility poles|",
+   "exKo": "송전선이나 |전신주|",
+   "context": "정전의 큰 원인인 날씨를 이야기해요."
+  },
+  {
+   "n": 1010,
+   "video": "ujh-dtEvyIw",
+   "start": 316,
+   "end": 321,
+   "cue": 316,
+   "line": "We have |solar panels| on the roof of the Fort, to help collect energy from the Sun.",
+   "ko": "우리 요새 지붕에는 / |태양 전지판|이 있어서 / 태양 에너지를 / 모으도록 도와줘요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|solar panels| on the roof",
+   "exKo": "지붕 위 |태양 전지판|",
+   "context": "화성 탐사 로봇이 태양 에너지를 쓰는 방법을 알아봐요."
+  },
+  {
    "n": 1011,
    "video": "Iv59e3QopC4",
    "start": 32441,
@@ -306,6 +389,46 @@
    "exEn": "sonic |transmissions|",
    "exKo": "소리 |전송|",
    "context": "강아지의 생각을 말로 바꾸는 장치를 설명해요."
+  },
+  {
+   "n": 1013,
+   "video": "Dx3RpXdJw2k",
+   "start": 696,
+   "end": 706,
+   "cue": 699,
+   "line": "A group of birds are sitting on the |power lines| near your home, but none of them get shocked. Why?",
+   "ko": "새 한 무리가 / 집 근처 |송전선|에 / 앉아 있는데, / 아무도 감전되지 않아요. / 왜일까요?",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "on the |power lines|",
+   "exKo": "|송전선| 위에",
+   "context": "전기에 관한 수수께끼를 풀어요."
+  },
+  {
+   "n": 1014,
+   "video": "CCPnR6A2V40",
+   "start": 222,
+   "end": 231,
+   "cue": 227,
+   "line": "Now, get out there, and |conserve| some water!",
+   "ko": "자, 나가서 / 물을 |아껴요|!",
+   "before": [
+    "And finally, no more endlessly running hoses and faucets. Turn them off!",
+    "그리고 마지막으로, / 호스와 수도꼭지를 / 계속 틀어 두지 마세요. / 잠가요!"
+   ],
+   "after": [
+    "Those are amazing ideas!",
+    "정말 멋진 생각이에요!"
+   ],
+   "exEn": "|conserve| some water",
+   "exKo": "물을 |아끼다|",
+   "context": "물을 아끼는 방법을 정리해요."
   },
   {
    "n": 1015,
@@ -390,23 +513,24 @@
   },
   {
    "n": 1020,
-   "video": "Aktz1IsFXAg",
-   "start": 909,
-   "end": 918,
-   "cue": 912,
-   "line": "Job ads frequently ask if you are a people person, a team player |and so on|.",
-   "ko": "구인 광고는 자주 물어요 / 사람을 좋아하는지, / 팀워크가 좋은지 |등등|을.",
+   "video": "bqEWEQX2ukI",
+   "start": 123,
+   "end": 130,
+   "cue": 123,
+   "line": "Most might be from coal plants, plus a little natural gas, maybe some nuclear or water power, |and so on|.",
+   "ko": "대부분은 석탄 발전소에서 오고, / 천연가스가 조금, / 원자력이나 수력도 조금, / |등등|이에요.",
    "before": [
-    "And these days, people are wild about group work and brainstorming.",
-    "그리고 요즘 사람들은 / 모둠 활동과 브레인스토밍에 열광해요."
+    "",
+    ""
    ],
    "after": [
-    "That's right.",
-    "맞아요."
+    "",
+    ""
    ],
-   "exEn": "a team player |and so on|",
-   "exKo": "팀워크가 좋은 사람 |등등|",
-   "context": "내향적인 사람이 요즘 직장에서 겪는 어려움을 이야기해요."
+   "exEn": "water power, |and so on|",
+   "exKo": "수력 |등등|",
+   "context": "전기가 어디서 오는지 설명해요.",
+   "replace": true
   }
  ],
  "skipped": [
@@ -416,43 +540,13 @@
    "reason": "한 번 나오는데 자동 자막이 다른 말을 coal로 잘못 적은 것"
   },
   {
-   "n": 1000,
-   "word": "consume",
-   "reason": "자막에 나오지 않음 (consumer만 있음)"
-  },
-  {
-   "n": 1007,
-   "word": "natural gas",
-   "reason": "자막에 나오지 않음"
-  },
-  {
    "n": 1008,
    "word": "abundant",
    "reason": "자막에 나오지 않음"
   },
   {
-   "n": 1009,
-   "word": "utility pole",
-   "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 1010,
-   "word": "solar collector",
-   "reason": "자막에 나오지 않음"
-  },
-  {
    "n": 1012,
    "word": "radioactive",
-   "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 1013,
-   "word": "power line",
-   "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 1014,
-   "word": "conserve",
    "reason": "자막에 나오지 않음"
   },
   {

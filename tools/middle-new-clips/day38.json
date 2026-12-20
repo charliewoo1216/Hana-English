@@ -23,23 +23,24 @@
   },
   {
    "n": 1113,
-   "video": "2mnL9jPVzsk",
-   "start": 142,
-   "end": 150,
-   "cue": 144,
-   "line": "Can you fill in the |gaps|?",
-   "ko": "|빈칸|을 채워 볼래요?",
+   "video": "94GlcPlBBqg",
+   "start": 267,
+   "end": 273,
+   "cue": 271,
+   "line": "Jump through the |gap|. Awesome.",
+   "ko": "|틈|으로 / 뛰어들어. / 멋져.",
    "before": [
-    "Now it's your turn.",
-    "이제 여러분 차례예요."
+    "Repulsors ready? Now!",
+    "리펄서 준비됐어? / 지금!"
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "fill in the |gaps|",
-   "exKo": "|빈칸|을 채우다",
-   "context": "배운 표현으로 대화의 빈 곳을 채워 보라고 해요."
+   "exEn": "through the |gap|",
+   "exKo": "|틈|으로",
+   "context": "스파이디 팀이 로봇 사이를 빠져나가요.",
+   "replace": true
   },
   {
    "n": 1114,
@@ -163,23 +164,24 @@
   },
   {
    "n": 1120,
-   "video": "0nOeFSgiADc",
-   "start": 3384,
-   "end": 3392,
-   "cue": 3384,
-   "line": "I think we're just going to have to have a no onesie |policy| from now on.",
-   "ko": "아무래도 우리는 정해야겠어 / 이제부터 '원지 잠옷 금지' |정책|을.",
+   "video": "C4XMJUKtgDk",
+   "start": 232,
+   "end": 239,
+   "cue": 234,
+   "line": "Cricket, come on, Cricket. There's a strict no lingering |policy|.",
+   "ko": "크리켓, 어서, 크리켓. / 꾸물거리면 안 된다는 / 엄격한 |규정|이 있어.",
    "before": [
+    "Isn't this place great? Cricket.",
+    "여기 정말 멋지지 않아? / 크리켓."
+   ],
+   "after": [
     "",
     ""
    ],
-   "after": [
-    "Mom, why did Auntie Brandy want to leave?",
-    "엄마, 브랜디 이모는 왜 가고 싶어 했어요?"
-   ],
-   "exEn": "a no onesie |policy|",
-   "exKo": "원지 잠옷 금지 |정책|",
-   "context": "잠옷 때문에 벌어진 소동이 끝나고 하는 말이에요."
+   "exEn": "a strict |policy|",
+   "exKo": "엄격한 |규정|",
+   "context": "박물관에서 크리켓을 재촉해요.",
+   "replace": true
   },
   {
    "n": 1121,

@@ -2,6 +2,26 @@
  "day": 31,
  "clips": [
   {
+   "n": 901,
+   "video": "Yjtgu2CxtEk",
+   "start": 149,
+   "end": 163,
+   "cue": 158,
+   "line": "Even the air we breathe out, carbon dioxide, is a form of |pollution|.",
+   "ko": "우리가 내쉬는 공기, / 이산화탄소조차 / |오염|의 한 형태예요.",
+   "before": [
+    "Forest fires, wind storms, pollen in the air and other sources in nature.",
+    "산불, 폭풍, / 공기 중 꽃가루 / 그리고 자연의 다른 원인들이요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a form of |pollution|",
+   "exKo": "|오염|의 한 형태",
+   "context": "자연에서 생기는 공기 오염을 설명해요."
+  },
+  {
    "n": 902,
    "video": "Iv59e3QopC4",
    "start": 25610,
@@ -244,23 +264,24 @@
   },
   {
    "n": 914,
-   "video": "0nOeFSgiADc",
-   "start": 2223,
-   "end": 2233,
-   "cue": 2228,
-   "line": "This toast is |raw|.",
-   "ko": "이 토스트는 |날것|이잖아.",
+   "video": "LzyEOtAXneA",
+   "start": 5837,
+   "end": 5843.5,
+   "cue": 5841.3,
+   "line": "Did you know he eats |raw| snails?",
+   "ko": "그 애가 / |날| 달팽이를 먹는 거 / 알았어?",
    "before": [
-    "That wasn't very long.",
-    "별로 오래 안 걸렸네."
+    "Spent the entire afternoon together. We went swimming, had a little lunch.",
+    "오후 내내 함께 보냈어. / 수영하고, / 점심도 좀 먹었지."
    ],
    "after": [
-    "Again.",
-    "다시."
+    "",
+    ""
    ],
-   "exEn": "is |raw|",
-   "exKo": "|날것|이다",
-   "context": "소꿉놀이에서 받은 토스트가 덜 구워졌다고 말해요."
+   "exEn": "eats |raw| snails",
+   "exKo": "|날| 달팽이를 먹다",
+   "context": "오후 내내 함께 논 친구 이야기를 해요.",
+   "replace": true
   },
   {
    "n": 915,
@@ -303,6 +324,26 @@
    "exEn": "|pure| love",
    "exKo": "|순수한| 사랑",
    "context": "장미 색깔의 뜻을 따져 가며 선물을 건네요."
+  },
+  {
+   "n": 917,
+   "video": "4fkcTA7YX44",
+   "start": 15,
+   "end": 19,
+   "cue": 15,
+   "line": "And for a couple of centuries, London's |smog| could kill.",
+   "ko": "그리고 두어 세기 동안, / 런던의 |스모그|는 / 사람을 죽일 수도 있었어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "London's |smog|",
+   "exKo": "런던의 |스모그|",
+   "context": "안개와 매연이 섞인 런던의 스모그 이야기예요."
   },
   {
    "n": 918,
@@ -366,6 +407,26 @@
    "context": "낯선 곳에서 이상한 식물의 냄새를 맡아 봐요."
   },
   {
+   "n": 921,
+   "video": "Ixn3GSVnPcM",
+   "start": 401,
+   "end": 405,
+   "cue": 401,
+   "line": "But cadmium is, say it with me, |toxic|.",
+   "ko": "하지만 카드뮴은, / 다 같이 말해 봐요, / |독성이 있어요|.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "cadmium is |toxic|",
+   "exKo": "카드뮴은 |독성이 있다|",
+   "context": "빨간 물감 재료의 위험을 이야기해요."
+  },
+  {
    "n": 922,
    "video": "W2zoToKbhUc",
    "start": 313,
@@ -387,12 +448,12 @@
   },
   {
    "n": 923,
-   "video": "LXrh2AJa8nU",
-   "start": 240,
-   "end": 248,
-   "cue": 244,
-   "line": "So, for example, we can talk about chronic unemployment, or we can say there is a chronic |shortage| of doctors.",
-   "ko": "예를 들어, / 만성적인 실업이라고 말할 수 있고, / 의사가 만성적으로 |부족|하다고 말할 수도 있어요.",
+   "video": "jjBEcwbvs04",
+   "start": 306,
+   "end": 314,
+   "cue": 306,
+   "line": "Yeah, a |shortage|. There are not enough pizzas to sell to everyone who's willing to buy at that current price.",
+   "ko": "맞아요, |부족|이에요. / 피자가 충분하지 않아요 / 현재 가격에 사려는 / 모든 사람에게 팔 만큼.",
    "before": [
     "",
     ""
@@ -401,9 +462,10 @@
     "",
     ""
    ],
-   "exEn": "a chronic |shortage|",
-   "exKo": "만성적인 |부족|",
-   "context": "'chronic'이라는 말을 어떤 상황에 쓰는지 예를 들어 줘요."
+   "exEn": "a |shortage|",
+   "exKo": "|부족|",
+   "context": "수요와 공급 예시로 피자 가게를 살펴봐요.",
+   "replace": true
   },
   {
    "n": 924,
@@ -529,21 +591,6 @@
   }
  ],
  "skipped": [
-  {
-   "n": 901,
-   "word": "pollution",
-   "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 917,
-   "word": "smog",
-   "reason": "자막에 나오지 않음"
-  },
-  {
-   "n": 921,
-   "word": "toxic",
-   "reason": "자막에 나오지 않음"
-  },
   {
    "n": 927,
    "word": "overuse",

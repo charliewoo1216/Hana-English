@@ -282,6 +282,26 @@
    "context": "집에 찾아온 손님에게 커피를 권하는 장면이에요."
   },
   {
+   "n": 1095,
+   "video": "9H0dy8fv33M",
+   "start": 211,
+   "end": 218,
+   "cue": 211,
+   "line": "So far, it hasn't reached Central or South America, which produce more bananas for |export| than anywhere else in the world.",
+   "ko": "지금까지는 / 중남미에 / 퍼지지 않았어요, / 그곳은 세계 어디보다 / |수출|용 바나나를 / 많이 생산하죠.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "bananas for |export|",
+   "exKo": "|수출|용 바나나",
+   "context": "바나나를 위협하는 병을 이야기해요."
+  },
+  {
    "n": 1096,
    "video": "Iv59e3QopC4",
    "start": 26921,
@@ -564,11 +584,6 @@
   }
  ],
  "skipped": [
-  {
-   "n": 1095,
-   "word": "export",
-   "reason": "자막에 나오는 장면 없음"
-  },
   {
    "n": 1106,
    "word": "moral",

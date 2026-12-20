@@ -123,23 +123,24 @@
   },
   {
    "n": 1148,
-   "video": "Aktz1IsFXAg",
-   "start": 1646,
-   "end": 1655,
-   "cue": 1649,
-   "line": "They've got high confidence cos they've just come from a season of winning — so they've got the |belief| that they can do it.",
-   "ko": "그들은 자신감이 높아요 / 막 이기는 시즌을 보냈으니까요 / — 그래서 해낼 수 있다는 |믿음|이 있죠.",
+   "video": "3ttJmCQG57A",
+   "start": 73,
+   "end": 78,
+   "cue": 73,
+   "line": "Like: are there any cases when a person's religious |beliefs| should exempt them from the law?",
+   "ko": "예를 들면: / 한 사람의 종교적 |신념| 때문에 / 법에서 예외가 되어야 하는 경우가 / 있을까요?",
    "before": [
-    "So, you can find that when the newly-promoted team comes up,",
-    "그래서 새로 승격한 팀이 올라오면 / 이런 걸 볼 수 있어요,"
+    "",
+    ""
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "the |belief| that they can do it",
-   "exKo": "해낼 수 있다는 |믿음|",
-   "context": "스포츠 팀의 자신감이 경기에 어떤 영향을 주는지 이야기해요."
+   "exEn": "religious |beliefs|",
+   "exKo": "종교적 |신념|",
+   "context": "종교의 자유에 관한 어려운 질문을 던져요.",
+   "replace": true
   },
   {
    "n": 1149,
@@ -343,6 +344,46 @@
    "context": "인도의 홀리 축제가 무엇인지 찾아 읽어 줘요."
   },
   {
+   "n": 1160,
+   "video": "e8FLcGEXsO0",
+   "start": 543,
+   "end": 553,
+   "cue": 543,
+   "line": "Meanwhile, Mahayana |Buddhism| recognizes a variety of texts not found in the Pali Canon, written in a number of languages including Sanskrit, Tibetan, and Chinese.",
+   "ko": "한편, 대승 |불교|는 / 팔리 경전에 없는 / 여러 경전을 인정해요, / 산스크리트어, 티베트어, 중국어 등 / 여러 언어로 쓰인 것들이죠.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "Mahayana |Buddhism|",
+   "exKo": "대승 |불교|",
+   "context": "불교의 두 큰 갈래를 설명해요."
+  },
+  {
+   "n": 1161,
+   "video": "y8xyZbbSWWg",
+   "start": 728,
+   "end": 735,
+   "cue": 728,
+   "line": "But to others, in fact for most Christians, that framework of |Christianity| doesn't resonate at all.",
+   "ko": "하지만 다른 사람들, / 사실 대부분의 기독교인에게는 / 그런 |기독교|의 틀이 / 전혀 와닿지 않아요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "that framework of |Christianity|",
+   "exKo": "그런 |기독교|의 틀",
+   "context": "기독교를 바라보는 여러 관점을 이야기해요."
+  },
+  {
    "n": 1162,
    "video": "p7rdqG8ZzK0",
    "start": 49814,
@@ -365,12 +406,12 @@
   },
   {
    "n": 1163,
-   "video": "JriTpFSQvyQ",
-   "start": 958,
-   "end": 969,
-   "cue": 958,
-   "line": "'Heathen' is an old-fashioned word for 'someone who belongs to no religion, or to a religion that is not Christianity, Judaism, or |Islam|'.",
-   "ko": "'heathen'은 옛날식 말이에요 / '어떤 종교도 믿지 않는 사람, / 또는 기독교, 유대교, |이슬람교|가 아닌 종교를 믿는 사람'을 가리키는.",
+   "video": "5AZ1PReLVGc",
+   "start": 230,
+   "end": 239,
+   "cue": 230,
+   "line": "Fill in the blank. Fasting during Ramadan is considered the blank pillar of |Islam|.",
+   "ko": "빈칸을 채워 보세요. / 라마단 기간의 금식은 / |이슬람교|의 / 몇 번째 기둥으로 여겨질까요?",
    "before": [
     "",
     ""
@@ -379,9 +420,30 @@
     "",
     ""
    ],
-   "exEn": "Judaism, or |Islam|",
-   "exKo": "유대교, 또는 |이슬람교|",
-   "context": "오래된 사전에 나온 낱말의 뜻을 풀어 줘요."
+   "exEn": "the pillar of |Islam|",
+   "exKo": "|이슬람교|의 기둥",
+   "context": "라마단 퀴즈를 풀어요.",
+   "replace": true
+  },
+  {
+   "n": 1164,
+   "video": "g9b48p9NaYc",
+   "start": 38,
+   "end": 52,
+   "cue": 46,
+   "line": "|Judaism| is–there's a theme emerging in this series–complex.",
+   "ko": "|유대교|는 / 이 시리즈에서 계속 나오는 주제인데 / 복잡해요.",
+   "before": [
+    "But here's the thing, there are tons of Jewish people across the world who don't abide by these rules, and that doesn't make them any less Jewish.",
+    "하지만 중요한 건, / 이 규칙을 따르지 않는 / 유대인도 세계에 아주 많고, / 그렇다고 / 덜 유대인인 건 아니라는 거예요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|Judaism| is complex",
+   "exKo": "|유대교|는 복잡하다",
+   "context": "유대교와 유대인의 정체성을 소개해요."
   },
   {
    "n": 1165,
@@ -422,6 +484,26 @@
    "exEn": "Hello, |civilization|",
    "exKo": "안녕, |문명|",
    "context": "숲속 산책을 마치고 사람들 곁으로 돌아오며 인사해요."
+  },
+  {
+   "n": 1167,
+   "video": "e8FLcGEXsO0",
+   "start": 182,
+   "end": 191,
+   "cue": 182,
+   "line": "Ascetics were |spiritual| teachers who practiced severe self-discipline and denial of comforts in order to escape that cycle of Samsara.",
+   "ko": "고행자들은 / 윤회에서 벗어나려고 / 혹독한 수련을 하고 / 편안함을 멀리한 / |영적인| 스승이었어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|spiritual| teachers",
+   "exKo": "|영적인| 스승",
+   "context": "부처가 집을 떠나 본 네 가지 광경을 이야기해요."
   },
   {
    "n": 1168,
@@ -493,26 +575,6 @@
   {
    "n": 1154,
    "word": "religious",
-   "reason": "자막에 나오는 장면 없음"
-  },
-  {
-   "n": 1160,
-   "word": "Buddhism",
-   "reason": "자막에 나오는 장면 없음"
-  },
-  {
-   "n": 1161,
-   "word": "Christianity",
-   "reason": "자막에 나오는 장면 없음"
-  },
-  {
-   "n": 1164,
-   "word": "Judaism",
-   "reason": "자막에 나오는 장면 없음"
-  },
-  {
-   "n": 1167,
-   "word": "spiritual",
    "reason": "자막에 나오는 장면 없음"
   }
  ],
