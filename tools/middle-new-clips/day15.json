@@ -227,6 +227,26 @@
    "context": "드럼 연주자가 더는 드럼을 치지 않는 이유를 털어놓아요."
   },
   {
+   "n": 439,
+   "video": "TJKAPiEndCI",
+   "start": 285,
+   "end": 289,
+   "cue": 285,
+   "line": "That's because there isn't an |objective| test for whether something should count as a class or phylum.",
+   "ko": "그건 / 어떤 것이 강인지 문인지 / 정하는 |객관적인| 시험이 / 없기 때문이에요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "an |objective| test",
+   "exKo": "|객관적인| 시험",
+   "context": "생물을 분류하는 기준이 왜 어려운지 설명해요."
+  },
+  {
    "n": 440,
    "video": "S6vTpKRvm2w",
    "start": 27374,
@@ -348,13 +368,7 @@
    "context": "콰미가 중국어도 할 줄 안다는 말에 고개를 끄덕여요."
   }
  ],
- "skipped": [
-  {
-   "n": 439,
-   "word": "objective",
-   "reason": "자막에 없음"
-  }
- ],
+ "skipped": [],
  "notes": [
   "428 hard: '단단한' 뜻 장면이 마땅치 않아 카드의 다른 뜻 '어려운'으로 쓰인 장면을 고름.",
   "426 bad: '나쁜' 뜻(not so bad).",

@@ -66,23 +66,23 @@
   },
   {
    "n": 694,
-   "video": "haBBMpRV1k8",
-   "start": 5824,
-   "end": 5839,
-   "cue": 5827,
-   "line": "Why don't we go on a ride without splashes, like, uh, this |bench|?",
-   "ko": "물이 안 튀는 놀이 기구를 타면 어떨까, / 음, 이 |벤치| 같은 거?",
+   "video": "QFTzTaB0gjw",
+   "start": 1217,
+   "end": 1226,
+   "cue": 1217,
+   "line": "Next stop, that junkyard. Do you have any |benches|? Lucky you, just got these in today.",
+   "ko": "다음은 저 고물상이야. / |벤치| 있어요? / 운이 좋네, / 오늘 막 들어왔어.",
    "before": [
-    "Mummy Pig isn't sure she loves splashy rides.",
-    "엄마 돼지는 물이 튀는 놀이 기구가 좋은지 잘 모르겠어요."
+    "",
+    ""
    ],
    "after": [
-    "Ooh, what fun!",
-    "우와, 정말 재미있겠네!"
+    "Straight from the Dingerville Diner. Nice and comfy.",
+    "딩거빌 식당에서 바로 왔지. / 아주 편해."
    ],
-   "exEn": "this |bench|",
-   "exKo": "이 |벤치|",
-   "context": "워터파크에서 물에 젖기 싫은 엄마가 핑계를 대요."
+   "exEn": "any |benches|",
+   "exKo": "|벤치| 몇 개",
+   "context": "자전거 기차에 놓을 의자를 구하러 가요."
   },
   {
    "n": 695,
@@ -435,23 +435,23 @@
   },
   {
    "n": 714,
-   "video": "haBBMpRV1k8",
-   "start": 7966,
-   "end": 7976,
-   "cue": 7966,
-   "line": "Peppa Pig and her friends are at the |aquarium| today.",
-   "ko": "페파 피그와 친구들이 / 오늘 |수족관|에 와 있어요.",
+   "video": "PAiU-Xg7VPc",
+   "start": 6,
+   "end": 16,
+   "cue": 6,
+   "line": "Squeaks and I just got back from a day at the |aquarium|.",
+   "ko": "스퀵스와 나는 / |수족관|에서 하루를 보내고 / 막 돌아왔어요.",
    "before": [
     "",
     ""
    ],
    "after": [
-    "They're pretending to be fish.",
-    "물고기인 척하고 있어요."
+    "That's a place you can go to learn about animals, like a zoo, except it's just for animals that live in or around water.",
+    "그곳은 동물에 대해 / 배울 수 있는 곳이에요, / 동물원처럼요, / 다만 물속이나 물가에 사는 동물만 있어요."
    ],
    "exEn": "at the |aquarium|",
-   "exKo": "|수족관|에",
-   "context": "수족관에 놀러 간 이야기가 시작돼요."
+   "exKo": "|수족관|에서",
+   "context": "수족관에 다녀온 이야기로 시작해요."
   },
   {
    "n": 716,

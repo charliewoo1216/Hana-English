@@ -208,6 +208,26 @@
    "context": "공주 학교에서 시험을 시작해요."
   },
   {
+   "n": 671,
+   "video": "3lOpF6Sm4nU",
+   "start": 867,
+   "end": 874,
+   "cue": 867,
+   "line": "Get up, Farkle. You're gonna want to be awake for this. Is it our |honeymoon|? No, you missed that.",
+   "ko": "일어나, 파클. / 이건 깨어서 봐야 할 거야. / 우리 |신혼여행|이야? / 아니, 그건 놓쳤어.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "our |honeymoon|",
+   "exKo": "우리 |신혼여행|",
+   "context": "교실에서 졸던 친구가 엉뚱한 말을 해요."
+  },
+  {
    "n": 672,
    "video": "nszchmr9DFw",
    "start": 4448,
@@ -592,13 +612,7 @@
    "context": "인터뷰에 나온 사람의 말이 진행자의 경험과 닮았다고 이야기해요."
   }
  ],
- "skipped": [
-  {
-   "n": 671,
-   "word": "honeymoon",
-   "reason": "자막 전체에 honeymoon이 한 번도 나오지 않음"
-  }
- ],
+ "skipped": [],
  "notes": [
   "687 stuff: 카드 첫 뜻(속을 채우다)이 아니라 명사 '것, 물건'으로 쓰임",
   "684 Halloween: 핵심 문장이 노래 끝부분과 같은 자막 줄(25122초)에서 시작해 cue를 그 줄에 맞춤. 실제 대사는 25126초쯤 시작하므로 맞춤 뒤 확인 필요",

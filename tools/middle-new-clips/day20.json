@@ -445,6 +445,26 @@
    "context": "롤러코스터 광고 전단지를 보고 이야기하는 장면이에요."
   },
   {
+   "n": 593,
+   "video": "kJXzcIw-d5o",
+   "start": 488,
+   "end": 500,
+   "cue": 488,
+   "line": "I'm exhausted! Here's the |receipt| for the ties. It's okay if you want to return them. Good night.",
+   "ko": "너무 피곤하다! / 여기 넥타이 |영수증|이야. / 환불하고 싶으면 해도 괜찮아. / 잘 자.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |receipt| for the ties",
+   "exKo": "넥타이 |영수증|",
+   "context": "선물로 산 넥타이의 영수증을 건네요."
+  },
+  {
    "n": 595,
    "video": "Iv59e3QopC4",
    "start": 836,
@@ -546,11 +566,6 @@
   }
  ],
  "skipped": [
-  {
-   "n": 593,
-   "word": "receipt",
-   "reason": "자막에 단어가 나오지 않음"
-  },
   {
    "n": 594,
    "word": "brand-name",

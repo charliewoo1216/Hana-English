@@ -184,23 +184,23 @@
   },
   {
    "n": 741,
-   "video": "1fGpkbfo3Ns",
-   "start": 577,
-   "end": 584,
-   "cue": 579,
-   "line": "The |tide| seems to be out.",
-   "ko": "|조수|가 빠진 것 같구나.",
+   "video": "KlWpFLfLFBI",
+   "start": 21,
+   "end": 28,
+   "cue": 22,
+   "line": "And to understand |tides|, we start with gravity.",
+   "ko": "그리고 |조수 간만|을 이해하려면, / 중력부터 시작해야 해요.",
    "before": [
-    "Er, yes.",
-    "어, 그렇구나."
+    "",
+    ""
    ],
    "after": [
-    "So, we can't go sailing?",
-    "그럼 배 타러 못 가요?"
+    "",
+    ""
    ],
-   "exEn": "the |tide| is out",
-   "exKo": "|조수|가 빠졌다(썰물이다)",
-   "context": "물이 빠져서 할아버지의 배가 진흙에 걸린 장면이에요."
+   "exEn": "to understand |tides|",
+   "exKo": "|조수 간만|을 이해하려면",
+   "context": "밀물과 썰물이 생기는 원리를 설명하기 시작해요."
   },
   {
    "n": 743,
@@ -281,6 +281,26 @@
    "exEn": "a |disaster|",
    "exKo": "|재난|(큰일)",
    "context": "공연이 시작되지 않아 모두 발을 동동 구르는 장면이에요."
+  },
+  {
+   "n": 748,
+   "video": "hquQHogjbsw",
+   "start": 483,
+   "end": 497,
+   "cue": 491,
+   "line": "Plants are eaten by insects. Insects are eaten by fish and newts and bullfrogs. And fish and bullfrogs and newts are eaten by her. They're all part of the same pond |food chain|.",
+   "ko": "식물은 곤충에게 먹혀요. / 곤충은 물고기와 도롱뇽과 황소개구리에게 먹히고요. / 물고기와 황소개구리와 도롱뇽은 / 그녀에게 먹혀요. / 모두 같은 연못 |먹이 사슬|의 일부예요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the same pond |food chain|",
+   "exKo": "같은 연못 |먹이 사슬|",
+   "context": "연못 속 동물들이 서로 먹고 먹히는 관계를 설명해요."
   }
  ],
  "skipped": [
@@ -288,11 +308,6 @@
    "n": 742,
    "word": "landslide",
    "reason": "산사태 뜻 없음. 선거 압승(win in a landslide) 한 곳뿐"
-  },
-  {
-   "n": 748,
-   "word": "food chain",
-   "reason": "자막에 나오지 않음"
   }
  ],
  "notes": [

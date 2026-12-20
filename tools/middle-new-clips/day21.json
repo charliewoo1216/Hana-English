@@ -204,23 +204,23 @@
   },
   {
    "n": 612,
-   "video": "1fGpkbfo3Ns",
-   "start": 1125,
-   "end": 1136,
-   "cue": 1129,
-   "line": "Danny Dog is using buttons and drinking |straws|.",
-   "ko": "대니 도그는 단추와 |빨대|를 쓰고 있어요.",
+   "video": "n2aF9Hw3VsI",
+   "start": 2429,
+   "end": 2439,
+   "cue": 2432,
+   "line": "That's sort of like the way you're using that |straw| every time you suck on it. You're pulling the orange juice up.",
+   "ko": "그건 네가 / 그 |빨대|로 빨아들일 때마다 / 쓰는 방법이랑 비슷해. / 오렌지 주스를 끌어올리는 거지.",
    "before": [
-    "I'm making a butterfly mask!",
-    "난 나비 가면을 만들고 있어!"
+    "",
+    ""
    ],
    "after": [
-    "I'm making a robot mask!",
-    "난 로봇 가면을 만들고 있어!"
+    "",
+    ""
    ],
-   "exEn": "drinking |straws|",
-   "exKo": "마시는 |빨대|",
-   "context": "아이들이 저마다 다른 재료로 가면을 만드는 장면이에요."
+   "exEn": "using that |straw|",
+   "exKo": "그 |빨대|를 쓰는",
+   "context": "물을 빨아올리는 원리를 빨대에 빗대어 설명해요."
   },
   {
    "n": 613,
@@ -524,23 +524,23 @@
   },
   {
    "n": 628,
-   "video": "Rlx1yXhMhYo",
-   "start": 2571,
-   "end": 2579,
-   "cue": 2574,
-   "line": "Okay! We're |ready to| go!",
-   "ko": "좋아! 우리는 시작할 |준비가 됐어|!",
+   "video": "tR40wJ5aNvo",
+   "start": 362,
+   "end": 371,
+   "cue": 362,
+   "line": "|Be ready to| be amazed! And, um... flabbergasted!",
+   "ko": "놀랄 |준비를 하세요|! / 그리고, 음... / 깜짝 놀랄 준비도요!",
    "before": [
-    "Yes!",
-    "네!"
+    "",
+    ""
    ],
    "after": [
-    "Lights!",
-    "조명!"
+    "I present to you, for one day only, the Fish Spectacular!",
+    "단 하루만 보여 드립니다, / 물고기 대공연!"
    ],
-   "exEn": "|ready to| go",
-   "exKo": "시작할 |준비가 된|",
-   "context": "촬영을 시작하기 직전에 외치는 장면이에요."
+   "exEn": "|Be ready to| be amazed!",
+   "exKo": "놀랄 |준비를 하세요|!",
+   "context": "오리가 친구들 앞에서 공연을 시작해요."
   },
   {
    "n": 629,

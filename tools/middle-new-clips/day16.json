@@ -84,6 +84,26 @@
    "context": "악당 박사가 자신의 괴로웠던 과거를 들려주려 해요."
   },
   {
+   "n": 457,
+   "video": "FXqmzKwBB_w",
+   "start": 352,
+   "end": 357,
+   "cue": 354,
+   "line": "Instead, it's only part of the |virus| life cycle.",
+   "ko": "대신, 그건 / |바이러스| 생애 주기의 / 일부일 뿐이에요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |virus| life cycle",
+   "exKo": "|바이러스| 생애 주기",
+   "context": "바이러스가 살아 있는 것인지 이야기해요."
+  },
+  {
    "n": 458,
    "video": "zc3vswcvpgo",
    "start": 215,
@@ -246,23 +266,23 @@
   },
   {
    "n": 468,
-   "video": "0hxFR6tezAc",
-   "start": 92,
-   "end": 102,
-   "cue": 92,
-   "line": "Not only that, some people may even have physical |symptoms| like headaches, stomach aches, and back pain.",
-   "ko": "그뿐 아니라, / 어떤 사람들은 몸의 |증상|까지 겪을 수 있어요 / 두통, 복통, 허리 통증 같은.",
+   "video": "yNsRbQln4Vg",
+   "start": 345,
+   "end": 355,
+   "cue": 353,
+   "line": "Are you starting to see a pattern in these |symptoms|?",
+   "ko": "이 |증상|들에서 / 어떤 패턴이 / 보이기 시작하나요?",
    "before": [
-    "",
-    ""
+    "Norovirus, however, is way harder to defend against. It's one of the most common causes of \"stomach bugs\" that cause vomiting and diarrhea.",
+    "하지만 노로바이러스는 / 막기가 훨씬 어려워요. / 구토와 설사를 일으키는 / 장염의 가장 흔한 원인 중 하나예요."
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "physical |symptoms|",
-   "exKo": "몸의 |증상|",
-   "context": "마음이 아플 때 몸에도 나타날 수 있는 변화를 설명해요."
+   "exEn": "these |symptoms|",
+   "exKo": "이 |증상|들",
+   "context": "굴을 먹고 생기는 병의 증상을 짚어 봐요."
   },
   {
    "n": 469,
@@ -471,11 +491,6 @@
    "n": 452,
    "word": "fever",
    "reason": "'열' 뜻 장면 없음. 지어낸 병 이름 ice fever, hay fever(꽃가루 알레르기), spring fever뿐"
-  },
-  {
-   "n": 457,
-   "word": "virus",
-   "reason": "자막에 없음"
   }
  ],
  "notes": [
