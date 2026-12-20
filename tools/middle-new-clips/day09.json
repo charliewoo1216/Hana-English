@@ -1,137 +1,419 @@
 {
  "day": 9,
  "clips": [
-  {"n": 241, "video": "53PtlzrDjGI", "start": 2609, "end": 2617, "cue": 2612,
-   "line": "You'll have to |park| the car first!",
-   "ko": "먼저 차부터 |주차해야| 해요!",
-   "before": ["Can I come too?", "저도 들어가도 돼요?"],
-   "after": ["But don't worry.", "하지만 걱정 마세요."],
-   "exEn": "|park| the car", "exKo": "차를 |주차하다|",
-   "context": "급히 따라 들어가려는 사람에게 할 일을 알려 줘요."},
-  {"n": 242, "video": "Iv59e3QopC4", "start": 1599, "end": 1607, "cue": 1602,
+  {
+   "n": 241,
+   "video": "13kojHv4BV4",
+   "start": 1031,
+   "end": 1039,
+   "cue": 1036,
+   "replace": true,
+   "line": "I'll tell you what, as an art lover, I would be delighted to |park| on the street.",
+   "ko": "이렇게 하자, / 미술을 사랑하는 사람으로서, / 기꺼이 길에 |주차할게|.",
+   "before": [
+    "Hey, now that is really good, Nancy Pants.",
+    "와, 이거 정말 멋지다, 낸시."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|park| on the street",
+   "exKo": "길에 |주차하다|",
+   "context": "차고 앞에 그린 그림을 지우지 않으려고 아빠가 길에 주차하기로 해요."
+  },
+  {
+   "n": 242,
+   "video": "Iv59e3QopC4",
+   "start": 1599,
+   "end": 1607,
+   "cue": 1602,
    "line": "Next |stop|, the lost city of Atlantis.",
    "ko": "다음 |정차지|는, / 잃어버린 도시 아틀란티스다.",
-   "before": ["Mr. McQuack, chart a course.", "맥쿼크 군, 항로를 잡게."],
-   "after": ["", ""],
-   "exEn": "next |stop|", "exKo": "다음 |정차지|",
-   "context": "잠수함을 타고 탐험을 떠나며 목적지를 알려요."},
-  {"n": 244, "video": "EhPzVV3JU3s", "start": 703, "end": 710, "cue": 706,
+   "before": [
+    "Mr. McQuack, chart a course.",
+    "맥쿼크 군, 항로를 잡게."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "next |stop|",
+   "exKo": "다음 |정차지|",
+   "context": "잠수함을 타고 탐험을 떠나며 목적지를 알려요."
+  },
+  {
+   "n": 244,
+   "video": "EhPzVV3JU3s",
+   "start": 703,
+   "end": 710,
+   "cue": 706,
    "line": "Hey, Dad, look! Let's take the |subway|.",
    "ko": "아빠, 봐요! |지하철|을 타요.",
-   "before": ["We got to get home.", "집에 가야 해."],
-   "after": ["That'll save us a bunch of time.", "그러면 시간을 많이 아낄 수 있어요."],
-   "exEn": "take the |subway|", "exKo": "|지하철|을 타다",
-   "context": "시간이 늦어서 집에 빨리 갈 방법을 찾아요."},
-  {"n": 249, "video": "13kojHv4BV4", "start": 1253, "end": 1262, "cue": 1256,
+   "before": [
+    "We got to get home.",
+    "집에 가야 해."
+   ],
+   "after": [
+    "That'll save us a bunch of time.",
+    "그러면 시간을 많이 아낄 수 있어요."
+   ],
+   "exEn": "take the |subway|",
+   "exKo": "|지하철|을 타다",
+   "context": "시간이 늦어서 집에 빨리 갈 방법을 찾아요."
+  },
+  {
+   "n": 249,
+   "video": "13kojHv4BV4",
+   "start": 1253,
+   "end": 1262,
+   "cue": 1256,
    "line": "A true artist must push her |limits|.",
    "ko": "진정한 예술가는 / 자기 |한계|를 넘어서야 해.",
-   "before": ["Forget about crayons or chalk.", "크레용이나 분필은 잊어버려."],
-   "after": ["I'm going to work in snow.", "난 눈으로 작업할 거야."],
-   "exEn": "push her |limits|", "exKo": "자기 |한계|를 넘어서다",
-   "context": "새로운 재료로 작품을 만들겠다고 선언해요."},
-  {"n": 250, "video": "p_j3zzO5uvM", "start": 10884, "end": 10898, "cue": 10891,
+   "before": [
+    "Forget about crayons or chalk.",
+    "크레용이나 분필은 잊어버려."
+   ],
+   "after": [
+    "I'm going to work in snow.",
+    "난 눈으로 작업할 거야."
+   ],
+   "exEn": "push her |limits|",
+   "exKo": "자기 |한계|를 넘어서다",
+   "context": "새로운 재료로 작품을 만들겠다고 선언해요."
+  },
+  {
+   "n": 250,
+   "video": "p_j3zzO5uvM",
+   "start": 10884,
+   "end": 10898,
+   "cue": 10891,
    "line": "You always pick the |route|.",
    "ko": "|경로|는 항상 네가 정하잖아.",
-   "before": ["But Mickey, it's your annual Mickey Mouse Hot Dog Hills race.", "하지만 미키, 이건 네가 해마다 여는 / 미키 마우스 핫도그 힐스 경주잖아."],
-   "after": ["I know, but this year I want it to be different.", "알아, 하지만 올해는 / 다르게 하고 싶어."],
-   "exEn": "pick the |route|", "exKo": "|경로|를 정하다",
-   "context": "경주 코스 아이디어가 떠오르지 않아 고민하는 친구에게 말해요."},
-  {"n": 252, "video": "EhPzVV3JU3s", "start": 1212, "end": 1216, "cue": 1212,
+   "before": [
+    "But Mickey, it's your annual Mickey Mouse Hot Dog Hills race.",
+    "하지만 미키, 이건 네가 해마다 여는 / 미키 마우스 핫도그 힐스 경주잖아."
+   ],
+   "after": [
+    "I know, but this year I want it to be different.",
+    "알아, 하지만 올해는 / 다르게 하고 싶어."
+   ],
+   "exEn": "pick the |route|",
+   "exKo": "|경로|를 정하다",
+   "context": "경주 코스 아이디어가 떠오르지 않아 고민하는 친구에게 말해요."
+  },
+  {
+   "n": 252,
+   "video": "EhPzVV3JU3s",
+   "start": 1212,
+   "end": 1216,
+   "cue": 1212,
    "line": "Get off the |tracks|!",
    "ko": "|선로|에서 나와!",
-   "before": ["", ""],
-   "after": ["It's dangerous!", "위험해!"],
-   "exEn": "off the |tracks|", "exKo": "|선로|에서 벗어나",
-   "context": "지하철 선로에 내려간 사람에게 소리쳐요."},
-  {"n": 253, "video": "1fGpkbfo3Ns", "start": 1795, "end": 1800, "cue": 1795,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "It's dangerous!",
+    "위험해!"
+   ],
+   "exEn": "off the |tracks|",
+   "exKo": "|선로|에서 벗어나",
+   "context": "지하철 선로에 내려간 사람에게 소리쳐요."
+  },
+  {
+   "n": 253,
+   "video": "1fGpkbfo3Ns",
+   "start": 1795,
+   "end": 1800,
+   "cue": 1795,
    "line": "The train runs on |rails|.",
    "ko": "기차는 |철로| 위를 달리거든요.",
-   "before": ["It's fine.", "괜찮아요."],
-   "after": ["It can't get lost!", "길을 잃을 수가 없어요!"],
-   "exEn": "runs on |rails|", "exKo": "|철로| 위를 달리다",
-   "context": "기차 운전사가 운전석을 비운 것을 걱정하자 대답해요."},
-  {"n": 254, "video": "p_j3zzO5uvM", "start": 17125, "end": 17131, "cue": 17125,
+   "before": [
+    "It's fine.",
+    "괜찮아요."
+   ],
+   "after": [
+    "It can't get lost!",
+    "길을 잃을 수가 없어요!"
+   ],
+   "exEn": "runs on |rails|",
+   "exKo": "|철로| 위를 달리다",
+   "context": "기차 운전사가 운전석을 비운 것을 걱정하자 대답해요."
+  },
+  {
+   "n": 254,
+   "video": "p_j3zzO5uvM",
+   "start": 17125,
+   "end": 17131,
+   "cue": 17125,
    "line": "Don't want to spin out on the |curve|.",
    "ko": "|커브|에서 미끄러져 돌면 안 되잖아.",
-   "before": ["Oh, easy, Billy, easy.", "오, 살살, 빌리, 살살."],
-   "after": ["", ""],
-   "exEn": "on the |curve|", "exKo": "|커브|에서",
-   "context": "자동차 경주에서 조심조심 달리는 장면이에요."},
-  {"n": 255, "video": "0nOeFSgiADc", "start": 749, "end": 758, "cue": 753,
+   "before": [
+    "Oh, easy, Billy, easy.",
+    "오, 살살, 빌리, 살살."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "on the |curve|",
+   "exKo": "|커브|에서",
+   "context": "자동차 경주에서 조심조심 달리는 장면이에요."
+  },
+  {
+   "n": 255,
+   "video": "0nOeFSgiADc",
+   "start": 749,
+   "end": 758,
+   "cue": 753,
    "line": "This is a |sign| to say no talking loud.",
    "ko": "이건 |표지판|이야 / 큰 소리로 말하면 안 된다는.",
-   "before": ["And this is where you return those books.", "그리고 여기는 / 그 책들을 반납하는 곳이야."],
-   "after": ["And that's it.", "그게 다야."],
-   "exEn": "a |sign| to say", "exKo": "~라고 알리는 |표지판|",
-   "context": "도서관 놀이를 하며 이것저것 소개해요."},
-  {"n": 258, "video": "Iv59e3QopC4", "start": 18909, "end": 18914, "cue": 18909,
+   "before": [
+    "And this is where you return those books.",
+    "그리고 여기는 / 그 책들을 반납하는 곳이야."
+   ],
+   "after": [
+    "And that's it.",
+    "그게 다야."
+   ],
+   "exEn": "a |sign| to say",
+   "exKo": "~라고 알리는 |표지판|",
+   "context": "도서관 놀이를 하며 이것저것 소개해요."
+  },
+  {
+   "n": 258,
+   "video": "Iv59e3QopC4",
+   "start": 18909,
+   "end": 18914,
+   "cue": 18909,
    "line": "I finally got my driver's |license|.",
    "ko": "드디어 운전 |면허증|을 땄어.",
-   "before": ["", ""],
-   "after": ["Oh, wait. What?", "어, 잠깐. 뭐라고?"],
-   "exEn": "my driver's |license|", "exKo": "내 운전 |면허증|",
-   "context": "무슨 특별한 날이냐는 물음에 자랑스럽게 대답해요."},
-  {"n": 260, "video": "QwbjPAoTcts", "start": 3040, "end": 3049, "cue": 3042,
-   "line": "The poor dears are stuck in a |traffic| jam.",
-   "ko": "가엾게도 다들 |교통| 체증에 갇혀 있대요.",
-   "before": ["See you in a bit.", "조금 있다 봐요."],
-   "after": ["Sounds like I've got time to get a few more potatoes.", "그럼 감자를 몇 개 더 / 캘 시간이 있겠군."],
-   "exEn": "a |traffic| jam", "exKo": "|교통| 체증",
-   "context": "전화를 끊고 손님들이 늦는 이유를 전해요."},
-  {"n": 261, "video": "S6vTpKRvm2w", "start": 6084, "end": 6092, "cue": 6086,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Oh, wait. What?",
+    "어, 잠깐. 뭐라고?"
+   ],
+   "exEn": "my driver's |license|",
+   "exKo": "내 운전 |면허증|",
+   "context": "무슨 특별한 날이냐는 물음에 자랑스럽게 대답해요."
+  },
+  {
+   "n": 260,
+   "video": "0vbD8tg28D0",
+   "start": 12693,
+   "end": 12698,
+   "cue": 12693,
+   "replace": true,
+   "line": "What is with all this |traffic|? I'm going to be late for the dance.",
+   "ko": "이 |교통량|은 다 뭐야? / 무도회에 늦겠어.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "all this |traffic|",
+   "exKo": "이 많은 |교통량|",
+   "context": "길이 막혀 약속에 늦을까 봐 걱정해요."
+  },
+  {
+   "n": 261,
+   "video": "S6vTpKRvm2w",
+   "start": 6084,
+   "end": 6092,
+   "cue": 6086,
    "line": "Nah, I like to keep moving |forward|.",
    "ko": "아니, 난 계속 |앞으로| 나아가는 게 좋아.",
-   "before": ["Same thing tomorrow?", "내일도 똑같이 할까?"],
-   "after": ["Sharks have to continue to move forward or they'll drown.", "상어는 계속 앞으로 움직여야 해 / 안 그러면 숨이 막혀 죽거든."],
-   "exEn": "keep moving |forward|", "exKo": "계속 |앞으로| 나아가다",
-   "context": "내일도 같은 것을 하자는 제안을 거절해요."},
-  {"n": 262, "video": "W2zoToKbhUc", "start": 840, "end": 850, "cue": 840,
+   "before": [
+    "Same thing tomorrow?",
+    "내일도 똑같이 할까?"
+   ],
+   "after": [
+    "Sharks have to continue to move forward or they'll drown.",
+    "상어는 계속 앞으로 움직여야 해 / 안 그러면 숨이 막혀 죽거든."
+   ],
+   "exEn": "keep moving |forward|",
+   "exKo": "계속 |앞으로| 나아가다",
+   "context": "내일도 같은 것을 하자는 제안을 거절해요."
+  },
+  {
+   "n": 262,
+   "video": "W2zoToKbhUc",
+   "start": 840,
+   "end": 850,
+   "cue": 840,
    "line": "Then, because a fake picture is worth a thousand lies, I'm |transferring| to you the essence of the Miraculous of Illusion.",
    "ko": "그리고 가짜 그림 한 장은 / 천 마디 거짓말의 가치가 있으니, / 너에게 |옮겨| 주겠다 / 환영의 미라큘러스의 정수를.",
-   "before": ["", ""],
-   "after": ["It will give you the power to illustrate your words.", "그것이 너에게 줄 것이다 / 네 말을 그림으로 보여 주는 힘을."],
-   "exEn": "|transferring| to you", "exKo": "너에게 |옮겨| 주는",
-   "context": "악당이 부하에게 새로운 힘을 넘겨줘요."},
-  {"n": 263, "video": "0vbD8tg28D0", "start": 12952, "end": 12961, "cue": 12952,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "It will give you the power to illustrate your words.",
+    "그것이 너에게 줄 것이다 / 네 말을 그림으로 보여 주는 힘을."
+   ],
+   "exEn": "|transferring| to you",
+   "exKo": "너에게 |옮겨| 주는",
+   "context": "악당이 부하에게 새로운 힘을 넘겨줘요."
+  },
+  {
+   "n": 263,
+   "video": "0vbD8tg28D0",
+   "start": 12952,
+   "end": 12961,
+   "cue": 12952,
    "line": "Quackers, that bus drops off |passengers| way on the other side of the park.",
    "ko": "이런, 그 버스는 |승객|들을 내려 주잖아 / 공원 저 반대편에.",
-   "before": ["", ""],
-   "after": ["Oh, let's pick him up in the van, girls.", "아, 우리가 밴으로 / 그분을 태우러 가자, 얘들아."],
-   "exEn": "drops off |passengers|", "exKo": "|승객|을 내려 주다",
-   "context": "버스를 타고 오는 손님이 늦을까 봐 걱정해요."},
-  {"n": 265, "video": "Syjls_1iUzE", "start": 261, "end": 272, "cue": 265,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Oh, let's pick him up in the van, girls.",
+    "아, 우리가 밴으로 / 그분을 태우러 가자, 얘들아."
+   ],
+   "exEn": "drops off |passengers|",
+   "exKo": "|승객|을 내려 주다",
+   "context": "버스를 타고 오는 손님이 늦을까 봐 걱정해요."
+  },
+  {
+   "n": 264,
+   "video": "DNV8enpVwok",
+   "start": 7,
+   "end": 19,
+   "cue": 9,
+   "replace": true,
+   "line": "Japan launched a surprise attack on the United States of America by bombing the U.S. naval base at Pearl |Harbor|, Hawaii.",
+   "ko": "일본은 미국에 / 기습 공격을 했어요 / 하와이 진주만 |항구|의 / 미국 해군 기지를 폭격해서요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "Pearl |Harbor|",
+   "exKo": "진주만 |항구|",
+   "context": "역사 속 진주만 공격을 설명해요."
+  },
+  {
+   "n": 265,
+   "video": "Syjls_1iUzE",
+   "start": 261,
+   "end": 272,
+   "cue": 265,
    "line": "A race car can't go fast unless he's got enough |gas|.",
    "ko": "경주차는 빨리 달릴 수 없어 / |휘발유|가 충분하지 않으면.",
-   "before": ["I know just the song to show you exactly what I mean!", "내 말이 무슨 뜻인지 / 딱 보여 줄 노래를 알아!"],
-   "after": ["", ""],
-   "exEn": "enough |gas|", "exKo": "충분한 |휘발유|",
-   "context": "몸에도 연료가 필요하다는 것을 노래로 알려 줘요."},
-  {"n": 266, "video": "haBBMpRV1k8", "start": 12928, "end": 12937, "cue": 12928,
-   "line": "The train is arriving at the |platform| from a very dark tunnel.",
-   "ko": "기차가 |승강장|에 들어오고 있어요 / 아주 어두운 터널에서 나와.",
-   "before": ["", ""],
-   "after": ["The train is very, very busy.", "기차는 아주, 아주 붐벼요."],
-   "exEn": "at the |platform|", "exKo": "|승강장|에",
-   "context": "지하철역에서 기차를 기다리는 장면이에요."},
-  {"n": 267, "video": "PNWu3Gct3Ps", "start": 19328, "end": 19334, "cue": 19329,
+   "before": [
+    "I know just the song to show you exactly what I mean!",
+    "내 말이 무슨 뜻인지 / 딱 보여 줄 노래를 알아!"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "enough |gas|",
+   "exKo": "충분한 |휘발유|",
+   "context": "몸에도 연료가 필요하다는 것을 노래로 알려 줘요."
+  },
+  {
+   "n": 266,
+   "video": "KGiQM_zjE4s",
+   "start": 3211,
+   "end": 3220,
+   "cue": 3214,
+   "replace": true,
+   "line": "Look, there's a ladder inside the arm that leads to the torch |platform|.",
+   "ko": "봐, / 팔 안쪽에 사다리가 있어 / 횃불 |플랫폼|으로 이어지는.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Awesome. But how are we going to get inside?",
+    "멋지다. / 그런데 안으로 어떻게 들어가지?"
+   ],
+   "exEn": "the torch |platform|",
+   "exKo": "횃불 |플랫폼|",
+   "context": "자유의 여신상 꼭대기로 올라갈 길을 찾아요."
+  },
+  {
+   "n": 267,
+   "video": "PNWu3Gct3Ps",
+   "start": 19328,
+   "end": 19334,
+   "cue": 19329,
    "line": "But then I realized I could just |transport| you in this cooler.",
    "ko": "그런데 그러다 깨달았어 / 그냥 널 |운반하면| 된다는 걸 / 이 아이스박스에 넣어서.",
-   "before": ["Intriguing.", "흥미롭군."],
-   "after": ["", ""],
-   "exEn": "|transport| you", "exKo": "너를 |운반하다|",
-   "context": "물 밖으로 나올 수 없는 친구를 데려갈 방법을 말해요."},
-  {"n": 268, "video": "LtHLUjVjRv4", "start": 5927, "end": 5937, "cue": 5932,
-   "line": "If you drive slowly and carefully, you won't |crash|.",
-   "ko": "천천히 조심해서 운전하면 / |충돌하지| 않을 거야.",
-   "before": ["But how do you win a race by going slowly?", "하지만 천천히 가서 / 어떻게 경주에서 이겨요?"],
-   "after": ["", ""],
-   "exEn": "you won't |crash|", "exKo": "|충돌하지| 않을 것이다",
-   "context": "경주에서 천천히 가야 하는 이유를 설명해요."}
+   "before": [
+    "Intriguing.",
+    "흥미롭군."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|transport| you",
+   "exKo": "너를 |운반하다|",
+   "context": "물 밖으로 나올 수 없는 친구를 데려갈 방법을 말해요."
+  },
+  {
+   "n": 268,
+   "video": "Iv59e3QopC4",
+   "start": 29786,
+   "end": 29794,
+   "cue": 29788,
+   "replace": true,
+   "line": "Oh. Um, when we |crash|, it can be used as a flotation device.",
+   "ko": "아. 음, 우리가 |추락하면|, / 그걸 구명 도구로 쓸 수 있어요.",
+   "before": [
+    "Seat belts.",
+    "안전벨트요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "when we |crash|",
+   "exKo": "우리가 |추락할| 때",
+   "context": "늘 추락하는 조종사가 안전 안내를 해요."
+  },
+  {
+   "n": 270,
+   "video": "S6vTpKRvm2w",
+   "start": 17221,
+   "end": 17229,
+   "cue": 17225,
+   "replace": true,
+   "line": "...and then continue |on foot| into the dark tunnel of doom.",
+   "ko": "...그리고 나서 / 어두운 운명의 터널로 / |걸어서| 계속 가요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Well, that sounds delightful.",
+    "음, 정말 즐거워 보이네요."
+   ],
+   "exEn": "continue |on foot|",
+   "exKo": "|걸어서| 계속 가다",
+   "context": "보물을 찾아가는 험한 길을 설명해요."
+  }
  ],
  "skipped": [
-  {"n": 247, "word": "fare", "reason": "자막에 fare가 나오는 장면 없음(검색된 1건은 farming을 잘못 적은 것)"},
-  {"n": 264, "word": "harbor", "reason": "쓸 만한 장면 없음. 고유명사(Hot Dog Hills Harbor 등) 안에서만 나오거나 노래 가사이고, asr 자막이 깨져 문장을 확정할 수 없음"},
-  {"n": 270, "word": "on foot", "reason": "1건뿐인데 30단어가 넘는 긴 문장이고 지어낸 지명이 여러 개 섞여 asr 자막을 확정할 수 없음"}
+  {
+   "n": 247,
+   "word": "fare",
+   "reason": "자막에 fare가 나오는 장면 없음(검색된 1건은 farming을 잘못 적은 것)"
+  }
  ],
  "notes": [
   "242 stop: 버스 정류장이 아니라 '다음 정차지(들를 곳)' 뜻의 Next stop. bus stop으로 쓰인 대사는 자막에 없음",

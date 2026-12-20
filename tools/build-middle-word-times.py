@@ -5,8 +5,10 @@ Usage: python tools/build-middle-word-times.py [--cache DIR] [--only 52,91] [--f
   fetches the video's auto-generated English captions (they carry word-level timing), aligns the card's
   English words to them, writes tools/middle-word-times.json and puts wordTimes into web/index.html.
   Words the captions do not contain are spaced evenly between their matched neighbours.
+  Videos with no auto captions fall back to the manual caption lines in source-data/caps, each line's
+  words spread over its time by length (marked "estimated" in tools/middle-word-times.json).
 """
-import argparse, difflib, json, math, re, time, urllib.request
+import argparse, difflib, json, math, re, time, urllib.error, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -20,11 +22,50 @@ def get(url, data=None, headers=None):
     with urllib.request.urlopen(req, timeout=90) as r:
         return r.read().decode('utf-8', 'replace')
 
+ESTIMATED = set()   # videos whose word times were estimated from manual caption lines
+ESTIMATE_ON_BLOCK = False   # --estimate-on-block: when YouTube answers 429, estimate from the stored caption file
+
+def manual_words(vid):
+    """No auto captions: spread each manual caption line's words over the line's time, by word length.
+    Uses the stored caption file source-data/caps/<vid>.json. Speaker labels like 'Neil:' are dropped."""
+    f = ROOT / 'source-data' / 'caps' / (vid + '.json')
+    if not f.exists():
+        return []
+    cues = json.loads(f.read_text(encoding='utf-8')).get('cues', [])
+    out = []
+    for i, (st, du, text) in enumerate(cues):
+        text = re.sub(r'\[[^\]]*\]|\([^)]*\)|♪', ' ', text)
+        text = re.sub(r"^\s*(?:-\s*)?(?:[A-Z][\w ]{0,20}:)\s*", '', text)
+        words = [w for w in text.replace('—', ' — ').split() if norm(w)]
+        if not words:
+            continue
+        end = cues[i + 1][0] if i + 1 < len(cues) else st + (du or 2)
+        end = min(end, st + (du or end - st)) if du else end
+        span = max(end - st, 0.3 * len(words)) * 0.92
+        weights = [len(norm(w)) + 2 for w in words]; total = sum(weights); acc = 0
+        for w, k in zip(words, weights):
+            out.append([round(st + span * acc / total, 2), w]); acc += k
+    ESTIMATED.add(vid)
+    return out
+
 def caption_words(vid, cache):
     """[[seconds, word], ...] from the auto-generated English track."""
+    try:
+        return asr_words(vid, cache)
+    except urllib.error.HTTPError as e:
+        stored = ROOT / 'source-data' / 'caps' / (vid + '.json')
+        if e.code == 429 and ESTIMATE_ON_BLOCK and stored.exists() and manual_words(vid):
+            return manual_words(vid)
+        raise
+
+def asr_words(vid, cache):
+    stored = ROOT / 'source-data' / 'caps' / (vid + '.json')
+    if stored.exists() and json.loads(stored.read_text(encoding='utf-8')).get('asr') is False:
+        return manual_words(vid)          # known to have no auto captions: no need to ask YouTube
     f = cache / (vid + '.words.json') if cache else None
     if f and f.exists():
-        return json.loads(f.read_text(encoding='utf-8'))
+        words = json.loads(f.read_text(encoding='utf-8'))
+        return words or manual_words(vid)
     page = get('https://www.youtube.com/watch?v=' + vid + '&hl=en')
     key = re.search(r'"INNERTUBE_API_KEY":"([^"]+)"', page).group(1)
     body = json.dumps({'context': {'client': {'clientName': 'ANDROID', 'clientVersion': '20.10.38', 'androidSdkVersion': 30, 'hl': 'en'}}, 'videoId': vid}).encode()
@@ -32,7 +73,7 @@ def caption_words(vid, cache):
     tracks = out.get('captions', {}).get('playerCaptionsTracklistRenderer', {}).get('captionTracks', [])
     asr = [t for t in tracks if t.get('languageCode', '').startswith('en') and t.get('kind') == 'asr']
     if not asr:
-        return []
+        return manual_words(vid)
     events = json.loads(get(re.sub(r'&fmt=[^&]*', '', asr[0]['baseUrl']) + '&fmt=json3')).get('events', [])
     words = [[round((e.get('tStartMs', 0) + s.get('tOffsetMs', 0)) / 1000, 2), s.get('utf8', '').strip()]
              for e in events for s in e.get('segs', []) or [] if s.get('utf8', '').strip()]
@@ -81,7 +122,9 @@ def align(clip, caps):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--cache'); ap.add_argument('--only'); ap.add_argument('--force', action='store_true')
+    ap.add_argument('--estimate-on-block', action='store_true', help='on HTTP 429, estimate times from the stored caption file instead of failing')
     args = ap.parse_args()
+    global ESTIMATE_ON_BLOCK; ESTIMATE_ON_BLOCK = args.estimate_on_block
     cache = Path(args.cache) if args.cache else None
     if cache:
         cache.mkdir(parents=True, exist_ok=True)
@@ -114,8 +157,8 @@ def main():
         clip['start'], clip['end'] = start, end
         if 'contextRange' in clip:
             clip['contextRange'] = [min(clip['contextRange'][0], start), max(clip['contextRange'][1], end + 1)]
-        saved[n] = {'term': clip['term'], 'id': clip['id'], 'start': start, 'end': end, 'matched': matched, 'words': total, 'wordTimes': times}
-        print(f'{n:>4} {clip["term"]:18} matched {matched}/{total}{note}'); done += 1
+        saved[n] = {'term': clip['term'], 'id': clip['id'], 'start': start, 'end': end, 'matched': matched, 'words': total, 'wordTimes': times, **({'estimated': True} if clip['id'] in ESTIMATED else {})}
+        print(f'{n:>4} {clip["term"]:18} matched {matched}/{total}{note}' + (' (estimated from manual captions)' if clip['id'] in ESTIMATED else '')); done += 1
     html = html[:m.start(1)] + json.dumps(clips, ensure_ascii=False, separators=(',', ':')) + html[m.end(1):]
     PAGE.write_text(html, encoding='utf-8', newline='')
     OUT.write_text(json.dumps(dict(sorted(saved.items(), key=lambda kv: int(kv[0]))), ensure_ascii=False, indent=1), encoding='utf-8')

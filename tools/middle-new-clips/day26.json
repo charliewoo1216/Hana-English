@@ -1,157 +1,533 @@
 {
  "day": 26,
  "clips": [
-  {"n": 751, "video": "53PtlzrDjGI", "start": 712, "end": 720, "cue": 716,
-   "line": "Now the road is |clear|, we can move on.",
-   "ko": "이제 길이 |깨끗하게| 비었으니, / 계속 갈 수 있겠어.",
-   "before": ["Move off the road!", "길에서 비키세요!"],
-   "after": ["", ""],
-   "exEn": "the road is |clear|", "exKo": "길이 |깨끗하게| 비었다",
-   "context": "길을 막고 있던 것이 비켜나서 다시 출발해요."},
-  {"n": 752, "video": "Rlx1yXhMhYo", "start": 6565, "end": 6575, "cue": 6567,
-   "line": "It's a picture of a house on a |sunny| day.",
-   "ko": "집 그림이야 / |화창한| 날의.",
-   "before": ["The jigsaw is finished.", "퍼즐이 완성되었어요."],
-   "after": ["Well done, children. That was great teamwork.", "잘했어요, 여러분. 훌륭한 협동이었어요."],
-   "exEn": "on a |sunny| day", "exKo": "|화창한| 날에",
-   "context": "다 맞춘 퍼즐이 어떤 그림인지 말하는 장면이에요."},
-  {"n": 753, "video": "o_YV7lSEbO0", "start": 29336, "end": 29343, "cue": 29336,
+  {
+   "n": 751,
+   "video": "p7rdqG8ZzK0",
+   "start": 13295,
+   "end": 13305,
+   "cue": 13296,
+   "replace": true,
+   "line": "Yep. Like them fishies jumping in a crystal |clear| lake.",
+   "ko": "그래. / 수정처럼 |맑은| 호수에서 / 뛰어오르는 물고기들처럼.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Hey, I love fishing for fishies.",
+    "와, 나 물고기 낚시 정말 좋아해."
+   ],
+   "exEn": "crystal |clear| lake",
+   "exKo": "수정처럼 |맑은| 호수",
+   "context": "평화로운 자연 풍경을 떠올려요."
+  },
+  {
+   "n": 752,
+   "video": "13kojHv4BV4",
+   "start": 769,
+   "end": 784,
+   "cue": 775,
+   "replace": true,
+   "line": "Kiddo, yours truly is about to catch a plane to |sunny| Florida.",
+   "ko": "얘야, / 이 할아버지가 / |화창한| 플로리다로 가는 / 비행기를 타려고 해.",
+   "before": [
+    "Trip? Where are you going, Grandpa?",
+    "여행이요? / 어디 가세요, 할아버지?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|sunny| Florida",
+   "exKo": "|화창한| 플로리다",
+   "context": "할아버지가 따뜻한 곳으로 여행을 떠나요."
+  },
+  {
+   "n": 753,
+   "video": "o_YV7lSEbO0",
+   "start": 29336,
+   "end": 29343,
+   "cue": 29336,
    "line": "Hm, it sure is getting |cloudy| up here.",
    "ko": "흠, 정말 |구름이 끼고| 있네 / 이 위는.",
-   "before": ["", ""],
-   "after": ["I can't see a thing.", "아무것도 안 보여."],
-   "exEn": "getting |cloudy|", "exKo": "|구름이 끼고| 있는",
-   "context": "하늘을 날다가 앞이 보이지 않게 된 장면이에요."},
-  {"n": 754, "video": "53PtlzrDjGI", "start": 5817, "end": 5831, "cue": 5820,
-   "line": "A rainbow only comes out when it's |rainy| and sunny at the same time!",
-   "ko": "무지개는 나올 때만 뜬단다 / |비가 오고| 해도 / 동시에!",
-   "before": ["Peppa and George love rainbows!", "페파와 조지는 무지개를 정말 좋아해요!"],
-   "after": ["It's got all our favourite colours in it!", "우리가 제일 좋아하는 색이 다 들어 있어요!"],
-   "exEn": "|rainy| and sunny", "exKo": "|비가 오고| 화창한",
-   "context": "아빠 돼지가 무지개가 언제 뜨는지 알려 줘요."},
-  {"n": 755, "video": "8irSFvoyLHQ", "start": 804, "end": 811, "cue": 807,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "I can't see a thing.",
+    "아무것도 안 보여."
+   ],
+   "exEn": "getting |cloudy|",
+   "exKo": "|구름이 끼고| 있는",
+   "context": "하늘을 날다가 앞이 보이지 않게 된 장면이에요."
+  },
+  {
+   "n": 754,
+   "video": "0vbD8tg28D0",
+   "start": 17609,
+   "end": 17621,
+   "cue": 17614,
+   "replace": true,
+   "line": "Why, I love ice cream and |rainy| days, wrapped presents, purple daisies, purple anything.",
+   "ko": "글쎄, 나는 아이스크림과 |비 오는| 날, / 포장된 선물, 보라색 데이지, / 보라색이면 다 좋아.",
+   "before": [
+    "Remember, the best art comes from the heart. What do you love, Daisy?",
+    "기억해, 최고의 예술은 / 마음에서 나와. / 넌 뭘 좋아하니, 데이지?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|rainy| days",
+   "exKo": "|비 오는| 날",
+   "context": "그림 그릴 주제를 찾으려고 좋아하는 것을 말해요."
+  },
+  {
+   "n": 755,
+   "video": "8irSFvoyLHQ",
+   "start": 804,
+   "end": 811,
+   "cue": 807,
    "line": "Sorry, I can't. It's cold and |windy|.",
    "ko": "미안, 안 돼. 춥고 |바람이 불어|.",
-   "before": ["Let's play outside.", "밖에서 놀자."],
-   "after": ["", ""],
-   "exEn": "cold and |windy|", "exKo": "춥고 |바람이 부는|",
-   "context": "밖에서 놀자는 말을 날씨 때문에 거절하는 장면이에요."},
-  {"n": 756, "video": "Rlx1yXhMhYo", "start": 6738, "end": 6744, "cue": 6738,
+   "before": [
+    "Let's play outside.",
+    "밖에서 놀자."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "cold and |windy|",
+   "exKo": "춥고 |바람이 부는|",
+   "context": "밖에서 놀자는 말을 날씨 때문에 거절하는 장면이에요."
+  },
+  {
+   "n": 756,
+   "video": "Rlx1yXhMhYo",
+   "start": 6738,
+   "end": 6744,
+   "cue": 6738,
    "line": "It is a lovely |snowy| day.",
    "ko": "아름다운 |눈 오는| 날이에요.",
-   "before": ["", ""],
-   "after": ["Peppa and her family are on a winter walk!", "페파와 가족은 겨울 산책을 하고 있어요!"],
-   "exEn": "a |snowy| day", "exKo": "|눈 오는| 날",
-   "context": "페파가 이야기책의 첫 부분을 읽어 줘요."},
-  {"n": 758, "video": "o_YV7lSEbO0", "start": 16618, "end": 16628, "cue": 16618,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Peppa and her family are on a winter walk!",
+    "페파와 가족은 겨울 산책을 하고 있어요!"
+   ],
+   "exEn": "a |snowy| day",
+   "exKo": "|눈 오는| 날",
+   "context": "페파가 이야기책의 첫 부분을 읽어 줘요."
+  },
+  {
+   "n": 758,
+   "video": "o_YV7lSEbO0",
+   "start": 16618,
+   "end": 16628,
+   "cue": 16618,
    "line": "It sure is |foggy| and spooky.",
    "ko": "정말 |안개가 끼고| 으스스하네.",
-   "before": ["We made it to the woods.", "숲에 도착했어."],
-   "after": ["", ""],
-   "exEn": "|foggy| and spooky", "exKo": "|안개가 끼고| 으스스한",
-   "context": "숲에 들어서서 주변을 둘러보는 장면이에요."},
-  {"n": 759, "video": "QwbjPAoTcts", "start": 1610, "end": 1618, "cue": 1614,
-   "line": "It's |freezing| cold.",
-   "ko": "|얼어붙을 듯이| 추워요.",
-   "before": ["Today Peppa is going to the park.", "오늘 페파는 공원에 갈 거예요."],
-   "after": ["It is cold. Brr.", "춥구나. 부르르."],
-   "exEn": "|freezing| cold", "exKo": "|얼어붙을 듯이| 추운",
-   "context": "밖에 나가려는데 날씨가 몹시 추운 장면이에요."},
-  {"n": 760, "video": "_lMkyBg5rbw", "start": 991, "end": 1002, "cue": 995,
+   "before": [
+    "We made it to the woods.",
+    "숲에 도착했어."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|foggy| and spooky",
+   "exKo": "|안개가 끼고| 으스스한",
+   "context": "숲에 들어서서 주변을 둘러보는 장면이에요."
+  },
+  {
+   "n": 759,
+   "video": "UOctVeOug9k",
+   "start": 31735,
+   "end": 31745,
+   "cue": 31738,
+   "replace": true,
+   "line": "Oh, please. You must be |freezing|. Have a seat by the fire, your majesty.",
+   "ko": "아, 별말씀을요. / |몹시 추우시겠어요|. / 난롯가에 앉으세요, 폐하.",
+   "before": [
+    "And thank you for taking us in.",
+    "그리고 저희를 들여 주셔서 감사해요."
+   ],
+   "after": [
+    "We don't have much, but what's ours is yours.",
+    "가진 건 많지 않지만, / 저희 것은 다 당신 것이에요."
+   ],
+   "exEn": "must be |freezing|",
+   "exKo": "|몹시 추운| 게 틀림없다",
+   "context": "눈 속에서 온 손님을 따뜻하게 맞아요."
+  },
+  {
+   "n": 760,
+   "video": "_lMkyBg5rbw",
+   "start": 991,
+   "end": 1002,
+   "cue": 995,
    "line": "I think that little guy would miss his |icy| home.",
    "ko": "내 생각엔 저 작은 녀석은 그리워할 거야 / 자기의 |얼음| 집을.",
-   "before": ["Aw! Grandpa! The cute penguin wants to come with us.", "아! 할아버지! 귀여운 펭귄이 우리랑 같이 가고 싶어 해요."],
-   "after": ["Ryder, thanks for not leaving us in the cold.", "라이더, 우리를 추운 데 두고 가지 않아서 고마워."],
-   "exEn": "his |icy| home", "exKo": "그의 |얼음| 집",
-   "context": "따라오고 싶어 하는 펭귄을 보고 할아버지가 대답해요."},
-  {"n": 761, "video": "QwbjPAoTcts", "start": 294, "end": 298, "cue": 295,
+   "before": [
+    "Aw! Grandpa! The cute penguin wants to come with us.",
+    "아! 할아버지! 귀여운 펭귄이 우리랑 같이 가고 싶어 해요."
+   ],
+   "after": [
+    "Ryder, thanks for not leaving us in the cold.",
+    "라이더, 우리를 추운 데 두고 가지 않아서 고마워."
+   ],
+   "exEn": "his |icy| home",
+   "exKo": "그의 |얼음| 집",
+   "context": "따라오고 싶어 하는 펭귄을 보고 할아버지가 대답해요."
+  },
+  {
+   "n": 761,
+   "video": "QwbjPAoTcts",
+   "start": 294,
+   "end": 298,
+   "cue": 295,
    "line": "Because you must keep |dry|.",
    "ko": "왜냐하면 |젖지 않게| 있어야 하니까.",
-   "before": ["Why?", "왜요?"],
-   "after": ["Why?", "왜요?"],
-   "exEn": "keep |dry|", "exKo": "|젖지 않게| 있다",
-   "context": "비 모자를 쓰기 싫어하는 조지에게 이유를 설명해요."},
-  {"n": 762, "video": "PNWu3Gct3Ps", "start": 18559, "end": 18568, "cue": 18563,
+   "before": [
+    "Why?",
+    "왜요?"
+   ],
+   "after": [
+    "Why?",
+    "왜요?"
+   ],
+   "exEn": "keep |dry|",
+   "exKo": "|젖지 않게| 있다",
+   "context": "비 모자를 쓰기 싫어하는 조지에게 이유를 설명해요."
+  },
+  {
+   "n": 762,
+   "video": "PNWu3Gct3Ps",
+   "start": 18559,
+   "end": 18568,
+   "cue": 18563,
    "line": "Yeah, nothing like sitting in a |moist| tub with strangers.",
    "ko": "그래, 이만한 게 없지 / |축축한| 통에 앉아 있는 것 / 모르는 사람들이랑.",
-   "before": ["Ah, the pool. Sparkling oasis of summer enchantment.", "아, 수영장. 여름의 마법 같은 반짝이는 오아시스."],
-   "after": ["It's like the bus but wet.", "버스 같은데 젖어 있는 거잖아."],
-   "exEn": "a |moist| tub", "exKo": "|축축한| 통",
-   "context": "수영장에 신난 동생 옆에서 비꼬아 말하는 장면이에요."},
-  {"n": 766, "video": "1ZQIqNJPBuE", "start": 789, "end": 798, "cue": 792,
+   "before": [
+    "Ah, the pool. Sparkling oasis of summer enchantment.",
+    "아, 수영장. 여름의 마법 같은 반짝이는 오아시스."
+   ],
+   "after": [
+    "It's like the bus but wet.",
+    "버스 같은데 젖어 있는 거잖아."
+   ],
+   "exEn": "a |moist| tub",
+   "exKo": "|축축한| 통",
+   "context": "수영장에 신난 동생 옆에서 비꼬아 말하는 장면이에요."
+  },
+  {
+   "n": 764,
+   "video": "uT8loXNAnzc",
+   "start": 61,
+   "end": 71,
+   "cue": 66,
+   "line": "So south-eastern areas of the UK aren't actually all that wet, and it doesn't get as much |rainfall| as you might think.",
+   "ko": "그래서 영국 남동부 지역은 / 사실 그렇게 축축하지 않고, / 생각만큼 |비가 많이 오지| 않아요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "as much |rainfall|",
+   "exKo": "그만큼 많은 |강우량|",
+   "context": "영국에서도 지역마다 비가 오는 양이 다르다고 설명해요."
+  },
+  {
+   "n": 765,
+   "video": "EJaCDXUKbWk",
+   "start": 57,
+   "end": 66,
+   "cue": 57,
+   "line": "You might have heard of |hail|.",
+   "ko": "|우박|이라는 말을 / 들어 봤을 거예요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Hail is formed in big clouds. Sometimes you can see it in thunderstorms too.",
+    "우박은 큰 구름 속에서 만들어져요. / 가끔 뇌우 때도 볼 수 있죠."
+   ],
+   "exEn": "heard of |hail|",
+   "exKo": "|우박|에 대해 들었다",
+   "context": "겨울 날씨를 나타내는 단어들을 하나씩 소개해요."
+  },
+  {
+   "n": 766,
+   "video": "1ZQIqNJPBuE",
+   "start": 789,
+   "end": 798,
+   "cue": 792,
    "line": "W-Was there a |snowstorm|?",
    "ko": "누, |눈보라|라도 쳤어요?",
-   "before": ["Sí, lots of snow.", "맞아, 눈이 많아."],
-   "after": ["No. Just a little problem with the snow-maker.", "아니. 그냥 눈 만드는 기계에 작은 문제가 있었어."],
-   "exEn": "a |snowstorm|", "exKo": "|눈보라|",
-   "context": "가게 안에 눈이 잔뜩 쌓인 것을 보고 놀라서 물어요."},
-  {"n": 767, "video": "UOctVeOug9k", "start": 31600, "end": 31609, "cue": 31602,
+   "before": [
+    "Sí, lots of snow.",
+    "맞아, 눈이 많아."
+   ],
+   "after": [
+    "No. Just a little problem with the snow-maker.",
+    "아니. 그냥 눈 만드는 기계에 작은 문제가 있었어."
+   ],
+   "exEn": "a |snowstorm|",
+   "exKo": "|눈보라|",
+   "context": "가게 안에 눈이 잔뜩 쌓인 것을 보고 놀라서 물어요."
+  },
+  {
+   "n": 767,
+   "video": "UOctVeOug9k",
+   "start": 31600,
+   "end": 31609,
+   "cue": 31602,
    "line": "But he's too old and slow to reach the castle before the |blizzard| hits.",
    "ko": "하지만 그 말은 너무 늙고 느려서 / 성에 닿을 수 없습니다 / |눈보라|가 닥치기 전에.",
-   "before": ["I only have one horse, sire, and he's yours if you want him.", "저에겐 말이 한 마리뿐입니다, 폐하, / 원하시면 드리겠습니다."],
-   "after": ["How much time do we have?", "시간이 얼마나 남았소?"],
-   "exEn": "before the |blizzard| hits", "exKo": "|눈보라|가 닥치기 전에",
-   "context": "눈보라가 오기 전에 성으로 돌아갈 방법을 찾는 장면이에요."},
-  {"n": 769, "video": "haBBMpRV1k8", "start": 2364, "end": 2374, "cue": 2364,
-   "line": "Oh, the ice lollies have |melted| in the hot sun.",
-   "ko": "아, 아이스바가 |녹아| 버렸네 / 뜨거운 햇볕에.",
-   "before": ["", ""],
-   "after": ["I guess we'd better make more ice lollies and eat them before they melt.", "아무래도 아이스바를 더 만들어서 / 녹기 전에 먹어야겠어."],
-   "exEn": "have |melted| in the sun", "exKo": "햇볕에 |녹아| 버렸다",
-   "context": "더운 날 밖에 둔 아이스바를 보고 말하는 장면이에요."},
-  {"n": 772, "video": "KGiQM_zjE4s", "start": 704, "end": 713, "cue": 707,
+   "before": [
+    "I only have one horse, sire, and he's yours if you want him.",
+    "저에겐 말이 한 마리뿐입니다, 폐하, / 원하시면 드리겠습니다."
+   ],
+   "after": [
+    "How much time do we have?",
+    "시간이 얼마나 남았소?"
+   ],
+   "exEn": "before the |blizzard| hits",
+   "exKo": "|눈보라|가 닥치기 전에",
+   "context": "눈보라가 오기 전에 성으로 돌아갈 방법을 찾는 장면이에요."
+  },
+  {
+   "n": 769,
+   "video": "lBdbttgfmRw",
+   "start": 3189,
+   "end": 3199,
+   "cue": 3196,
+   "replace": true,
+   "line": "I made it cold so the webs won't |melt| in the heat.",
+   "ko": "거미줄이 더위에 / |녹지| 않도록 / 차갑게 만들었어.",
+   "before": [
+    "Ice webbing! Wow, it looks like it's made out of snowflakes.",
+    "얼음 거미줄! / 와, 눈송이로 만든 것 같아."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "won't |melt|",
+   "exKo": "|녹지| 않다",
+   "context": "새로 만든 얼음 거미줄을 자랑해요."
+  },
+  {
+   "n": 771,
+   "video": "WcnNYtitN2g",
+   "start": 2092,
+   "end": 2102,
+   "cue": 2092,
+   "line": "When will it stop? Let's listen to the weather |forecast|.",
+   "ko": "비가 언제 그칠까? / 일기 |예보|를 들어 보자.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "This is the weather forecast. It will rain all day.",
+    "일기 예보입니다. / 하루 종일 비가 오겠습니다."
+   ],
+   "exEn": "the weather |forecast|",
+   "exKo": "일기 |예보|",
+   "context": "비가 그치기를 기다리며 라디오로 날씨를 확인해요."
+  },
+  {
+   "n": 772,
+   "video": "KGiQM_zjE4s",
+   "start": 704,
+   "end": 713,
+   "cue": 707,
    "line": "But there's no way I'm traveling in these |conditions|.",
    "ko": "하지만 절대 안 갈 거야 / 이런 |상태|로는.",
-   "before": ["But only because I decided to.", "하지만 그건 내가 그러기로 했기 때문이야."],
-   "after": ["I'm going to sit down in first class.", "난 일등석에 가서 앉을 거야."],
-   "exEn": "in these |conditions|", "exKo": "이런 |상태|로",
-   "context": "기차 자리가 마음에 들지 않아 불평하는 장면이에요."},
-  {"n": 776, "video": "o_YV7lSEbO0", "start": 35423, "end": 35429, "cue": 35423,
+   "before": [
+    "But only because I decided to.",
+    "하지만 그건 내가 그러기로 했기 때문이야."
+   ],
+   "after": [
+    "I'm going to sit down in first class.",
+    "난 일등석에 가서 앉을 거야."
+   ],
+   "exEn": "in these |conditions|",
+   "exKo": "이런 |상태|로",
+   "context": "기차 자리가 마음에 들지 않아 불평하는 장면이에요."
+  },
+  {
+   "n": 773,
+   "video": "uT8loXNAnzc",
+   "start": 246,
+   "end": 258,
+   "cue": 248,
+   "line": "So when we talk about extreme weather, we're talking about flooding, |droughts|, heat waves, strong winds.",
+   "ko": "그러니까 극단적인 날씨라고 하면, / 홍수, |가뭄|, 폭염, 강풍을 말하는 거예요.",
+   "before": [
+    "And that means that we could see more flooding.",
+    "그리고 그건 / 홍수가 더 많아질 수 있다는 뜻이에요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "flooding, |droughts|",
+   "exKo": "홍수, |가뭄|",
+   "context": "앞으로 영국에 어떤 극단적인 날씨가 늘어날지 설명해요."
+  },
+  {
+   "n": 774,
+   "video": "uT8loXNAnzc",
+   "start": 207,
+   "end": 219,
+   "cue": 207,
+   "line": "And how is |climate| change affecting the weather in the UK?",
+   "ko": "그러면 |기후| 변화는 / 영국 날씨에 어떤 영향을 주고 있나요?",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "I think the overall effect that many of us will see is extreme weather.",
+    "제 생각에 많은 사람들이 보게 될 전체적인 영향은 / 극단적인 날씨예요."
+   ],
+   "exEn": "|climate| change",
+   "exKo": "|기후| 변화",
+   "context": "기상 전문가에게 기후 변화가 날씨를 어떻게 바꾸는지 물어봐요."
+  },
+  {
+   "n": 776,
+   "video": "o_YV7lSEbO0",
+   "start": 35423,
+   "end": 35429,
+   "cue": 35423,
    "line": "The |temperature| is just right.",
    "ko": "|온도|가 딱 알맞아.",
-   "before": ["Look, we did it.", "봐, 우리가 해냈어."],
-   "after": ["", ""],
-   "exEn": "the |temperature| is just right", "exKo": "|온도|가 딱 알맞다",
-   "context": "목욕물을 알맞게 맞추는 데 성공한 장면이에요."},
-  {"n": 777, "video": "Syjls_1iUzE", "start": 506, "end": 513, "cue": 506,
+   "before": [
+    "Look, we did it.",
+    "봐, 우리가 해냈어."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |temperature| is just right",
+   "exKo": "|온도|가 딱 알맞다",
+   "context": "목욕물을 알맞게 맞추는 데 성공한 장면이에요."
+  },
+  {
+   "n": 777,
+   "video": "Syjls_1iUzE",
+   "start": 506,
+   "end": 513,
+   "cue": 506,
    "line": "It feels so |humid| and hot outside.",
    "ko": "밖은 너무 |습하고| 더워.",
-   "before": ["", ""],
-   "after": ["But we're all ready to go.", "하지만 우리는 모두 나갈 준비가 됐어."],
-   "exEn": "|humid| and hot", "exKo": "|습하고| 더운",
-   "context": "더운 날 물을 많이 마시자고 노래하는 장면이에요."},
-  {"n": 778, "video": "0vbD8tg28D0", "start": 2285, "end": 2296, "cue": 2289,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "But we're all ready to go.",
+    "하지만 우리는 모두 나갈 준비가 됐어."
+   ],
+   "exEn": "|humid| and hot",
+   "exKo": "|습하고| 더운",
+   "context": "더운 날 물을 많이 마시자고 노래하는 장면이에요."
+  },
+  {
+   "n": 778,
+   "video": "0vbD8tg28D0",
+   "start": 2285,
+   "end": 2296,
+   "cue": 2289,
    "line": "No wonder it's so |sticky|.",
    "ko": "그러니 이렇게 |끈적끈적하지|.",
-   "before": ["I used way too much honey.", "내가 꿀을 너무 많이 넣었어."],
-   "after": ["I know. Water will clean it off.", "알았다. 물로 씻어 내면 돼."],
-   "exEn": "so |sticky|", "exKo": "아주 |끈적끈적한|",
-   "context": "반죽이 왜 이렇게 됐는지 알아차리는 장면이에요."},
-  {"n": 779, "video": "o_YV7lSEbO0", "start": 22829, "end": 22842, "cue": 22829,
+   "before": [
+    "I used way too much honey.",
+    "내가 꿀을 너무 많이 넣었어."
+   ],
+   "after": [
+    "I know. Water will clean it off.",
+    "알았다. 물로 씻어 내면 돼."
+   ],
+   "exEn": "so |sticky|",
+   "exKo": "아주 |끈적끈적한|",
+   "context": "반죽이 왜 이렇게 됐는지 알아차리는 장면이에요."
+  },
+  {
+   "n": 779,
+   "video": "o_YV7lSEbO0",
+   "start": 22829,
+   "end": 22842,
+   "cue": 22829,
    "line": "To reach the top, we have to go from number 10 all the way, way |up to| number 20.",
    "ko": "꼭대기에 닿으려면, / 10번에서부터 가야 해 / 쭉, 쭉 20번|까지|.",
-   "before": ["", ""],
-   "after": ["So count with me from 10 to 20.", "그러니까 나랑 같이 10부터 20까지 세어 보자."],
-   "exEn": "|up to| number 20", "exKo": "20번|까지|",
-   "context": "꼭대기까지 숫자를 세며 올라가려는 장면이에요."},
-  {"n": 780, "video": "p7rdqG8ZzK0", "start": 39315, "end": 39320, "cue": 39315,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "So count with me from 10 to 20.",
+    "그러니까 나랑 같이 10부터 20까지 세어 보자."
+   ],
+   "exEn": "|up to| number 20",
+   "exKo": "20번|까지|",
+   "context": "꼭대기까지 숫자를 세며 올라가려는 장면이에요."
+  },
+  {
+   "n": 780,
+   "video": "p7rdqG8ZzK0",
+   "start": 39315,
+   "end": 39320,
+   "cue": 39315,
    "line": "We can swing by her place |on the way|.",
    "ko": "그 애 집에 들르면 되지 / |가는 길에|.",
-   "before": ["Oh, well, sure. Why not?", "아, 그럼, 물론이지. 안 될 거 없지."],
-   "after": ["", ""],
-   "exEn": "swing by |on the way|", "exKo": "|가는 길에| 들르다",
-   "context": "에어쇼에 가면서 친구도 태워 주기로 하는 장면이에요."}
+   "before": [
+    "Oh, well, sure. Why not?",
+    "아, 그럼, 물론이지. 안 될 거 없지."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "swing by |on the way|",
+   "exKo": "|가는 길에| 들르다",
+   "context": "에어쇼에 가면서 친구도 태워 주기로 하는 장면이에요."
+  }
  ],
  "skipped": [
-  {"n": 757, "word": "mild", "reason": "자막에 나오지 않음"},
-  {"n": 764, "word": "rainfall", "reason": "자막에 나오지 않음"},
-  {"n": 765, "word": "hail", "reason": "우박 뜻 없음. 전부 'All hail ~'(만세)이거나 자막 오인식"},
-  {"n": 768, "word": "drizzle", "reason": "자막에 나오지 않음"},
-  {"n": 770, "word": "gale", "reason": "강풍 뜻 없음. 한 곳뿐인데 Chip and Dale의 Dale을 잘못 적은 것"},
-  {"n": 771, "word": "forecast", "reason": "자막에 나오지 않음"},
-  {"n": 773, "word": "drought", "reason": "자막에 나오지 않음"},
-  {"n": 774, "word": "climate", "reason": "자막에 나오지 않음"},
-  {"n": 775, "word": "degree", "reason": "온도 단위 뜻 없음. 노래 가사의 college degrees(학위) 한 곳뿐"}
+  {
+   "n": 757,
+   "word": "mild",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 768,
+   "word": "drizzle",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 770,
+   "word": "gale",
+   "reason": "강풍 뜻 없음. 한 곳뿐인데 Chip and Dale의 Dale을 잘못 적은 것"
+  },
+  {
+   "n": 775,
+   "word": "degree",
+   "reason": "온도 단위 뜻 없음. 노래 가사의 college degrees(학위) 한 곳뿐"
+  }
  ],
  "notes": [
   "751 clear: 날씨가 청명하다는 뜻이 아니라 '길이 막힘없이 비었다'는 뜻. 날씨 뜻으로 쓰인 대사는 없음(대부분 clears throat, The coast is clear)",

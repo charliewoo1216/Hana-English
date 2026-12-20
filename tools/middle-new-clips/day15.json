@@ -3,23 +3,24 @@
  "clips": [
   {
    "n": 421,
-   "video": "1fGpkbfo3Ns",
-   "start": 2425,
-   "end": 2432,
-   "cue": 2427,
-   "line": "Have you come to |watch| the carnival?",
-   "ko": "카니발을 |보러| 왔니?",
+   "video": "OEp8_8vl7eI",
+   "start": 1153,
+   "end": 1160,
+   "cue": 1157,
+   "replace": true,
+   "line": "Believe me, if our children had a choice, they'd |watch| the circus all day, every day!",
+   "ko": "정말이에요, / 아이들에게 고르라고 하면, / 매일 하루 종일 / 서커스를 |볼| 거예요!",
    "before": [
-    "Hello, Peppa!",
-    "안녕, 페파!"
+    "We had a family matter to tend to.",
+    "가족끼리 해결할 일이 있었어요."
    ],
    "after": [
-    "Yes! I can't wait!",
-    "응! 너무 기대돼!"
+    "",
+    ""
    ],
-   "exEn": "|watch| the carnival",
-   "exKo": "카니발을 |지켜보다|",
-   "context": "카니발을 보러 온 친구들이 서로 인사해요."
+   "exEn": "|watch| the circus",
+   "exKo": "서커스를 |보다|",
+   "context": "왕이 서커스 단장에게 사정을 설명해요."
   },
   {
    "n": 426,
@@ -43,23 +44,24 @@
   },
   {
    "n": 428,
-   "video": "Rlx1yXhMhYo",
-   "start": 4237,
-   "end": 4246,
-   "cue": 4240,
-   "line": "This will be a very |hard| mystery to solve!",
-   "ko": "이건 아주 |어려운| 수수께끼가 되겠네요 / 풀기에!",
+   "video": "13kojHv4BV4",
+   "start": 989,
+   "end": 998,
+   "cue": 990,
+   "replace": true,
+   "line": "Nancy, you made this? It's |hard| to say, Lionel.",
+   "ko": "낸시, 네가 이걸 만들었어? / 말하기 |어려워|, 라이오넬.",
    "before": [
-    "Where everywhere looks the same!",
-    "어디를 봐도 똑같아 보이는 곳에서요!"
+    "Score. Grand slam.",
+    "득점. 만루 홈런."
    ],
    "after": [
-    "Name, please.",
-    "이름을 말씀해 주세요."
+    "Was it me who made it, or was it the spirit of art itself?",
+    "내가 만든 걸까, / 아니면 예술의 영혼이 만든 걸까?"
    ],
-   "exEn": "a very |hard| mystery",
-   "exKo": "아주 |어려운| 수수께끼",
-   "context": "넓은 주차장에서 잃어버린 차를 찾아 달라고 하는 장면이에요."
+   "exEn": "|hard| to say",
+   "exKo": "말하기 |어려운|",
+   "context": "그림을 칭찬받자 낸시가 멋을 부리며 대답해요."
   },
   {
    "n": 429,
@@ -80,6 +82,26 @@
    "exEn": "|scream| with me",
    "exKo": "나와 함께 |소리치다|",
    "context": "조용히 해야 했던 곳에서 밖으로 나와 신나게 소리 지르려 해요."
+  },
+  {
+   "n": 431,
+   "video": "KLf25wR7bNQ",
+   "start": 168,
+   "end": 178,
+   "cue": 174,
+   "line": "But then it gets really |bitter|.",
+   "ko": "그런데 그러면 / 정말 |써져요|.",
+   "before": [
+    "The longer you leave it, the stronger you can taste the tea.",
+    "오래 우려 둘수록 / 차 맛이 더 진해져요."
+   ],
+   "after": [
+    "Yeah, but I quite like it better.",
+    "맞아요, 그래도 / 저는 그게 더 좋아요."
+   ],
+   "exEn": "really |bitter|",
+   "exKo": "정말 |쓴|",
+   "context": "차를 오래 우리면 맛이 어떻게 변하는지 이야기해요."
   },
   {
    "n": 432,
@@ -123,63 +145,66 @@
   },
   {
    "n": 434,
-   "video": "53PtlzrDjGI",
-   "start": 3570,
-   "end": 3580,
-   "cue": 3573,
-   "line": "George has seen some really big, |juicy| blackberries.",
-   "ko": "조지가 정말 크고 |즙이 많은| 블랙베리를 발견했어요.",
+   "video": "0vbD8tg28D0",
+   "start": 4609,
+   "end": 4618,
+   "cue": 4614,
+   "replace": true,
+   "line": "I'll go get you something else you love. A |juicy| apple.",
+   "ko": "네가 좋아하는 다른 걸 / 가져다줄게. / |즙이 많은| 사과.",
    "before": [
-    "And it's covered in lovely blackberries.",
-    "그리고 맛있는 블랙베리로 뒤덮여 있잖아요."
+    "But you love butterflies more. Always attracted to pretty things.",
+    "하지만 넌 나비를 더 좋아하지. / 늘 예쁜 것에 끌리잖아."
    ],
    "after": [
-    "Ow!",
-    "아야!"
+    "",
+    ""
    ],
-   "exEn": "big, |juicy| blackberries",
-   "exKo": "크고 |즙이 많은| 블랙베리",
-   "context": "블랙베리 덤불에서 열매를 따려는 장면이에요."
+   "exEn": "a |juicy| apple",
+   "exKo": "|즙이 많은| 사과",
+   "context": "말에게 좋아하는 간식을 가져다주려고 해요."
   },
   {
    "n": 436,
-   "video": "haBBMpRV1k8",
-   "start": 3592,
-   "end": 3609,
-   "cue": 3594,
-   "line": "The grass slide is too |rough| to go very fast.",
-   "ko": "잔디 미끄럼틀은 너무 |거칠어서| / 아주 빨리 내려갈 수 없어요.",
+   "video": "Iv59e3QopC4",
+   "start": 7742,
+   "end": 7751,
+   "cue": 7745,
+   "replace": true,
+   "line": "|Rough| day, huh? Well, here. Courtesy of the Sixth Avenue Friendlies.",
+   "ko": "|힘든| 하루였지? / 자, 여기. / 6번가 친구들이 주는 거야.",
    "before": [
-    "Peppa and her friends each take a sack and choose a slide.",
-    "페파와 친구들은 각자 자루를 하나씩 들고 / 미끄럼틀을 골라요."
+    "",
+    ""
    ],
    "after": [
-    "The fabric slide is even rougher and slower.",
-    "천 미끄럼틀은 훨씬 더 거칠고 더 느려요."
+    "",
+    ""
    ],
-   "exEn": "too |rough|",
-   "exKo": "너무 |거친|",
-   "context": "어느 미끄럼틀이 가장 빠른지 실험해 봐요."
+   "exEn": "|rough| day",
+   "exKo": "|거친| 하루",
+   "context": "곤란한 일을 겪은 친구를 위로해요."
   },
   {
    "n": 437,
-   "video": "53PtlzrDjGI",
-   "start": 6532,
-   "end": 6541,
-   "cue": 6535,
-   "line": "Stack the |soft| blocks to make a wall.",
-   "ko": "|부드러운| 블록을 쌓아서 / 벽을 만드세요.",
+   "video": "13kojHv4BV4",
+   "start": 386,
+   "end": 396,
+   "cue": 391,
+   "replace": true,
+   "line": "Sleep in your nice, |soft|, snuggly... warm bed.",
+   "ko": "멋지고 |부드럽고| 포근한... / 따뜻한 침대에서 자렴.",
    "before": [
-    "This is the wall-building ride.",
-    "이것은 벽 쌓기 놀이 기구예요."
+    "Come on, JoJo. Here, JoJo. Go back to sleep.",
+    "이리 와, 조조. / 여기, 조조. 다시 자렴."
    ],
    "after": [
-    "Hurry up, Mummy!",
-    "서둘러요, 엄마!"
+    "",
+    ""
    ],
-   "exEn": "the |soft| blocks",
-   "exKo": "|부드러운| 블록",
-   "context": "놀이공원에서 블록으로 벽을 쌓는 놀이를 해요."
+   "exEn": "nice, |soft| bed",
+   "exKo": "멋지고 |부드러운| 침대",
+   "context": "동생을 다시 재우려고 침대로 데려가요."
   },
   {
    "n": 438,
@@ -283,23 +308,24 @@
   },
   {
    "n": 445,
-   "video": "haBBMpRV1k8",
-   "start": 3601,
-   "end": 3621,
-   "cue": 3607,
-   "line": "But the plastic slide is very |smooth|, so it is very fast.",
-   "ko": "하지만 플라스틱 미끄럼틀은 아주 |매끄러워서|, / 아주 빨라요.",
+   "video": "0vbD8tg28D0",
+   "start": 21541,
+   "end": 21556,
+   "cue": 21547,
+   "replace": true,
+   "line": "Horace Horsecollar. Oh, he's so |smooth| and graceful. And I love his music.",
+   "ko": "호레이스 호스칼라. / 오, 그는 정말 |부드럽고| 우아해. / 그리고 그의 음악도 좋아.",
    "before": [
-    "The fabric slide is even rougher and slower.",
-    "천 미끄럼틀은 훨씬 더 거칠고 더 느려요."
+    "Someone like, say, your favorite dancer.",
+    "예를 들어, / 가장 좋아하는 춤꾼 같은 사람이요."
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "very |smooth|",
-   "exKo": "아주 |매끄러운|",
-   "context": "미끄럼틀 실험에서 가장 빠른 미끄럼틀을 찾아내요."
+   "exEn": "so |smooth| and graceful",
+   "exKo": "정말 |부드럽고| 우아한",
+   "context": "가장 좋아하는 춤꾼에 대해 이야기해요."
   },
   {
    "n": 449,
@@ -323,11 +349,6 @@
   }
  ],
  "skipped": [
-  {
-   "n": 431,
-   "word": "bitter",
-   "reason": "쓴맛 뜻 장면 없음. bitter conflict/struggle/end처럼 비유적 쓰임뿐"
-  },
   {
    "n": 439,
    "word": "objective",

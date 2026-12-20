@@ -1,206 +1,589 @@
 {
  "day": 21,
  "clips": [
-  {"n": 601, "video": "0nOeFSgiADc", "start": 3646, "end": 3654, "cue": 3648,
+  {
+   "n": 601,
+   "video": "0nOeFSgiADc",
+   "start": 3646,
+   "end": 3654,
+   "cue": 3648,
    "line": "Here, |take| this treasure.",
    "ko": "자, 이 보물을 |받아|.",
-   "before": ["You have the heart of a hero, my princess.", "너는 영웅의 마음을 가졌어, / 나의 공주야."],
-   "after": ["It's really magic.", "이건 진짜 마법이야."],
-   "exEn": "|take| this treasure", "exKo": "이 보물을 |받다|",
-   "context": "겁먹은 공주에게 마법 보물을 건네주는 장면이에요."},
-  {"n": 602, "video": "0nOeFSgiADc", "start": 1103, "end": 1108, "cue": 1103,
+   "before": [
+    "You have the heart of a hero, my princess.",
+    "너는 영웅의 마음을 가졌어, / 나의 공주야."
+   ],
+   "after": [
+    "It's really magic.",
+    "이건 진짜 마법이야."
+   ],
+   "exEn": "|take| this treasure",
+   "exKo": "이 보물을 |받다|",
+   "context": "겁먹은 공주에게 마법 보물을 건네주는 장면이에요."
+  },
+  {
+   "n": 602,
+   "video": "0nOeFSgiADc",
+   "start": 1103,
+   "end": 1108,
+   "cue": 1103,
    "line": "What would you like to |order|?",
    "ko": "무엇을 |주문|하시겠어요?",
-   "before": ["", ""],
-   "after": ["And do you like my dad?", "그리고 우리 아빠를 좋아하세요?"],
-   "exEn": "like to |order|", "exKo": "|주문|하고 싶다",
-   "context": "식당 놀이를 하며 손님에게 주문을 받아요."},
-  {"n": 603, "video": "p7rdqG8ZzK0", "start": 45816, "end": 45823, "cue": 45816,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "And do you like my dad?",
+    "그리고 우리 아빠를 좋아하세요?"
+   ],
+   "exEn": "like to |order|",
+   "exKo": "|주문|하고 싶다",
+   "context": "식당 놀이를 하며 손님에게 주문을 받아요."
+  },
+  {
+   "n": 603,
+   "video": "p7rdqG8ZzK0",
+   "start": 45816,
+   "end": 45823,
+   "cue": 45816,
    "line": "And who was supposed to |cook| the food?",
    "ko": "그럼 누가 / 음식을 |요리하기|로 했지?",
-   "before": ["I thought you were, dear.", "난 당신이 하는 줄 알았어, 여보."],
-   "after": ["This wedding needs saving fast.", "이 결혼식은 / 빨리 구해 줘야겠어."],
-   "exEn": "|cook| the food", "exKo": "음식을 |요리하다|",
-   "context": "결혼식 준비를 서로 미루다 빠진 일들을 깨닫는 장면이에요."},
-  {"n": 605, "video": "Iv59e3QopC4", "start": 8724, "end": 8735, "cue": 8727,
+   "before": [
+    "I thought you were, dear.",
+    "난 당신이 하는 줄 알았어, 여보."
+   ],
+   "after": [
+    "This wedding needs saving fast.",
+    "이 결혼식은 / 빨리 구해 줘야겠어."
+   ],
+   "exEn": "|cook| the food",
+   "exKo": "음식을 |요리하다|",
+   "context": "결혼식 준비를 서로 미루다 빠진 일들을 깨닫는 장면이에요."
+  },
+  {
+   "n": 605,
+   "video": "Iv59e3QopC4",
+   "start": 8724,
+   "end": 8735,
+   "cue": 8727,
    "line": "At least stay for lunch at our |buffet| of many lands.",
    "ko": "적어도 점심은 드시고 가세요 / 여러 나라 음식이 있는 저희 |뷔페|에서.",
-   "before": ["Oh, no. We are not interested.", "아, 아니요. 우리는 관심 없어요."],
-   "after": ["You can visit the entire world on a single dinner plate.", "온 세계를 여행할 수 있어요 / 접시 하나 위에서."],
-   "exEn": "at our |buffet|", "exKo": "우리 |뷔페|에서",
-   "context": "호텔 직원이 떠나려는 손님을 붙잡으며 식당을 권해요."},
-  {"n": 606, "video": "0nOeFSgiADc", "start": 3219, "end": 3232, "cue": 3225,
+   "before": [
+    "Oh, no. We are not interested.",
+    "아, 아니요. 우리는 관심 없어요."
+   ],
+   "after": [
+    "You can visit the entire world on a single dinner plate.",
+    "온 세계를 여행할 수 있어요 / 접시 하나 위에서."
+   ],
+   "exEn": "at our |buffet|",
+   "exKo": "우리 |뷔페|에서",
+   "context": "호텔 직원이 떠나려는 손님을 붙잡으며 식당을 권해요."
+  },
+  {
+   "n": 606,
+   "video": "0nOeFSgiADc",
+   "start": 3219,
+   "end": 3232,
+   "cue": 3225,
    "line": "Mermaid |waiter|, may I have a pie, please?",
    "ko": "인어 |웨이터|님, / 파이 하나 주시겠어요?",
-   "before": ["And we can be mermaids.", "그리고 우리는 인어가 되는 거야."],
-   "after": ["Oh, yes. I'll just cook it.", "아, 네. 바로 요리해 드릴게요."],
-   "exEn": "mermaid |waiter|", "exKo": "인어 |웨이터|",
-   "context": "인어 식당 놀이를 하며 음식을 주문하는 장면이에요."},
-  {"n": 607, "video": "0vbD8tg28D0", "start": 7001, "end": 7006, "cue": 7001,
+   "before": [
+    "And we can be mermaids.",
+    "그리고 우리는 인어가 되는 거야."
+   ],
+   "after": [
+    "Oh, yes. I'll just cook it.",
+    "아, 네. 바로 요리해 드릴게요."
+   ],
+   "exEn": "mermaid |waiter|",
+   "exKo": "인어 |웨이터|",
+   "context": "인어 식당 놀이를 하며 음식을 주문하는 장면이에요."
+  },
+  {
+   "n": 607,
+   "video": "0vbD8tg28D0",
+   "start": 7001,
+   "end": 7006,
+   "cue": 7001,
    "line": "But you haven't had |dessert| yet.",
    "ko": "하지만 아직 |디저트|를 안 드셨잖아요.",
-   "before": ["Leaving so soon?", "벌써 가시려고요?"],
-   "after": ["", ""],
-   "exEn": "haven't had |dessert|", "exKo": "|디저트|를 안 먹었다",
-   "context": "식사 도중 손님들이 일어나자 주인이 붙잡는 장면이에요."},
-  {"n": 608, "video": "eKLi73Igr_g", "start": 56, "end": 67, "cue": 59,
+   "before": [
+    "Leaving so soon?",
+    "벌써 가시려고요?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "haven't had |dessert|",
+   "exKo": "|디저트|를 안 먹었다",
+   "context": "식사 도중 손님들이 일어나자 주인이 붙잡는 장면이에요."
+  },
+  {
+   "n": 608,
+   "video": "eKLi73Igr_g",
+   "start": 56,
+   "end": 67,
+   "cue": 59,
    "line": "First, we place our |napkins| on our laps, and then we pour our tea.",
    "ko": "먼저 |냅킨|을 무릎 위에 놓고, / 그다음에 차를 따라요.",
-   "before": ["Now that everything's ready, we can take our seats.", "이제 다 준비됐으니 / 자리에 앉아도 돼요."],
-   "after": ["May I?", "제가 따라도 될까요?"],
-   "exEn": "place our |napkins|", "exKo": "|냅킨|을 놓다",
-   "context": "우아한 티 파티의 예절을 차례대로 알려 줘요."},
-  {"n": 609, "video": "LtHLUjVjRv4", "start": 4343, "end": 4350, "cue": 4343,
-   "line": "|Set| the table for lunch.",
-   "ko": "점심 식탁을 |차리는| 거야.",
-   "before": ["Maybe just one more mission.", "임무를 딱 하나만 더 해 볼까."],
-   "after": ["I can do that.", "그건 할 수 있어요."],
-   "exEn": "|set| the table", "exKo": "식탁을 |차리다|",
-   "context": "마지막 임무로 상 차리기를 맡기는 장면이에요."},
-  {"n": 610, "video": "p7rdqG8ZzK0", "start": 49566, "end": 49578, "cue": 49570,
+   "before": [
+    "Now that everything's ready, we can take our seats.",
+    "이제 다 준비됐으니 / 자리에 앉아도 돼요."
+   ],
+   "after": [
+    "May I?",
+    "제가 따라도 될까요?"
+   ],
+   "exEn": "place our |napkins|",
+   "exKo": "|냅킨|을 놓다",
+   "context": "우아한 티 파티의 예절을 차례대로 알려 줘요."
+  },
+  {
+   "n": 609,
+   "video": "1ZQIqNJPBuE",
+   "start": 1011,
+   "end": 1021,
+   "cue": 1015,
+   "replace": true,
+   "line": "We better |set| up this escultura - this sculpture - so we'll have time to hang the New Year's Eve ball.",
+   "ko": "이 조각상을 / 얼른 |세워 놓는| 게 좋겠어, / 그래야 새해 전날 공을 / 매달 시간이 생기지.",
+   "before": [
+    "The ball! I almost forgot!",
+    "공! 깜빡할 뻔했네!"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|set| up this sculpture",
+   "exKo": "이 조각상을 |놓다|",
+   "context": "새해맞이 준비로 바쁘게 움직여요."
+  },
+  {
+   "n": 610,
+   "video": "p7rdqG8ZzK0",
+   "start": 49566,
+   "end": 49578,
+   "cue": 49570,
    "line": "Goofy, can you and your friends |deliver| my painting to the gallery for tonight's grand presentation?",
    "ko": "구피, 너와 친구들이 / 내 그림을 미술관에 |배달해| 줄 수 있니 / 오늘 밤 성대한 발표회를 위해?",
-   "before": ["I will be right over.", "내가 바로 갈게."],
-   "after": ["No problem.", "문제없어요."],
-   "exEn": "|deliver| my painting", "exKo": "내 그림을 |배달하다|",
-   "context": "화가가 급히 나가면서 그림 운반을 부탁하는 장면이에요."},
-  {"n": 611, "video": "Rlx1yXhMhYo", "start": 2237, "end": 2243, "cue": 2237,
+   "before": [
+    "I will be right over.",
+    "내가 바로 갈게."
+   ],
+   "after": [
+    "No problem.",
+    "문제없어요."
+   ],
+   "exEn": "|deliver| my painting",
+   "exKo": "내 그림을 |배달하다|",
+   "context": "화가가 급히 나가면서 그림 운반을 부탁하는 장면이에요."
+  },
+  {
+   "n": 611,
+   "video": "Rlx1yXhMhYo",
+   "start": 2237,
+   "end": 2243,
+   "cue": 2237,
    "line": "Let's |wipe| the table clean.",
    "ko": "식탁을 깨끗이 |닦자|.",
-   "before": ["", ""],
-   "after": ["And put our aprons on!", "그리고 앞치마를 두르자!"],
-   "exEn": "|wipe| the table", "exKo": "식탁을 |닦다|",
-   "context": "피자를 만들기 전에 준비를 해요."},
-  {"n": 612, "video": "1fGpkbfo3Ns", "start": 1125, "end": 1136, "cue": 1129,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "And put our aprons on!",
+    "그리고 앞치마를 두르자!"
+   ],
+   "exEn": "|wipe| the table",
+   "exKo": "식탁을 |닦다|",
+   "context": "피자를 만들기 전에 준비를 해요."
+  },
+  {
+   "n": 612,
+   "video": "1fGpkbfo3Ns",
+   "start": 1125,
+   "end": 1136,
+   "cue": 1129,
    "line": "Danny Dog is using buttons and drinking |straws|.",
    "ko": "대니 도그는 단추와 |빨대|를 쓰고 있어요.",
-   "before": ["I'm making a butterfly mask!", "난 나비 가면을 만들고 있어!"],
-   "after": ["I'm making a robot mask!", "난 로봇 가면을 만들고 있어!"],
-   "exEn": "drinking |straws|", "exKo": "마시는 |빨대|",
-   "context": "아이들이 저마다 다른 재료로 가면을 만드는 장면이에요."},
-  {"n": 613, "video": "Iv59e3QopC4", "start": 10766, "end": 10771, "cue": 10768,
+   "before": [
+    "I'm making a butterfly mask!",
+    "난 나비 가면을 만들고 있어!"
+   ],
+   "after": [
+    "I'm making a robot mask!",
+    "난 로봇 가면을 만들고 있어!"
+   ],
+   "exEn": "drinking |straws|",
+   "exKo": "마시는 |빨대|",
+   "context": "아이들이 저마다 다른 재료로 가면을 만드는 장면이에요."
+  },
+  {
+   "n": 613,
+   "video": "Iv59e3QopC4",
+   "start": 10766,
+   "end": 10771,
+   "cue": 10768,
    "line": "Did you want a |bite|?",
    "ko": "|한입| 드실래요?",
-   "before": ["Launchpad!", "런치패드!"],
-   "after": ["", ""],
-   "exEn": "want a |bite|", "exKo": "|한입| 먹고 싶다",
-   "context": "유적 앞에서 눈총을 받자 먹던 것을 권해요."},
-  {"n": 614, "video": "0vbD8tg28D0", "start": 17340, "end": 17346, "cue": 17340,
+   "before": [
+    "Launchpad!",
+    "런치패드!"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "want a |bite|",
+   "exKo": "|한입| 먹고 싶다",
+   "context": "유적 앞에서 눈총을 받자 먹던 것을 권해요."
+  },
+  {
+   "n": 614,
+   "video": "0vbD8tg28D0",
+   "start": 17340,
+   "end": 17346,
+   "cue": 17340,
    "line": "It looks like I |spilled| my lunch.",
    "ko": "내 점심을 |쏟은| 것처럼 보여.",
-   "before": ["", ""],
-   "after": ["I don't want to show that in the art show.", "그걸 미술 전시회에 내고 싶지 않아."],
-   "exEn": "|spilled| my lunch", "exKo": "점심을 |쏟았다|",
-   "context": "완성된 그림을 보고 실망해서 말해요."},
-  {"n": 615, "video": "UOctVeOug9k", "start": 8716, "end": 8726, "cue": 8720,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "I don't want to show that in the art show.",
+    "그걸 미술 전시회에 내고 싶지 않아."
+   ],
+   "exEn": "|spilled| my lunch",
+   "exKo": "점심을 |쏟았다|",
+   "context": "완성된 그림을 보고 실망해서 말해요."
+  },
+  {
+   "n": 615,
+   "video": "UOctVeOug9k",
+   "start": 8716,
+   "end": 8726,
+   "cue": 8720,
    "line": "So, Clover, do you have any |special| talents?",
    "ko": "그럼 클로버, / 너는 |특별한| 재주가 있니?",
-   "before": ["And let's get ready for the big show.", "그리고 큰 공연을 준비하자."],
-   "after": ["Besides my natural good looks and charm?", "타고난 잘생긴 외모와 매력 말고?"],
-   "exEn": "|special| talents", "exKo": "|특별한| 재주",
-   "context": "공연을 앞두고 토끼 클로버에게 장기를 물어봐요."},
-  {"n": 616, "video": "OEp8_8vl7eI", "start": 1109, "end": 1117, "cue": 1110,
+   "before": [
+    "And let's get ready for the big show.",
+    "그리고 큰 공연을 준비하자."
+   ],
+   "after": [
+    "Besides my natural good looks and charm?",
+    "타고난 잘생긴 외모와 매력 말고?"
+   ],
+   "exEn": "|special| talents",
+   "exKo": "|특별한| 재주",
+   "context": "공연을 앞두고 토끼 클로버에게 장기를 물어봐요."
+  },
+  {
+   "n": 616,
+   "video": "OEp8_8vl7eI",
+   "start": 1109,
+   "end": 1117,
+   "cue": 1110,
    "line": "On the |rare| occasion that I do something wrong, I'll be sure to tell you.",
    "ko": "|드문| 경우지만 / 제가 뭔가 잘못하면, / 꼭 말씀드릴게요.",
-   "before": ["So will I.", "저도 그럴게요."],
-   "after": ["Good.", "좋아."],
-   "exEn": "the |rare| occasion", "exKo": "|드문| 경우",
-   "context": "거짓말을 들킨 뒤 부모님께 앞으로 정직하겠다고 약속하는 장면이에요."},
-  {"n": 618, "video": "0vbD8tg28D0", "start": 10239, "end": 10246, "cue": 10240,
+   "before": [
+    "So will I.",
+    "저도 그럴게요."
+   ],
+   "after": [
+    "Good.",
+    "좋아."
+   ],
+   "exEn": "the |rare| occasion",
+   "exKo": "|드문| 경우",
+   "context": "거짓말을 들킨 뒤 부모님께 앞으로 정직하겠다고 약속하는 장면이에요."
+  },
+  {
+   "n": 617,
+   "video": "dJZ9CSbGueU",
+   "start": 173,
+   "end": 182,
+   "cue": 173,
+   "line": "One of the food myths Dr Spector questioned was counting |calories| - the units which measure the amount of energy food provides.",
+   "ko": "스펙터 박사가 의문을 제기한 음식 속설 중 하나는 / |칼로리| 계산이었어요 / - 음식이 주는 에너지의 양을 재는 단위요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "counting |calories|",
+   "exKo": "|칼로리| 계산",
+   "context": "다이어트에 관해 흔히 믿는 말들이 사실인지 따져 봐요."
+  },
+  {
+   "n": 618,
+   "video": "0vbD8tg28D0",
+   "start": 10239,
+   "end": 10246,
+   "cue": 10240,
    "line": "How are we going to |serve| tea without any tea?",
    "ko": "어떻게 차를 |대접하죠| / 차가 하나도 없는데?",
-   "before": ["Of course.", "물론이지요."],
-   "after": ["There's more to the ceremony than tea.", "다도에는 차 말고도 더 많은 것이 있어요."],
-   "exEn": "|serve| tea", "exKo": "차를 |대접하다|",
-   "context": "다도 행사를 앞두고 차가 없어서 걱정하는 장면이에요."},
-  {"n": 619, "video": "PNWu3Gct3Ps", "start": 16616, "end": 16620, "cue": 16616,
+   "before": [
+    "Of course.",
+    "물론이지요."
+   ],
+   "after": [
+    "There's more to the ceremony than tea.",
+    "다도에는 차 말고도 더 많은 것이 있어요."
+   ],
+   "exEn": "|serve| tea",
+   "exKo": "차를 |대접하다|",
+   "context": "다도 행사를 앞두고 차가 없어서 걱정하는 장면이에요."
+  },
+  {
+   "n": 619,
+   "video": "PNWu3Gct3Ps",
+   "start": 16616,
+   "end": 16620,
+   "cue": 16616,
    "line": "I work for |tips|.",
    "ko": "저는 |팁|을 받고 일해요.",
-   "before": ["Amazing, right?", "굉장하죠?"],
-   "after": ["", ""],
-   "exEn": "work for |tips|", "exKo": "|팁|을 받고 일하다",
-   "context": "관광객에게 신기한 물건을 보여 준 뒤 넌지시 말해요."},
-  {"n": 620, "video": "S6vTpKRvm2w", "start": 27484, "end": 27493, "cue": 27489,
+   "before": [
+    "Amazing, right?",
+    "굉장하죠?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "work for |tips|",
+   "exKo": "|팁|을 받고 일하다",
+   "context": "관광객에게 신기한 물건을 보여 준 뒤 넌지시 말해요."
+  },
+  {
+   "n": 620,
+   "video": "S6vTpKRvm2w",
+   "start": 27484,
+   "end": 27493,
+   "cue": 27489,
    "line": "I could sure use an oily |beverage|.",
    "ko": "기름진 |음료| 한 잔이 정말 필요한데.",
-   "before": ["Warning, oil level low.", "경고, 오일 잔량이 부족합니다."],
-   "after": ["", ""],
-   "exEn": "an oily |beverage|", "exKo": "기름진 |음료|",
-   "context": "기름이 떨어져 가는 로봇이 혼잣말을 해요."},
-  {"n": 621, "video": "Iv59e3QopC4", "start": 12692, "end": 12696, "cue": 12692,
+   "before": [
+    "Warning, oil level low.",
+    "경고, 오일 잔량이 부족합니다."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "an oily |beverage|",
+   "exKo": "기름진 |음료|",
+   "context": "기름이 떨어져 가는 로봇이 혼잣말을 해요."
+  },
+  {
+   "n": 621,
+   "video": "Iv59e3QopC4",
+   "start": 12692,
+   "end": 12696,
+   "cue": 12692,
    "line": "I got a |refill| on the way out.",
    "ko": "나오는 길에 |리필| 받았어.",
-   "before": ["What?", "왜?"],
-   "after": ["It's encouraged.", "그러라고 권하던데."],
-   "exEn": "got a |refill|", "exKo": "|리필|을 받았다",
-   "context": "말다툼을 구경하며 간식을 먹다가 시선을 받고 말해요."},
-  {"n": 622, "video": "Rlx1yXhMhYo", "start": 7199, "end": 7206, "cue": 7201,
+   "before": [
+    "What?",
+    "왜?"
+   ],
+   "after": [
+    "It's encouraged.",
+    "그러라고 권하던데."
+   ],
+   "exEn": "got a |refill|",
+   "exKo": "|리필|을 받았다",
+   "context": "말다툼을 구경하며 간식을 먹다가 시선을 받고 말해요."
+  },
+  {
+   "n": 622,
+   "video": "Rlx1yXhMhYo",
+   "start": 7199,
+   "end": 7206,
+   "cue": 7201,
    "line": "Grampy Rabbit is |wrapping| the present.",
    "ko": "그램피 래빗이 선물을 |포장하고| 있어요.",
-   "before": ["I just need to wrap it up.", "이제 포장만 하면 돼."],
-   "after": ["Finished!", "다 됐다!"],
-   "exEn": "|wrapping| the present", "exKo": "선물을 |포장하는|",
-   "context": "아주 큰 선물을 만든 뒤 마무리하는 장면이에요."},
-  {"n": 623, "video": "PNWu3Gct3Ps", "start": 2544, "end": 2550, "cue": 2545,
+   "before": [
+    "I just need to wrap it up.",
+    "이제 포장만 하면 돼."
+   ],
+   "after": [
+    "Finished!",
+    "다 됐다!"
+   ],
+   "exEn": "|wrapping| the present",
+   "exKo": "선물을 |포장하는|",
+   "context": "아주 큰 선물을 만든 뒤 마무리하는 장면이에요."
+  },
+  {
+   "n": 623,
+   "video": "PNWu3Gct3Ps",
+   "start": 2544,
+   "end": 2550,
+   "cue": 2545,
    "line": "'Cause he had a very big |bill|.",
    "ko": "왜냐하면 |계산서|가 아주 컸거든.",
-   "before": ["I don't care.", "관심 없어."],
-   "after": ["", ""],
-   "exEn": "a very big |bill|", "exKo": "아주 큰 |계산서|",
-   "context": "펠리컨이 식당에서 쫓겨난 까닭을 묻는 수수께끼의 답으로, bill의 두 뜻 '계산서'와 '부리'를 이용해 농담해요."},
-  {"n": 624, "video": "0vbD8tg28D0", "start": 18843, "end": 18854, "cue": 18848,
+   "before": [
+    "I don't care.",
+    "관심 없어."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a very big |bill|",
+   "exKo": "아주 큰 |계산서|",
+   "context": "펠리컨이 식당에서 쫓겨난 까닭을 묻는 수수께끼의 답으로, bill의 두 뜻 '계산서'와 '부리'를 이용해 농담해요."
+  },
+  {
+   "n": 624,
+   "video": "0vbD8tg28D0",
+   "start": 18843,
+   "end": 18854,
+   "cue": 18848,
    "line": "See? 42 orders |total|.",
    "ko": "봤지? |합계| 42건의 주문이야.",
-   "before": ["Not when we brought you lots of orders for your banana bread.", "그럴 필요 없지 / 우리가 주문을 잔뜩 받아 왔는데 / 네 바나나 빵 주문을."],
-   "after": ["What?", "뭐라고?"],
-   "exEn": "42 orders |total|", "exKo": "|합계| 42건의 주문",
-   "context": "짐을 싸려던 친구에게 주문을 한가득 가져다줘요."},
-  {"n": 625, "video": "0vbD8tg28D0", "start": 1529, "end": 1541, "cue": 1531,
+   "before": [
+    "Not when we brought you lots of orders for your banana bread.",
+    "그럴 필요 없지 / 우리가 주문을 잔뜩 받아 왔는데 / 네 바나나 빵 주문을."
+   ],
+   "after": [
+    "What?",
+    "뭐라고?"
+   ],
+   "exEn": "42 orders |total|",
+   "exKo": "|합계| 42건의 주문",
+   "context": "짐을 싸려던 친구에게 주문을 한가득 가져다줘요."
+  },
+  {
+   "n": 625,
+   "video": "0vbD8tg28D0",
+   "start": 1529,
+   "end": 1541,
+   "cue": 1531,
    "line": "The secret |ingredient| is exactly eight drops of spicy hot sauce.",
    "ko": "비밀 |재료|는 / 매운 핫소스 정확히 여덟 방울이야.",
-   "before": ["Mm. Smells delish.", "음. 냄새가 맛있네."],
-   "after": ["Mama says spicy makes it nicy.", "엄마가 그러셨어 / 매워야 맛있다고."],
-   "exEn": "the secret |ingredient|", "exKo": "비밀 |재료|",
-   "context": "칠리 요리 대회에 나갈 음식의 비법을 알려 줘요."},
-  {"n": 626, "video": "PNWu3Gct3Ps", "start": 10918, "end": 10926, "cue": 10918,
+   "before": [
+    "Mm. Smells delish.",
+    "음. 냄새가 맛있네."
+   ],
+   "after": [
+    "Mama says spicy makes it nicy.",
+    "엄마가 그러셨어 / 매워야 맛있다고."
+   ],
+   "exEn": "the secret |ingredient|",
+   "exKo": "비밀 |재료|",
+   "context": "칠리 요리 대회에 나갈 음식의 비법을 알려 줘요."
+  },
+  {
+   "n": 626,
+   "video": "PNWu3Gct3Ps",
+   "start": 10918,
+   "end": 10926,
+   "cue": 10918,
    "line": "Might we |recommend| one of the various attractions at the mystery fair?",
    "ko": "저희가 |추천해| 드려도 될까요 / 여러 놀이 기구 중 하나를 / 미스터리 축제에 있는?",
-   "before": ["Definitely. Definitely.", "그럼요. 그럼요."],
-   "after": ["You know what?", "그거 알아?"],
-   "exEn": "might we |recommend|", "exKo": "|추천해도| 될까요",
-   "context": "지쳐 보이는 사람에게 쉬어 가라며 놀이 기구를 권해요."},
-  {"n": 627, "video": "p_j3zzO5uvM", "start": 5176, "end": 5185, "cue": 5176,
+   "before": [
+    "Definitely. Definitely.",
+    "그럼요. 그럼요."
+   ],
+   "after": [
+    "You know what?",
+    "그거 알아?"
+   ],
+   "exEn": "might we |recommend|",
+   "exKo": "|추천해도| 될까요",
+   "context": "지쳐 보이는 사람에게 쉬어 가라며 놀이 기구를 권해요."
+  },
+  {
+   "n": 627,
+   "video": "p_j3zzO5uvM",
+   "start": 5176,
+   "end": 5185,
+   "cue": 5176,
    "line": "Nothing like a relaxing day at the spa to work up an |appetite|.",
    "ko": "스파에서 느긋하게 보낸 하루만 한 게 없지 / |식욕|을 돋우는 데는.",
-   "before": ["", ""],
-   "after": ["Hey, is my hot dog ready?", "이봐, 내 핫도그 다 됐어?"],
-   "exEn": "work up an |appetite|", "exKo": "|식욕|을 돋우다",
-   "context": "스파를 즐기고 나서 배가 고파져 음식을 찾아요."},
-  {"n": 628, "video": "Rlx1yXhMhYo", "start": 2571, "end": 2579, "cue": 2574,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Hey, is my hot dog ready?",
+    "이봐, 내 핫도그 다 됐어?"
+   ],
+   "exEn": "work up an |appetite|",
+   "exKo": "|식욕|을 돋우다",
+   "context": "스파를 즐기고 나서 배가 고파져 음식을 찾아요."
+  },
+  {
+   "n": 628,
+   "video": "Rlx1yXhMhYo",
+   "start": 2571,
+   "end": 2579,
+   "cue": 2574,
    "line": "Okay! We're |ready to| go!",
    "ko": "좋아! 우리는 시작할 |준비가 됐어|!",
-   "before": ["Yes!", "네!"],
-   "after": ["Lights!", "조명!"],
-   "exEn": "|ready to| go", "exKo": "시작할 |준비가 된|",
-   "context": "촬영을 시작하기 직전에 외치는 장면이에요."},
-  {"n": 629, "video": "S6vTpKRvm2w", "start": 31922, "end": 31929, "cue": 31922,
+   "before": [
+    "Yes!",
+    "네!"
+   ],
+   "after": [
+    "Lights!",
+    "조명!"
+   ],
+   "exEn": "|ready to| go",
+   "exKo": "시작할 |준비가 된|",
+   "context": "촬영을 시작하기 직전에 외치는 장면이에요."
+  },
+  {
+   "n": 629,
+   "video": "S6vTpKRvm2w",
+   "start": 31922,
+   "end": 31929,
+   "cue": 31922,
    "line": "I've been |waiting for| you to ask me.",
    "ko": "네가 물어봐 주기를 |기다리고| 있었어.",
-   "before": ["Well, of course.", "음, 물론이지."],
-   "after": ["I mean, even if you asked someone else, I'd still have to go with you.", "그러니까, 네가 다른 사람에게 물어봤더라도 / 난 어차피 너와 가야 했을 거야."],
-   "exEn": "|waiting for| you", "exKo": "너를 |기다리는|",
-   "context": "댄스파티에 같이 가자는 말을 듣고 기쁘게 대답해요."},
-  {"n": 630, "video": "S6vTpKRvm2w", "start": 12936, "end": 12947, "cue": 12943,
+   "before": [
+    "Well, of course.",
+    "음, 물론이지."
+   ],
+   "after": [
+    "I mean, even if you asked someone else, I'd still have to go with you.",
+    "그러니까, 네가 다른 사람에게 물어봤더라도 / 난 어차피 너와 가야 했을 거야."
+   ],
+   "exEn": "|waiting for| you",
+   "exKo": "너를 |기다리는|",
+   "context": "댄스파티에 같이 가자는 말을 듣고 기쁘게 대답해요."
+  },
+  {
+   "n": 630,
+   "video": "S6vTpKRvm2w",
+   "start": 12936,
+   "end": 12947,
+   "cue": 12943,
    "line": "We |either| need more days of summer |or| more of us.",
    "ko": "우리는 |둘 중 하나|가 필요해 / 여름날이 더 많거나 / 우리가 더 많거나.",
-   "before": ["Summer doesn't last forever, and we've got too many plans for just the two of us.", "여름은 영원히 계속되지 않고, / 우리 둘이서만 하기엔 계획이 너무 많아."],
-   "after": ["What's this?", "이게 뭐지?"],
-   "exEn": "|either| need more days", "exKo": "더 많은 날이 필요하|거나|",
-   "context": "여름 방학 계획이 너무 많아서 해결책을 궁리하는 장면이에요."}
+   "before": [
+    "Summer doesn't last forever, and we've got too many plans for just the two of us.",
+    "여름은 영원히 계속되지 않고, / 우리 둘이서만 하기엔 계획이 너무 많아."
+   ],
+   "after": [
+    "What's this?",
+    "이게 뭐지?"
+   ],
+   "exEn": "|either| need more days",
+   "exKo": "더 많은 날이 필요하|거나|",
+   "context": "여름 방학 계획이 너무 많아서 해결책을 궁리하는 장면이에요."
+  }
  ],
- "skipped": [
-  {"n": 617, "word": "calorie", "reason": "자막 전체에 calorie가 한 번도 나오지 않음"}
- ],
+ "skipped": [],
  "notes": [
   "623 bill: 계산서 뜻으로만 쓰인 장면은 없음(나머지는 전부 새 부리나 사람 이름 Bill). 고른 장면은 '계산서/부리' 두 뜻을 이용한 말장난이며, 바로 앞 질문(Why did the pelican get kicked out of the restaurant?)은 before에 넣지 못함",
   "615 special: 카드 첫 뜻(특별한 것, 특별 메뉴)이 아니라 형용사 '특별한'으로 쓰임",

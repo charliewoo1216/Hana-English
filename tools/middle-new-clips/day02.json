@@ -1,0 +1,277 @@
+{
+ "day": 2,
+ "clips": [
+  {
+   "n": 35,
+   "video": "uE9Ik3ISYBc",
+   "start": 41,
+   "end": 55,
+   "cue": 41,
+   "line": "More than half of all adults, and a third of children, teenagers and young adults around the world are predicted to be |overweight| or obese by 2050.",
+   "ko": "전체 성인의 절반 이상, / 그리고 전 세계 어린이, 십대, 청년의 3분의 1이 / 2050년까지 |과체중|이나 비만이 될 것으로 예측돼요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "The findings come from a new study of global data.",
+    "이 결과는 / 전 세계 자료를 다룬 새 연구에서 나왔어요."
+   ],
+   "exEn": "be |overweight|",
+   "exKo": "|과체중|이 되다",
+   "context": "세계적으로 비만 인구가 늘어날 것이라는 뉴스를 전해요."
+  },
+  {
+   "n": 38,
+   "video": "MrCklBFENkQ",
+   "start": 11,
+   "end": 22,
+   "cue": 12,
+   "line": "And can I say Dan, you're looking very |slim| - it looks like your diet is working!",
+   "ko": "그리고 댄, 이 말 해도 될까요, / 아주 |날씬해| 보여요 / - 다이어트가 효과가 있나 봐요!",
+   "before": [
+    "Hello.",
+    "안녕하세요."
+   ],
+   "after": [
+    "This is my normal figure - and I have not been on a diet.",
+    "이게 원래 제 몸매예요 / - 다이어트한 적 없어요."
+   ],
+   "exEn": "looking very |slim|",
+   "exKo": "아주 |날씬해| 보이는",
+   "context": "방송을 시작하며 진행자끼리 몸매 이야기로 농담을 주고받아요."
+  },
+  {
+   "n": 40,
+   "video": "gJ_QQeeYOJQ",
+   "start": 395,
+   "end": 402,
+   "cue": 398,
+   "replace": true,
+   "line": "I said... you have a |lovely| home.",
+   "ko": "제 말은... / 집이 정말 |아름답다|고요.",
+   "before": [
+    "What was that, dear?",
+    "뭐라고 했니, 얘야?"
+   ],
+   "after": [
+    "Oh, thank you.",
+    "어머, 고마워요."
+   ],
+   "exEn": "a |lovely| home",
+   "exKo": "|아름다운| 집",
+   "context": "손님으로 간 집을 칭찬해요."
+  },
+  {
+   "n": 44,
+   "video": "PNWu3Gct3Ps",
+   "start": 25354,
+   "end": 25359,
+   "cue": 25354,
+   "replace": true,
+   "line": "Take me back, Wendy. My arms are too |skinny| to keep holding this boom box forever.",
+   "ko": "다시 받아 줘, 웬디. / 내 팔이 너무 |깡말라서| / 이 카세트를 계속 / 들고 있을 수가 없어.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "too |skinny|",
+   "exKo": "너무 |깡마른|",
+   "context": "카세트를 머리 위로 든 채 사과하는 장면을 흉내 내요."
+  },
+  {
+   "n": 45,
+   "video": "0vbD8tg28D0",
+   "start": 4318,
+   "end": 4326,
+   "cue": 4321,
+   "replace": true,
+   "line": "This dress should |fit| much better.",
+   "ko": "이 드레스가 / 훨씬 더 |잘 맞을| 거예요.",
+   "before": [
+    "Good morning, Princess Clarabelle. Happy Coronation Day.",
+    "안녕하세요, 클라라벨 공주님. / 즐거운 대관식 날이에요."
+   ],
+   "after": [
+    "Now, let's get you dressed.",
+    "자, 옷을 입어 봐요."
+   ],
+   "exEn": "|fit| much better",
+   "exKo": "훨씬 더 |잘 맞다|",
+   "context": "대관식 날 공주에게 새 드레스를 입혀 줘요."
+  },
+  {
+   "n": 46,
+   "video": "j918PoWWaB0",
+   "start": 57,
+   "end": 65,
+   "cue": 57,
+   "replace": true,
+   "line": "Let's start with the |muscular| system. Your muscular system is made of, well, muscles.",
+   "ko": "|근육| 계통부터 시작해 봐요. / 근육 계통은 / 음, 근육으로 이루어져 있어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |muscular| system",
+   "exKo": "|근육| 계통",
+   "context": "몸이 움직이려면 어떤 기관이 함께 일하는지 설명해요."
+  },
+  {
+   "n": 47,
+   "video": "mZZVdQyYwg0",
+   "start": 255,
+   "end": 263,
+   "cue": 259,
+   "replace": true,
+   "line": "Although genetically identical, one twin was overweight, while the other twin was skinny, or very |thin|.",
+   "ko": "유전적으로는 똑같지만, / 쌍둥이 중 한 명은 과체중이었고, / 다른 한 명은 깡마른, 즉 아주 |여윈| 몸이었어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "very |thin|",
+   "exKo": "아주 |여윈|",
+   "context": "일란성 쌍둥이인데도 몸무게가 크게 달랐던 연구를 소개해요."
+  },
+  {
+   "n": 48,
+   "video": "PNWu3Gct3Ps",
+   "start": 10820,
+   "end": 10826,
+   "cue": 10823,
+   "replace": true,
+   "line": "Are you following us around? And why are you |bald|? What's that all about?",
+   "ko": "우리를 따라다니는 거예요? / 그리고 왜 |대머리|예요? / 그건 또 뭐예요?",
+   "before": [
+    "I've seen you before. What's your deal?",
+    "전에 본 적 있어요. / 대체 뭐예요?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "why are you |bald|",
+   "exKo": "왜 |대머리|예요",
+   "context": "수상한 사람에게 이것저것 캐물어요."
+  },
+  {
+   "n": 50,
+   "video": "_iOBJ6YWjrs",
+   "start": 69,
+   "end": 76,
+   "cue": 69,
+   "replace": true,
+   "line": "Check it out, we have all the materials and supplies we need to make our tie-|dye| shirt.",
+   "ko": "이것 봐요, / 홀치기 |염색| 티셔츠를 만드는 데 / 필요한 재료와 준비물이 / 다 있어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "tie-|dye| shirt",
+   "exKo": "홀치기 |염색| 티셔츠",
+   "context": "티셔츠를 직접 염색해 보려고 준비해요."
+  },
+  {
+   "n": 51,
+   "video": "S6vTpKRvm2w",
+   "start": 24016,
+   "end": 24028,
+   "cue": 24021,
+   "replace": true,
+   "line": "It harnesses the horned frog's unpleasant |appearance| to render its target ugly.",
+   "ko": "이건 뿔개구리의 / 불쾌한 |외모|를 이용해서 / 겨냥한 대상을 / 못생기게 만들어.",
+   "before": [
+    "So, I invented this, my Ugly-inator.",
+    "그래서, 내가 이걸 발명했지, / 못생기게 만드는 기계야."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "unpleasant |appearance|",
+   "exKo": "불쾌한 |외모|",
+   "context": "악당이 이상한 발명품을 소개해요."
+  },
+  {
+   "n": 58,
+   "video": "AesgRREuCQI",
+   "start": 10,
+   "end": 23,
+   "cue": 12,
+   "replace": true,
+   "line": "The word conjures |images| of knights in armor, kings and queens, and battles.",
+   "ko": "이 단어는 떠올리게 해요 / 갑옷 입은 기사, 왕과 왕비, 전투의 |이미지|를.",
+   "before": [
+    "Castles.",
+    "성."
+   ],
+   "after": [
+    "But what makes something a castle?",
+    "그런데 무엇이 / 어떤 건물을 성으로 만들까요?"
+   ],
+   "exEn": "conjures |images|",
+   "exKo": "|이미지|를 떠올리게 하다",
+   "context": "성이라는 말을 들으면 떠오르는 모습으로 이야기를 시작해요."
+  },
+  {
+   "n": 59,
+   "video": "NPHMvmQe8kA",
+   "start": 1151,
+   "end": 1157,
+   "cue": 1153,
+   "replace": true,
+   "line": "Gosh, I hope I |grow up| to be as smart and perceptive as you, Father.",
+   "ko": "와, 저도 |자라서| / 아버지처럼 똑똑하고 눈치 빠른 사람이 / 되면 좋겠어요.",
+   "before": [
+    "All right, all right, you got me.",
+    "알았어요, 알았어요, 들켰네요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|grow up| to be",
+   "exKo": "|자라서| ~이 되다",
+   "context": "아이가 아빠를 장난스럽게 추켜세워요."
+  },
+  {
+   "n": 60,
+   "video": "z9TIlM96lT8",
+   "start": 12,
+   "end": 25,
+   "cue": 16,
+   "replace": true,
+   "line": "I mean some animals only eat plants, others just eat other animals, and some creatures eat |both| plants |and| meat.",
+   "ko": "그러니까 어떤 동물은 식물만 먹고, / 다른 동물은 다른 동물만 먹고, / 어떤 생물은 식물|과| 고기를 / |둘 다| 먹어요.",
+   "before": [
+    "But have you ever wondered why we eat?",
+    "그런데 우리가 왜 먹는지 / 궁금했던 적 있나요?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|both| plants |and| meat",
+   "exKo": "식물|과| 고기 |둘 다|",
+   "context": "동물마다 먹는 것이 다르다는 이야기로 시작해요."
+  }
+ ],
+ "skipped": []
+}

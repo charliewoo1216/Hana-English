@@ -1,0 +1,152 @@
+{
+ "day": 4,
+ "clips": [
+  {
+   "n": 93,
+   "video": "HlvK6DLwCz4",
+   "start": 143,
+   "end": 148,
+   "cue": 144,
+   "replace": true,
+   "line": "Hi Kamri. I'm Cody Goldhahn, mechanical |engineer|.",
+   "ko": "안녕, 캠리. / 나는 기계 |기술자| 코디 골드한이야.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "How can I help you?",
+    "무엇을 도와줄까?"
+   ],
+   "exEn": "mechanical |engineer|",
+   "exKo": "기계 |기술자|",
+   "context": "3D 프린터를 설명해 줄 기술자가 자기소개를 해요."
+  },
+  {
+   "n": 96,
+   "video": "S6vTpKRvm2w",
+   "start": 31036,
+   "end": 31043,
+   "cue": 31039,
+   "replace": true,
+   "line": "Where have you been all day? I was at the |dentist|.",
+   "ko": "하루 종일 어디 있었어? / |치과|에 갔었어.",
+   "before": [
+    "Hey, Candace. Oh, there you are, guys.",
+    "안녕, 캔디스. / 아, 너희 거기 있었구나."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "at the |dentist|",
+   "exKo": "|치과|에",
+   "context": "하루 동안 어디 있었는지 서로 물어봐요."
+  },
+  {
+   "n": 99,
+   "video": "PNWu3Gct3Ps",
+   "start": 18045,
+   "end": 18055,
+   "cue": 18048,
+   "replace": true,
+   "line": "What seems to be the problem, |officers|?",
+   "ko": "무슨 문제라도 있나요, |경관|님들?",
+   "before": [
+    "Uh-oh.",
+    "이런."
+   ],
+   "after": [
+    "Now, there better be a darn good explanation for this.",
+    "자, 이 일에 대해 / 제대로 된 설명이 있어야 할 거예요."
+   ],
+   "exEn": "the problem, |officers|",
+   "exKo": "문제, |경관|님들",
+   "context": "경찰에게 차를 세우게 된 장면이에요."
+  },
+  {
+   "n": 105,
+   "video": "lVFXbzzm1Bw",
+   "start": 343,
+   "end": 352,
+   "cue": 343,
+   "line": "What's needed more than individual |businessmen| and women is collective effort - a group of people acting together to achieve a common goal.",
+   "ko": "개별 |사업가|들보다 더 필요한 것은 / 공동의 노력이에요 / - 공통의 목표를 이루려고 함께 움직이는 사람들이요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "individual |businessmen|",
+   "exKo": "개별 |사업가|들",
+   "context": "개발도상국의 문제를 풀려면 무엇이 필요한지 이야기해요."
+  },
+  {
+   "n": 115,
+   "video": "0vbD8tg28D0",
+   "start": 14955,
+   "end": 14964,
+   "cue": 14957,
+   "replace": true,
+   "line": "I'm an |astronaut|. All systems go. Blast off.",
+   "ko": "나는 |우주비행사|야. / 모든 장치 준비 완료. / 발사.",
+   "before": [
+    "I get to stay in this room. Awesome.",
+    "내가 이 방에서 지내는구나. / 멋지다."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "an |astronaut|",
+   "exKo": "|우주비행사|",
+   "context": "우주 테마 방에 들어가 우주비행사 놀이를 해요."
+  },
+  {
+   "n": 116,
+   "video": "PNWu3Gct3Ps",
+   "start": 2909,
+   "end": 2918,
+   "cue": 2909,
+   "replace": true,
+   "line": "Well, |detective|, it seems you've really quacked the case.",
+   "ko": "글쎄, |탐정| 양반, / 정말로 사건을 해결한 것 같군.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "Well, |detective|",
+   "exKo": "자, |탐정| 양반",
+   "context": "오리가 범인이었다며 탐정에게 농담을 해요."
+  },
+  {
+   "n": 119,
+   "video": "p7rdqG8ZzK0",
+   "start": 28053,
+   "end": 28058,
+   "cue": 28053,
+   "replace": true,
+   "line": "Oh, Mickey, you can't give up. Like you always say, nobody can |be good at| everything.",
+   "ko": "오, 미키, 포기하면 안 돼. / 네가 늘 말하듯이, / 누구도 모든 걸 |잘할| 수는 없어.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|be good at| everything",
+   "exKo": "모든 걸 |잘하다|",
+   "context": "자신 없어하는 미키를 미니가 격려해요."
+  }
+ ],
+ "skipped": []
+}

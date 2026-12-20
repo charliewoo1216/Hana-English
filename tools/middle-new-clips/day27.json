@@ -1,128 +1,401 @@
 {
  "day": 27,
  "clips": [
-  {"n": 782, "video": "p7rdqG8ZzK0", "start": 20745, "end": 20757, "cue": 20748,
+  {
+   "n": 782,
+   "video": "p7rdqG8ZzK0",
+   "start": 20745,
+   "end": 20757,
+   "cue": 20748,
    "line": "How about helping me plow the |field| so we can plant new crops?",
    "ko": "나를 도와 |밭|을 가는 건 어때 / 새 작물을 심을 수 있게?",
-   "before": ["Mickey, is there anything I can do?", "미키, 내가 할 수 있는 일 있어?"],
-   "after": ["Maybe Chompers here can help, too.", "여기 촘퍼스도 도울 수 있을 거야."],
-   "exEn": "plow the |field|", "exKo": "|밭|을 갈다",
-   "context": "농장 일을 돕고 싶어 하는 친구에게 할 일을 알려 줘요."},
-  {"n": 784, "video": "0vbD8tg28D0", "start": 16208, "end": 16222, "cue": 16210,
+   "before": [
+    "Mickey, is there anything I can do?",
+    "미키, 내가 할 수 있는 일 있어?"
+   ],
+   "after": [
+    "Maybe Chompers here can help, too.",
+    "여기 촘퍼스도 도울 수 있을 거야."
+   ],
+   "exEn": "plow the |field|",
+   "exKo": "|밭|을 갈다",
+   "context": "농장 일을 돕고 싶어 하는 친구에게 할 일을 알려 줘요."
+  },
+  {
+   "n": 784,
+   "video": "0vbD8tg28D0",
+   "start": 16208,
+   "end": 16222,
+   "cue": 16210,
    "line": "Why, you're the most special |horse| to me, and you always will be.",
    "ko": "있잖니, 너는 나에게 가장 특별한 |말|이야, / 그리고 언제나 그럴 거야.",
-   "before": ["Oh, Penelope, there's no reason to misbehave because of jealousy.", "오, 퍼넬러피, 말썽 부릴 이유가 없단다 / 질투 때문에."],
-   "after": ["But that doesn't mean I can't like other horses, too.", "하지만 그렇다고 해서 / 내가 다른 말들도 좋아하면 안 되는 건 아니야."],
-   "exEn": "the most special |horse|", "exKo": "가장 특별한 |말|",
-   "context": "질투하는 말을 주인이 다정하게 달래는 장면이에요."},
-  {"n": 787, "video": "PNWu3Gct3Ps", "start": 99, "end": 108, "cue": 105,
+   "before": [
+    "Oh, Penelope, there's no reason to misbehave because of jealousy.",
+    "오, 퍼넬러피, 말썽 부릴 이유가 없단다 / 질투 때문에."
+   ],
+   "after": [
+    "But that doesn't mean I can't like other horses, too.",
+    "하지만 그렇다고 해서 / 내가 다른 말들도 좋아하면 안 되는 건 아니야."
+   ],
+   "exEn": "the most special |horse|",
+   "exKo": "가장 특별한 |말|",
+   "context": "질투하는 말을 주인이 다정하게 달래는 장면이에요."
+  },
+  {
+   "n": 787,
+   "video": "PNWu3Gct3Ps",
+   "start": 99,
+   "end": 108,
+   "cue": 105,
    "line": "And there's a |goat| on my bed.",
    "ko": "그리고 내 침대 위에 |염소|가 있어.",
-   "before": ["Check out all my splinters.", "내 손에 박힌 가시들 좀 봐."],
-   "after": ["Hey, friend.", "안녕, 친구."],
-   "exEn": "a |goat| on my bed", "exKo": "내 침대 위의 |염소|",
-   "context": "새로 지내게 된 다락방을 둘러보는 장면이에요."},
-  {"n": 788, "video": "0nOeFSgiADc", "start": 1503, "end": 1507, "cue": 1503,
+   "before": [
+    "Check out all my splinters.",
+    "내 손에 박힌 가시들 좀 봐."
+   ],
+   "after": [
+    "Hey, friend.",
+    "안녕, 친구."
+   ],
+   "exEn": "a |goat| on my bed",
+   "exKo": "내 침대 위의 |염소|",
+   "context": "새로 지내게 된 다락방을 둘러보는 장면이에요."
+  },
+  {
+   "n": 788,
+   "video": "0nOeFSgiADc",
+   "start": 1503,
+   "end": 1507,
+   "cue": 1503,
    "line": "Was that a |pig|?",
    "ko": "방금 그거 |돼지|였어?",
-   "before": ["", ""],
-   "after": ["No. No. I'm still asleep.", "아니. 아니야. 난 아직 자고 있어."],
-   "exEn": "a |pig|", "exKo": "|돼지| 한 마리",
-   "context": "자는 척하던 아이가 무심코 낸 소리를 들키는 장면이에요."},
-  {"n": 789, "video": "S6vTpKRvm2w", "start": 23166, "end": 23174, "cue": 23170,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "No. No. I'm still asleep.",
+    "아니. 아니야. 난 아직 자고 있어."
+   ],
+   "exEn": "a |pig|",
+   "exKo": "|돼지| 한 마리",
+   "context": "자는 척하던 아이가 무심코 낸 소리를 들키는 장면이에요."
+  },
+  {
+   "n": 789,
+   "video": "S6vTpKRvm2w",
+   "start": 23166,
+   "end": 23174,
+   "cue": 23170,
    "line": "You skate like a water |buffalo|.",
    "ko": "넌 |물소|처럼 스케이트를 타는구나.",
-   "before": ["Anytime, anywhere.", "언제든, 어디서든."],
-   "after": ["Hi, Jeremy.", "안녕, 제러미."],
-   "exEn": "like a water |buffalo|", "exKo": "|물소|처럼",
-   "context": "두 할머니가 스케이트 실력을 두고 티격태격하는 장면이에요."},
-  {"n": 790, "video": "p7rdqG8ZzK0", "start": 20480, "end": 20488, "cue": 20481,
+   "before": [
+    "Anytime, anywhere.",
+    "언제든, 어디서든."
+   ],
+   "after": [
+    "Hi, Jeremy.",
+    "안녕, 제러미."
+   ],
+   "exEn": "like a water |buffalo|",
+   "exKo": "|물소|처럼",
+   "context": "두 할머니가 스케이트 실력을 두고 티격태격하는 장면이에요."
+  },
+  {
+   "n": 790,
+   "video": "p7rdqG8ZzK0",
+   "start": 20480,
+   "end": 20488,
+   "cue": 20481,
    "line": "And Donald, you're going to go plant seeds for the |crops|.",
    "ko": "그리고 도널드, 너는 가서 씨앗을 심어 줘 / |농작물|을 키울.",
-   "before": ["I'll check on the chickens.", "나는 닭들을 살펴볼게."],
-   "after": ["I'm on board.", "좋아, 할게."],
-   "exEn": "seeds for the |crops|", "exKo": "|농작물|의 씨앗",
-   "context": "농장을 되살리려고 각자 할 일을 나누는 장면이에요."},
-  {"n": 791, "video": "UOctVeOug9k", "start": 25985, "end": 25998, "cue": 25985,
+   "before": [
+    "I'll check on the chickens.",
+    "나는 닭들을 살펴볼게."
+   ],
+   "after": [
+    "I'm on board.",
+    "좋아, 할게."
+   ],
+   "exEn": "seeds for the |crops|",
+   "exKo": "|농작물|의 씨앗",
+   "context": "농장을 되살리려고 각자 할 일을 나누는 장면이에요."
+  },
+  {
+   "n": 791,
+   "video": "UOctVeOug9k",
+   "start": 25985,
+   "end": 25998,
+   "cue": 25985,
    "line": "Through the |meadow|, it said, but it didn't say exactly how to get through the meadow.",
    "ko": "|초원|을 지나라고, 지도가 말했지, / 하지만 정확히 말하지는 않았잖니 / 초원을 어떻게 지나가는지.",
-   "before": ["Oh, quite sure.", "오, 확실하고말고."],
-   "after": ["Maybe we took a wrong turn.", "우리가 길을 잘못 든 것 같아요."],
-   "exEn": "through the |meadow|", "exKo": "|초원|을 지나서",
-   "context": "지도와 다른 길로 가면서 괜찮다고 우기는 장면이에요."},
-  {"n": 794, "video": "Iv59e3QopC4", "start": 11099, "end": 11110, "cue": 11099,
+   "before": [
+    "Oh, quite sure.",
+    "오, 확실하고말고."
+   ],
+   "after": [
+    "Maybe we took a wrong turn.",
+    "우리가 길을 잘못 든 것 같아요."
+   ],
+   "exEn": "through the |meadow|",
+   "exKo": "|초원|을 지나서",
+   "context": "지도와 다른 길로 가면서 괜찮다고 우기는 장면이에요."
+  },
+  {
+   "n": 794,
+   "video": "Iv59e3QopC4",
+   "start": 11099,
+   "end": 11110,
+   "cue": 11099,
    "line": "If we skip meals and start |harvesting| right now, maybe he'll bring us a full hour of sun tomorrow.",
    "ko": "우리가 식사를 거르고 / 지금 바로 |수확하기| 시작하면, / 어쩌면 그분이 내일은 / 꼬박 한 시간 동안 해를 가져다주실지 몰라.",
-   "before": ["Great day, everyone.", "좋은 날입니다, 여러분."],
-   "after": ["You know, a mummy doesn't actually bring you the sun, right?", "있잖아요, 미라가 실제로 해를 가져다주는 건 아니에요, 알죠?"],
-   "exEn": "start |harvesting|", "exKo": "|수확하기| 시작하다",
-   "context": "해를 조금이라도 더 얻으려고 사람들이 일을 서두르려는 장면이에요."},
-  {"n": 796, "video": "S6vTpKRvm2w", "start": 3169, "end": 3178, "cue": 3169,
+   "before": [
+    "Great day, everyone.",
+    "좋은 날입니다, 여러분."
+   ],
+   "after": [
+    "You know, a mummy doesn't actually bring you the sun, right?",
+    "있잖아요, 미라가 실제로 해를 가져다주는 건 아니에요, 알죠?"
+   ],
+   "exEn": "start |harvesting|",
+   "exKo": "|수확하기| 시작하다",
+   "context": "해를 조금이라도 더 얻으려고 사람들이 일을 서두르려는 장면이에요."
+  },
+  {
+   "n": 796,
+   "video": "S6vTpKRvm2w",
+   "start": 3169,
+   "end": 3178,
+   "cue": 3169,
    "line": "Mom, they're driving a herd of |cattle| right through downtown.",
    "ko": "엄마, 쟤네가 |소| 떼를 몰고 있어요 / 시내 한복판으로.",
-   "before": ["They're so going to get it.", "쟤네 이번엔 진짜 혼날 거야."],
-   "after": ["Well, um, I'm a little busy, sweetie.", "글쎄, 음, 엄마가 지금 좀 바쁘단다, 얘야."],
-   "exEn": "a herd of |cattle|", "exKo": "|소| 떼",
-   "context": "누나가 동생들이 벌인 일을 엄마에게 전화로 이르는 장면이에요."},
-  {"n": 797, "video": "_lMkyBg5rbw", "start": 1744, "end": 1751, "cue": 1747,
+   "before": [
+    "They're so going to get it.",
+    "쟤네 이번엔 진짜 혼날 거야."
+   ],
+   "after": [
+    "Well, um, I'm a little busy, sweetie.",
+    "글쎄, 음, 엄마가 지금 좀 바쁘단다, 얘야."
+   ],
+   "exEn": "a herd of |cattle|",
+   "exKo": "|소| 떼",
+   "context": "누나가 동생들이 벌인 일을 엄마에게 전화로 이르는 장면이에요."
+  },
+  {
+   "n": 797,
+   "video": "_lMkyBg5rbw",
+   "start": 1744,
+   "end": 1751,
+   "cue": 1747,
    "line": "It looks like a pit where a turtle |lays| its eggs.",
    "ko": "구덩이처럼 보여 / 거북이가 알을 |낳는|.",
-   "before": ["Come on, pups.", "가자, 강아지들."],
-   "after": ["", ""],
-   "exEn": "|lays| its eggs", "exKo": "알을 |낳는다|",
-   "context": "모래밭에서 발견한 구덩이가 무엇인지 알아보는 장면이에요."},
-  {"n": 799, "video": "YBf9Enamu1E", "start": 23687, "end": 23702, "cue": 23694,
+   "before": [
+    "Come on, pups.",
+    "가자, 강아지들."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|lays| its eggs",
+   "exKo": "알을 |낳는다|",
+   "context": "모래밭에서 발견한 구덩이가 무엇인지 알아보는 장면이에요."
+  },
+  {
+   "n": 799,
+   "video": "YBf9Enamu1E",
+   "start": 23687,
+   "end": 23702,
+   "cue": 23694,
    "line": "Maybe we ought to help |Shepherd| Sam with his chores to make up for what we did.",
    "ko": "우리가 |양치기| 샘의 일을 도와야 할 것 같아 / 우리가 한 짓을 갚으려면.",
-   "before": ["Yeah, we didn't mean to cause so much trouble.", "맞아요, 이렇게 큰 말썽을 일으킬 생각은 아니었어요."],
-   "after": ["Then can we go trick-or-treating?", "그러고 나면 사탕 받으러 가도 돼요?"],
-   "exEn": "help |Shepherd| Sam", "exKo": "|양치기| 샘을 돕다",
-   "context": "말썽을 부린 늑대들이 잘못을 뉘우치는 장면이에요."},
-  {"n": 802, "video": "53PtlzrDjGI", "start": 6390, "end": 6403, "cue": 6392,
-   "line": "The children have arrived at Grandpa Pig's |orchard|.",
-   "ko": "아이들이 도착했어요 / 할아버지 돼지의 |과수원|에.",
-   "before": ["Land ahoy!", "육지가 보인다!"],
-   "after": ["The game is to get that treasure without being caught.", "이 놀이는 저 보물을 가져오는 거야 / 들키지 않고."],
-   "exEn": "Grandpa Pig's |orchard|", "exKo": "할아버지 돼지의 |과수원|",
-   "context": "해적 놀이를 하는 아이들이 보물이 있는 곳에 닿아요."},
-  {"n": 803, "video": "1fGpkbfo3Ns", "start": 298, "end": 309, "cue": 300,
-   "line": "We need to go to my |shed|!",
-   "ko": "내 |창고|로 가야겠구나!",
-   "before": ["Yes, please!", "네, 좋아요!"],
-   "after": ["Grandpa is always making little things in his shed.", "할아버지는 늘 창고에서 자잘한 것들을 만드신단다."],
-   "exEn": "go to my |shed|", "exKo": "내 |창고|로 가다",
-   "context": "할아버지가 재미있는 것을 보여 주겠다며 아이들을 데려가요."},
-  {"n": 804, "video": "p7rdqG8ZzK0", "start": 2206, "end": 2214, "cue": 2206,
+   "before": [
+    "Yeah, we didn't mean to cause so much trouble.",
+    "맞아요, 이렇게 큰 말썽을 일으킬 생각은 아니었어요."
+   ],
+   "after": [
+    "Then can we go trick-or-treating?",
+    "그러고 나면 사탕 받으러 가도 돼요?"
+   ],
+   "exEn": "help |Shepherd| Sam",
+   "exKo": "|양치기| 샘을 돕다",
+   "context": "말썽을 부린 늑대들이 잘못을 뉘우치는 장면이에요."
+  },
+  {
+   "n": 802,
+   "video": "UOctVeOug9k",
+   "start": 11059,
+   "end": 11070,
+   "cue": 11064,
+   "replace": true,
+   "line": "Now first we're off to the |orchard| for a little apple picking.",
+   "ko": "자, 먼저 / 사과를 좀 따러 / |과수원|에 가요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Remember how much fun we used to have apple picking?",
+    "사과 따기가 얼마나 재미있었는지 / 기억나요?"
+   ],
+   "exEn": "off to the |orchard|",
+   "exKo": "|과수원|에 가다",
+   "context": "어릴 때 하던 놀이를 다시 해 보러 가요."
+  },
+  {
+   "n": 803,
+   "video": "0vbD8tg28D0",
+   "start": 5387,
+   "end": 5396,
+   "cue": 5391,
+   "replace": true,
+   "line": "Students will be here soon. You can saddle up the horses at the saddle |shed|.",
+   "ko": "학생들이 곧 올 거예요. / 안장 |창고|에서 / 말에 안장을 얹으면 돼요.",
+   "before": [
+    "Well, I'll be on my way.",
+    "그럼, 저는 가 볼게요."
+   ],
+   "after": [
+    "Thanks, Happy Helpers.",
+    "고마워요, 해피 헬퍼."
+   ],
+   "exEn": "the saddle |shed|",
+   "exKo": "안장 |창고|",
+   "context": "승마 교실 준비를 도와줘요."
+  },
+  {
+   "n": 804,
+   "video": "p7rdqG8ZzK0",
+   "start": 2206,
+   "end": 2214,
+   "cue": 2206,
    "line": "Say, I have to go pick up a new horse for my |ranch| today.",
    "ko": "있잖아, 나는 오늘 새 말을 데리러 가야 해 / 내 |목장|에 둘.",
-   "before": ["Howdy, Minnie.", "안녕, 미니."],
-   "after": ["Could you girls give my students horseback riding lessons while I'm gone?", "너희가 내 학생들에게 승마 수업을 해 줄 수 있을까 / 내가 없는 동안?"],
-   "exEn": "for my |ranch|", "exKo": "내 |목장|을 위해",
-   "context": "목장 주인이 자리를 비우는 동안 일을 부탁하는 장면이에요."},
-  {"n": 809, "video": "p7rdqG8ZzK0", "start": 2496, "end": 2503, "cue": 2496,
+   "before": [
+    "Howdy, Minnie.",
+    "안녕, 미니."
+   ],
+   "after": [
+    "Could you girls give my students horseback riding lessons while I'm gone?",
+    "너희가 내 학생들에게 승마 수업을 해 줄 수 있을까 / 내가 없는 동안?"
+   ],
+   "exEn": "for my |ranch|",
+   "exKo": "내 |목장|을 위해",
+   "context": "목장 주인이 자리를 비우는 동안 일을 부탁하는 장면이에요."
+  },
+  {
+   "n": 806,
+   "video": "PXsPu1uWBng",
+   "start": 392,
+   "end": 401,
+   "cue": 396,
+   "line": "Daddy Pig looks like a |scarecrow|.",
+   "ko": "아빠 돼지는 / |허수아비| 같아요.",
+   "before": [
+    "Daddy's scared the birds away!",
+    "아빠가 새들을 / 쫓아냈어!"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "like a |scarecrow|",
+   "exKo": "|허수아비| 같은",
+   "context": "아빠가 밭에서 새를 쫓아내는 모습이 우스워요."
+  },
+  {
+   "n": 807,
+   "video": "n2aF9Hw3VsI",
+   "start": 889,
+   "end": 899,
+   "cue": 892,
+   "replace": true,
+   "line": "This was when farmers like Mr. Renkins were preparing for the |livestock| competition at the state fair.",
+   "ko": "이때는 / 렌킨스 씨 같은 농부들이 / 주 박람회의 |가축| 대회를 / 준비하던 때였어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |livestock| competition",
+   "exKo": "|가축| 대회",
+   "context": "농장 사람들이 박람회를 준비하던 이야기를 해요."
+  },
+  {
+   "n": 809,
+   "video": "p7rdqG8ZzK0",
+   "start": 2496,
+   "end": 2503,
+   "cue": 2496,
    "line": "Cuckoo-Loca, you stay here and |take care of| the kids.",
    "ko": "쿠쿠로카, 너는 여기 남아서 / 아이들을 |돌봐| 줘.",
-   "before": ["", ""],
-   "after": ["Daisy, let's go round up Penelope.", "데이지, 우리는 가서 퍼넬러피를 데려오자."],
-   "exEn": "|take care of| the kids", "exKo": "아이들을 |돌보다|",
-   "context": "말이 달아나자 누가 무엇을 할지 나누는 장면이에요."},
-  {"n": 810, "video": "RizLbny9r5E", "start": 2166, "end": 2173, "cue": 2166,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Daisy, let's go round up Penelope.",
+    "데이지, 우리는 가서 퍼넬러피를 데려오자."
+   ],
+   "exEn": "|take care of| the kids",
+   "exKo": "아이들을 |돌보다|",
+   "context": "말이 달아나자 누가 무엇을 할지 나누는 장면이에요."
+  },
+  {
+   "n": 810,
+   "video": "RizLbny9r5E",
+   "start": 2166,
+   "end": 2173,
+   "cue": 2166,
    "line": "From now on, no one |runs away| from anyone.",
    "ko": "지금부터는, 아무도 누구한테서도 |도망치지| 않는 거야.",
-   "before": ["Okay. New rule.", "좋아. 새 규칙이야."],
-   "after": ["", ""],
-   "exEn": "|runs away| from anyone", "exKo": "누구에게서 |도망치다|",
-   "context": "다툰 친구들이 화해하면서 약속을 정하는 장면이에요."}
+   "before": [
+    "Okay. New rule.",
+    "좋아. 새 규칙이야."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|runs away| from anyone",
+   "exKo": "누구에게서 |도망치다|",
+   "context": "다툰 친구들이 화해하면서 약속을 정하는 장면이에요."
+  }
  ],
  "skipped": [
-  {"n": 795, "word": "calf", "reason": "송아지 뜻 없음. 한 곳뿐인데 늪의 물고기(catfish)를 잘못 적은 것으로 보임"},
-  {"n": 798, "word": "cotton", "reason": "면 뜻 없음. cotton candy(솜사탕)이거나 자막이 깨진 곳뿐"},
-  {"n": 800, "word": "farmhouse", "reason": "자막에 나오지 않음"},
-  {"n": 801, "word": "cultivate", "reason": "자막에 나오지 않음"},
-  {"n": 805, "word": "pasture", "reason": "자막에 나오지 않음"},
-  {"n": 806, "word": "scarecrow", "reason": "한 곳뿐인데 'Scarecrow.' 한 단어만 있고 앞뒤 자막이 깨져 문장을 확정할 수 없음"},
-  {"n": 807, "word": "livestock", "reason": "자막에 나오지 않음"},
-  {"n": 808, "word": "vineyard", "reason": "자막에 나오지 않음"}
+  {
+   "n": 795,
+   "word": "calf",
+   "reason": "송아지 뜻 없음. 한 곳뿐인데 늪의 물고기(catfish)를 잘못 적은 것으로 보임"
+  },
+  {
+   "n": 798,
+   "word": "cotton",
+   "reason": "면 뜻 없음. cotton candy(솜사탕)이거나 자막이 깨진 곳뿐"
+  },
+  {
+   "n": 800,
+   "word": "farmhouse",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 801,
+   "word": "cultivate",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 805,
+   "word": "pasture",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 808,
+   "word": "vineyard",
+   "reason": "자막에 나오지 않음"
+  }
  ],
  "notes": [
   "789 buffalo: water buffalo(물소)로 쓰임. 할머니끼리 놀리는 말",

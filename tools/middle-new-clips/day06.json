@@ -1,0 +1,109 @@
+{
+ "day": 6,
+ "clips": [
+  {
+   "n": 162,
+   "video": "bwYEdYaXExw",
+   "start": 765,
+   "end": 776,
+   "cue": 767,
+   "line": "'A ham' is 'a big round bit of |pork|, usually cooked'.",
+   "ko": "'햄'은 / '크고 둥근 |돼지고기| 덩어리'예요, / 보통 익힌 것이죠.",
+   "before": [
+    "It's what boxers use to hit each other.",
+    "그건 권투 선수들이 / 서로를 칠 때 쓰는 거예요."
+   ],
+   "after": [
+    "For example, I often use it to make a sandwich.",
+    "예를 들어, 저는 그걸로 / 샌드위치를 자주 만들어요."
+   ],
+   "exEn": "a big round bit of |pork|",
+   "exKo": "크고 둥근 |돼지고기| 덩어리",
+   "context": "표현에 나오는 단어 'ham'의 뜻을 풀어 줘요."
+  },
+  {
+   "n": 164,
+   "video": "pjFlVc-EDzc",
+   "start": 234,
+   "end": 249,
+   "cue": 238,
+   "line": "Supplements are tablets you take, which contain particular nutrients that you might not get in your everyday |diet|.",
+   "ko": "보충제는 먹는 알약이에요, / 특정한 영양소가 들어 있는 / 평소 |식단|에서는 얻지 못할 수도 있는.",
+   "before": [
+    "And you may also see adverts for supplements that claim to improve sleep.",
+    "그리고 보충제 광고도 볼 수 있을 거예요 / 잠을 개선한다고 주장하는."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "your everyday |diet|",
+   "exKo": "평소 |식단|",
+   "context": "잠을 잘 자게 해 준다는 음식과 보충제에 대해 이야기해요."
+  },
+  {
+   "n": 172,
+   "video": "0vbD8tg28D0",
+   "start": 2564,
+   "end": 2578,
+   "cue": 2567,
+   "replace": true,
+   "line": "Upset? Well, of course not. Oh, a |pickle| like this is worth it.",
+   "ko": "속상하냐고요? 당연히 아니죠. / 오, 이런 |피클|이라면 / 그럴 만한 가치가 있어요.",
+   "before": [
+    "So, you're not upset?",
+    "그럼, 속상하지 않아요?"
+   ],
+   "after": [
+    "Delicious.",
+    "맛있다."
+   ],
+   "exEn": "a |pickle| like this",
+   "exKo": "이런 |피클|",
+   "context": "손에 낀 피클 병을 빼낸 뒤 피클을 맛있게 먹어요."
+  },
+  {
+   "n": 174,
+   "video": "S6vTpKRvm2w",
+   "start": 21578,
+   "end": 21585,
+   "cue": 21580,
+   "replace": true,
+   "line": "Wait a minute. What's going on? I haven't even finished my |cereal|.",
+   "ko": "잠깐만. 무슨 일이야? / 나 아직 |시리얼|도 다 못 먹었어.",
+   "before": [
+    "Hey, wait. What are you doing?",
+    "이봐, 잠깐. 뭐 하는 거야?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "finished my |cereal|",
+   "exKo": "|시리얼|을 다 먹다",
+   "context": "아침을 먹다가 갑자기 끌려가요."
+  },
+  {
+   "n": 175,
+   "video": "z9TIlM96lT8",
+   "start": 45,
+   "end": 57,
+   "cue": 50,
+   "replace": true,
+   "line": "Like you've probably heard that breakfast is the most important |meal| of the day, or you might know that runners will 'carb load' before a big race.",
+   "ko": "아마 들어 봤을 거예요 / 아침이 하루 중 가장 중요한 |식사|라는 말을요, / 또는 달리기 선수들이 큰 경주 전에 / 탄수화물을 많이 먹는다는 것도요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the most important |meal|",
+   "exKo": "가장 중요한 |식사|",
+   "context": "우리가 왜 음식을 먹어야 하는지 설명해요."
+  }
+ ],
+ "skipped": []
+}

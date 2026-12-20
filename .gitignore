@@ -9,3 +9,7 @@ web/approved-basic-updates/
 
 # 기타
 __pycache__/
+
+# 자막 창고 (원문 비공개)
+source-data/caps/
+source-data/wordcache/

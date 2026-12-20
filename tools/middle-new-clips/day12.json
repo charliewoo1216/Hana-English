@@ -1,0 +1,132 @@
+{
+ "day": 12,
+ "clips": [
+  {
+   "n": 336,
+   "video": "1ZQIqNJPBuE",
+   "start": 145,
+   "end": 152,
+   "cue": 148,
+   "replace": true,
+   "line": "And in order to continue that tradition in Sheetrock Hills, we need to |hang| up this ball for Mayor Rosa!",
+   "ko": "그리고 시트록 힐스에서 / 그 전통을 이어 가려면, / 로사 시장님을 위해 / 이 공을 |매달아야| 해요!",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Let's go, tools!",
+    "가자, 공구들아!"
+   ],
+   "exEn": "|hang| up this ball",
+   "exKo": "이 공을 |매달다|",
+   "context": "새해맞이 공을 높이 매다는 일을 맡아요."
+  },
+  {
+   "n": 337,
+   "video": "1ZQIqNJPBuE",
+   "start": 1138,
+   "end": 1143,
+   "cue": 1141,
+   "replace": true,
+   "line": "Oh, no, wait... I'm a |hammer|.",
+   "ko": "아, 아니, 잠깐... / 내가 |망치|잖아.",
+   "before": [
+    "A box! Or a shoe! Or a hammer!",
+    "상자! 아니면 신발! / 아니면 망치!"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "I'm a |hammer|",
+   "exKo": "나는 |망치|야",
+   "context": "떨어뜨릴 물건을 고르다가 망치가 자기라는 걸 깨달아요."
+  },
+  {
+   "n": 340,
+   "video": "PNWu3Gct3Ps",
+   "start": 5230,
+   "end": 5238,
+   "cue": 5230,
+   "replace": true,
+   "line": "Hey, guys. What's this? A secret |ladder| to the roof?",
+   "ko": "얘들아. 이게 뭐지? / 지붕으로 가는 비밀 |사다리|?",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "I don't think Mr. Pines would like that.",
+    "파인스 씨가 / 좋아하지 않을 것 같아."
+   ],
+   "exEn": "a secret |ladder|",
+   "exKo": "비밀 |사다리|",
+   "context": "가게에서 숨겨진 사다리를 발견해요."
+  },
+  {
+   "n": 343,
+   "video": "PNWu3Gct3Ps",
+   "start": 16199,
+   "end": 16203,
+   "cue": 16201,
+   "replace": true,
+   "line": "You broke the |drill|.",
+   "ko": "네가 |드릴|을 망가뜨렸잖아.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "I'll get a new one.",
+    "새로 하나 구해 올게."
+   ],
+   "exEn": "broke the |drill|",
+   "exKo": "|드릴|을 망가뜨리다",
+   "context": "공사 도구를 망가뜨려 다퉈요."
+  },
+  {
+   "n": 348,
+   "video": "YBf9Enamu1E",
+   "start": 10629,
+   "end": 10636,
+   "cue": 10631,
+   "replace": true,
+   "line": "Well, I'm going to |sweep| you out of here.",
+   "ko": "그럼, 너희를 여기서 / |쓸어| 내 버릴 거야.",
+   "before": [
+    "What? There's magic hands in my broom, too?",
+    "뭐야? / 내 빗자루에도 마법 손이 있어?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|sweep| you out",
+   "exKo": "너를 |쓸어| 내다",
+   "context": "빗자루를 들고 성가신 손들을 내쫓으려 해요."
+  },
+  {
+   "n": 352,
+   "video": "Iv59e3QopC4",
+   "start": 24267,
+   "end": 24272,
+   "cue": 24267,
+   "replace": true,
+   "line": "Yearly |polishing| of the money in the bin is a necessary expenditure. I may be filthy rich, but I'm not unsanitary.",
+   "ko": "금고 안 돈을 해마다 |닦는| 건 / 꼭 필요한 지출이야. / 나는 엄청난 부자일지 몰라도, / 지저분하진 않아.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "yearly |polishing|",
+   "exKo": "해마다 |닦기|",
+   "context": "부자 할아버지가 돈을 닦는 데 돈을 쓴다고 말해요."
+  }
+ ],
+ "skipped": []
+}

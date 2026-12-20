@@ -1,0 +1,151 @@
+{
+ "day": 11,
+ "clips": [
+  {
+   "n": 304,
+   "video": "Syjls_1iUzE",
+   "start": 907,
+   "end": 917,
+   "cue": 911,
+   "replace": true,
+   "line": "And now I'm so excited for you to meet two of my newest friends, who work in a |hospital|. Just like my mom.",
+   "ko": "이제 제 새 친구 두 명을 / 소개하게 되어 정말 기뻐요, / |병원|에서 일하는 분들이에요. / 우리 엄마처럼요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "work in a |hospital|",
+   "exKo": "|병원|에서 일하다",
+   "context": "병원에서 일하는 의사와 간호사를 소개해요."
+  },
+  {
+   "n": 305,
+   "video": "p7rdqG8ZzK0",
+   "start": 30645,
+   "end": 30652,
+   "cue": 30647,
+   "replace": true,
+   "line": "I'm good. I'm all good. Us |museum| guards are built tough.",
+   "ko": "괜찮아요. 다 괜찮아요. / 우리 |박물관| 경비원들은 / 튼튼하거든요.",
+   "before": [
+    "What? Are you okay?",
+    "뭐예요? 괜찮아요?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|museum| guards",
+   "exKo": "|박물관| 경비원",
+   "context": "넘어진 박물관 경비원이 괜찮다고 말해요."
+  },
+  {
+   "n": 307,
+   "video": "PNWu3Gct3Ps",
+   "start": 18347,
+   "end": 18353,
+   "cue": 18347,
+   "replace": true,
+   "line": "Hello, |police station|. Yeah, I forgot to tell him about my tax fraud.",
+   "ko": "여보세요, |경찰서|죠. / 네, 제 세금 사기 얘기를 / 깜빡하고 안 했네요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "Hello, |police station|",
+   "exKo": "여보세요, |경찰서|",
+   "context": "엉뚱한 아저씨가 경찰서에 전화를 걸어요."
+  },
+  {
+   "n": 315,
+   "video": "13kojHv4BV4",
+   "start": 59,
+   "end": 69,
+   "cue": 62,
+   "replace": true,
+   "line": "When the big hand and the little hand both point |straight| up, then I can wish everyone a bonne année.",
+   "ko": "큰 바늘과 작은 바늘이 / 둘 다 |똑바로| 위를 가리키면, / 그때 모두에게 / 새해 인사를 할 수 있어요.",
+   "before": [
+    "I'm begging you to let me stay up till midnight.",
+    "제발 / 자정까지 깨어 있게 해 주세요."
+   ],
+   "after": [
+    "That's French for \"happy New Year.\"",
+    "그건 프랑스어로 / '새해 복 많이 받으세요'라는 뜻이에요."
+   ],
+   "exEn": "point |straight| up",
+   "exKo": "|똑바로| 위를 가리키다",
+   "context": "새해 자정까지 깨어 있고 싶다고 졸라요."
+  },
+  {
+   "n": 319,
+   "video": "PNWu3Gct3Ps",
+   "start": 724,
+   "end": 734,
+   "cue": 728,
+   "replace": true,
+   "line": "Try not to hit any |pedestrians|.",
+   "ko": "|보행자|는 / 치지 않도록 해.",
+   "before": [
+    "I need the golf cart so I can save my sister from a zombie.",
+    "누나를 좀비에게서 구하려면 / 골프 카트가 필요해요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "hit any |pedestrians|",
+   "exKo": "|보행자|를 치다",
+   "context": "골프 카트를 빌려주며 조심하라고 해요."
+  },
+  {
+   "n": 320,
+   "video": "mZZVdQyYwg0",
+   "start": 1204,
+   "end": 1216,
+   "cue": 1204,
+   "line": "For example, when I walk through the perfume area of a |department store| I always feel a bit nostalgic because I can smell the perfume my first girlfriend used to wear.",
+   "ko": "예를 들어, / |백화점| 향수 코너를 지나갈 때면 / 늘 조금 옛 생각이 나요 / 첫 여자 친구가 뿌리던 향수 냄새가 나서요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "It's a powerful sensation.",
+    "강렬한 느낌이에요."
+   ],
+   "exEn": "a |department store|",
+   "exKo": "|백화점|",
+   "context": "냄새가 옛 기억을 떠올리게 하는 경험을 이야기해요."
+  },
+  {
+   "n": 328,
+   "video": "p7rdqG8ZzK0",
+   "start": 39326,
+   "end": 39334,
+   "cue": 39326,
+   "line": "Gorch, we really got lucky that Billy came along to |give| us |a ride|.",
+   "ko": "와, 정말 운이 좋았어 / 빌리가 와서 / 우리를 |태워 줘서|.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Clarabelle's going to love it.",
+    "클라라벨이 정말 좋아할 거야."
+   ],
+   "exEn": "|give| us |a ride|",
+   "exKo": "우리를 |태워 주다|",
+   "context": "지나가던 친구의 차를 얻어 타고 목적지에 도착해요."
+  }
+ ],
+ "skipped": []
+}

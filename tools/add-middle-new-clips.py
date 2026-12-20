@@ -6,6 +6,8 @@ Each day file is {"clips": [ {...}, ... ], "skipped": [ {"n":.., "word":.., "rea
    "line": "Mix the |flour| first.", "ko": "먼저 |밀가루|를 섞어.",
    "before": ["English.", "한글."], "after": ["English.", "한글."],        (either may be ["", ""])
    "exEn": "the |flour|", "exKo": "|밀가루|", "context": "장면 설명 한 줄이에요."}
+  Add "replace": true to swap out an existing clip that has no dialogue (a song or PBS clip); without it such
+  a clip is left alone.
 Source labels come from tools/middle-video-sources.json; term and meaning from the word list in web/index.html.
 """
 import json, re
@@ -53,7 +55,7 @@ def main():
             except Exception as e:
                 problems.append(f'{f.name} #{n}: {type(e).__name__} {e}'); continue
             old = clips.get(str(n))
-            if old and old.get('id') != new['id'] and not old.get('line'):
+            if old and old.get('id') != new['id'] and not old.get('line') and not c.get('replace'):
                 problems.append(f'{f.name} #{n}: word already has a different clip, left alone'); continue
             if old and old.get('wordTimes') and all(old.get(k) == new[k] for k in ('id', 'line', 'before', 'following')):
                 for k in ('wordTimes', 'start', 'end', 'contextRange'): new[k] = old[k]

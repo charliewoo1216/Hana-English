@@ -1,188 +1,582 @@
 {
  "day": 32,
  "clips": [
-  {"n": 931, "video": "p_j3zzO5uvM", "start": 29844, "end": 29855, "cue": 29848,
+  {
+   "n": 931,
+   "video": "p_j3zzO5uvM",
+   "start": 29844,
+   "end": 29855,
+   "cue": 29848,
    "line": "That's 'cause it's an |electric| car.",
    "ko": "그건 이게 |전기| 자동차라서 그래.",
-   "before": ["We're trying to gas up Mr. Bigby's new car, but there's no place to put the gas in.", "우리는 빅비 씨의 새 차에 기름을 넣으려는데, / 기름을 넣을 곳이 없어."],
-   "after": ["You charge it up, not gas it up.", "충전하는 거지, / 기름을 넣는 게 아니야."],
-   "exEn": "an |electric| car", "exKo": "|전기| 자동차",
-   "context": "주유구를 못 찾아 헤매는 친구들에게 이유를 알려 줘요."},
-  {"n": 932, "video": "p_j3zzO5uvM", "start": 32528, "end": 32534, "cue": 32528,
+   "before": [
+    "We're trying to gas up Mr. Bigby's new car, but there's no place to put the gas in.",
+    "우리는 빅비 씨의 새 차에 기름을 넣으려는데, / 기름을 넣을 곳이 없어."
+   ],
+   "after": [
+    "You charge it up, not gas it up.",
+    "충전하는 거지, / 기름을 넣는 게 아니야."
+   ],
+   "exEn": "an |electric| car",
+   "exKo": "|전기| 자동차",
+   "context": "주유구를 못 찾아 헤매는 친구들에게 이유를 알려 줘요."
+  },
+  {
+   "n": 932,
+   "video": "p_j3zzO5uvM",
+   "start": 32528,
+   "end": 32534,
+   "cue": 32528,
    "line": "So I |invented| a race based on it.",
    "ko": "그래서 나는 그걸 바탕으로 한 경주를 |발명했어|.",
-   "before": ["Love that game.", "그 게임 정말 좋아해."],
-   "after": ["", ""],
-   "exEn": "|invented| a race", "exKo": "경주를 |발명했다|",
-   "context": "좋아하던 놀이에서 새 경주를 생각해 냈다고 소개해요."},
-  {"n": 933, "video": "1fGpkbfo3Ns", "start": 38, "end": 49, "cue": 41,
-   "line": "George's clothes are washed in the washing |machine|.",
-   "ko": "조지의 옷은 세탁 |기계|에서 빨아요.",
-   "before": ["George is washed in the bath.", "조지는 욕조에서 씻어요."],
-   "after": ["We must have washed these clothes a thousand times.", "우리는 이 옷들을 천 번은 빨았을 거예요."],
-   "exEn": "the washing |machine|", "exKo": "세탁 |기계|",
-   "context": "진흙투성이가 된 조지와 옷을 씻는 장면이에요."},
-  {"n": 934, "video": "Iv59e3QopC4", "start": 23860, "end": 23866, "cue": 23860,
+   "before": [
+    "Love that game.",
+    "그 게임 정말 좋아해."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|invented| a race",
+   "exKo": "경주를 |발명했다|",
+   "context": "좋아하던 놀이에서 새 경주를 생각해 냈다고 소개해요."
+  },
+  {
+   "n": 933,
+   "video": "1ZQIqNJPBuE",
+   "start": 712,
+   "end": 720,
+   "cue": 716,
+   "replace": true,
+   "line": "Mayor Rosa wanted me to check on the snow-making |machine| you're bringing to the party.",
+   "ko": "로사 시장님이 / 파티에 가져올 / 눈 만드는 |기계|를 / 확인해 보라고 하셨어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Here it is, right here!",
+    "여기 있어요, 바로 여기!"
+   ],
+   "exEn": "snow-making |machine|",
+   "exKo": "눈 만드는 |기계|",
+   "context": "파티 준비물을 점검해요."
+  },
+  {
+   "n": 934,
+   "video": "Iv59e3QopC4",
+   "start": 23860,
+   "end": 23866,
+   "cue": 23860,
    "line": "Protocol dictates you memorize all mission-related |data|.",
    "ko": "규정에 따르면 / 너는 임무와 관련된 모든 |자료|를 외워야 해.",
-   "before": ["Come, come, 22.", "자, 자, 22번."],
-   "after": ["", ""],
-   "exEn": "mission-related |data|", "exKo": "임무와 관련된 |자료|",
-   "context": "기억나지 않는다는 요원을 규정을 들어 몰아붙여요."},
-  {"n": 935, "video": "Syjls_1iUzE", "start": 1058, "end": 1065, "cue": 1060,
+   "before": [
+    "Come, come, 22.",
+    "자, 자, 22번."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "mission-related |data|",
+   "exKo": "임무와 관련된 |자료|",
+   "context": "기억나지 않는다는 요원을 규정을 들어 몰아붙여요."
+  },
+  {
+   "n": 935,
+   "video": "Syjls_1iUzE",
+   "start": 1058,
+   "end": 1065,
+   "cue": 1060,
    "line": "And it's super |important| to keep germs from passing between you and the patient.",
    "ko": "그리고 정말 |중요해| / 세균이 옮겨 가지 않게 하는 것이 / 너와 환자 사이에서.",
-   "before": ["Couldn't have done it without them.", "그들 없이는 해내지 못했을 거예요."],
-   "after": ["", ""],
-   "exEn": "super |important|", "exKo": "정말 |중요한|",
-   "context": "치료할 때 마스크를 써야 하는 이유를 설명해요."},
-  {"n": 937, "video": "PNWu3Gct3Ps", "start": 11539, "end": 11550, "cue": 11543,
+   "before": [
+    "Couldn't have done it without them.",
+    "그들 없이는 해내지 못했을 거예요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "super |important|",
+   "exKo": "정말 |중요한|",
+   "context": "치료할 때 마스크를 써야 하는 이유를 설명해요."
+  },
+  {
+   "n": 936,
+   "video": "MrCklBFENkQ",
+   "start": 27,
+   "end": 37,
+   "cue": 29,
+   "line": "Some of this has to do with my genes - not the ones I wear - but the |cells| in my body that control my development.",
+   "ko": "이 중 일부는 제 유전자와 관련이 있어요 / - 입는 청바지 말고요 - / 제 몸속의 |세포| 말이에요 / 제 성장을 조절하는.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "That's what we'll be discussing in this programme.",
+    "그게 이번 방송에서 / 우리가 이야기할 내용이에요."
+   ],
+   "exEn": "the |cells| in my body",
+   "exKo": "내 몸속의 |세포|",
+   "context": "몸무게가 유전자와 관련 있다는 이야기를 말장난으로 시작해요."
+  },
+  {
+   "n": 937,
+   "video": "PNWu3Gct3Ps",
+   "start": 11539,
+   "end": 11550,
+   "cue": 11543,
    "line": "Hey, I'll |prove| it.",
    "ko": "야, 내가 |증명할게|.",
-   "before": ["You're going to forget about this in a day.", "넌 하루 만에 이걸 잊어버릴 거야."],
-   "after": ["See?", "봤지?"],
-   "exEn": "|prove| it", "exKo": "그것을 |증명하다|",
-   "context": "동생이 금방 잊어버릴 거라고 장담하며 보여 주려고 해요."},
-  {"n": 938, "video": "KGiQM_zjE4s", "start": 233, "end": 241, "cue": 235,
+   "before": [
+    "You're going to forget about this in a day.",
+    "넌 하루 만에 이걸 잊어버릴 거야."
+   ],
+   "after": [
+    "See?",
+    "봤지?"
+   ],
+   "exEn": "|prove| it",
+   "exKo": "그것을 |증명하다|",
+   "context": "동생이 금방 잊어버릴 거라고 장담하며 보여 주려고 해요."
+  },
+  {
+   "n": 938,
+   "video": "KGiQM_zjE4s",
+   "start": 233,
+   "end": 241,
+   "cue": 235,
    "line": "I, on the other hand, regret to |inform| you that I can't come with you after all.",
    "ko": "나는, 반면에, / 유감스럽지만 |알려| 드려요 / 결국 여러분과 함께 갈 수 없다는 걸.",
-   "before": ["You're going to hear from Daddykins.", "우리 아빠한테 한 소리 듣게 될 거야."],
-   "after": ["", ""],
-   "exEn": "regret to |inform| you", "exKo": "유감스럽지만 너에게 |알리다|",
-   "context": "여행에 함께 갈 수 없게 되었다고 정중하게 말해요."},
-  {"n": 939, "video": "p7rdqG8ZzK0", "start": 21087, "end": 21097, "cue": 21087,
+   "before": [
+    "You're going to hear from Daddykins.",
+    "우리 아빠한테 한 소리 듣게 될 거야."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "regret to |inform| you",
+   "exKo": "유감스럽지만 너에게 |알리다|",
+   "context": "여행에 함께 갈 수 없게 되었다고 정중하게 말해요."
+  },
+  {
+   "n": 939,
+   "video": "p7rdqG8ZzK0",
+   "start": 21087,
+   "end": 21097,
+   "cue": 21087,
    "line": "But I have just started a scientific |experiment| in my laboratory.",
    "ko": "하지만 나는 막 시작했단다 / 과학 |실험|을 내 실험실에서.",
-   "before": ["", ""],
-   "after": ["So, we need someone to watch over the experiment while the professor is away.", "그래서, 누군가가 필요해 / 실험을 지켜봐 줄 / 교수님이 자리를 비운 동안."],
-   "exEn": "a scientific |experiment|", "exKo": "과학 |실험|",
-   "context": "교수가 자리를 비우는 동안 도와줄 사람을 찾아요."},
-  {"n": 940, "video": "0vbD8tg28D0", "start": 681, "end": 688, "cue": 681,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "So, we need someone to watch over the experiment while the professor is away.",
+    "그래서, 누군가가 필요해 / 실험을 지켜봐 줄 / 교수님이 자리를 비운 동안."
+   ],
+   "exEn": "a scientific |experiment|",
+   "exKo": "과학 |실험|",
+   "context": "교수가 자리를 비우는 동안 도와줄 사람을 찾아요."
+  },
+  {
+   "n": 940,
+   "video": "0vbD8tg28D0",
+   "start": 681,
+   "end": 688,
+   "cue": 681,
    "line": "Now, my patented sneak and snatch |method| should get me those trophies.",
    "ko": "자, 내 특허 받은 '살금살금 낚아채기' |방법|이면 / 저 트로피들을 손에 넣을 수 있을 거야.",
-   "before": ["Oh, there's the Hall of Fame.", "오, 저기 명예의 전당이 있군."],
-   "after": ["", ""],
-   "exEn": "sneak and snatch |method|", "exKo": "살금살금 낚아채기 |방법|",
-   "context": "악당이 트로피를 훔칠 계획을 혼자 중얼거려요."},
-  {"n": 941, "video": "lBdbttgfmRw", "start": 3643, "end": 3654, "cue": 3648,
+   "before": [
+    "Oh, there's the Hall of Fame.",
+    "오, 저기 명예의 전당이 있군."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "sneak and snatch |method|",
+   "exKo": "살금살금 낚아채기 |방법|",
+   "context": "악당이 트로피를 훔칠 계획을 혼자 중얼거려요."
+  },
+  {
+   "n": 941,
+   "video": "lBdbttgfmRw",
+   "start": 3643,
+   "end": 3654,
+   "cue": 3648,
    "line": "Just eight drops of this |chemical|.",
    "ko": "이 |화학 약품|을 딱 여덟 방울만.",
-   "before": ["I've got to mix the ingredients perfectly or it won't work right.", "재료를 완벽하게 섞어야 해, / 안 그러면 제대로 작동하지 않을 거야."],
-   "after": ["", ""],
-   "exEn": "this |chemical|", "exKo": "이 |화학 약품|",
-   "context": "새 거미줄 용액을 만들려고 조심조심 재료를 넣어요."},
-  {"n": 942, "video": "1fGpkbfo3Ns", "start": 78, "end": 88, "cue": 82,
+   "before": [
+    "I've got to mix the ingredients perfectly or it won't work right.",
+    "재료를 완벽하게 섞어야 해, / 안 그러면 제대로 작동하지 않을 거야."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "this |chemical|",
+   "exKo": "이 |화학 약품|",
+   "context": "새 거미줄 용액을 만들려고 조심조심 재료를 넣어요."
+  },
+  {
+   "n": 942,
+   "video": "1fGpkbfo3Ns",
+   "start": 78,
+   "end": 88,
+   "cue": 82,
    "line": "First, we need to |measure| you.",
    "ko": "먼저, 네 치수를 |재야| 한단다.",
-   "before": ["This is a clothes shop.", "여기는 옷 가게란다."],
-   "after": ["Now hold your arms out.", "이제 팔을 쭉 뻗어 보렴."],
-   "exEn": "|measure| you", "exKo": "네 치수를 |재다|",
-   "context": "옷 가게에서 조지의 새 옷을 맞추려고 해요."},
-  {"n": 943, "video": "LtHLUjVjRv4", "start": 6098, "end": 6108, "cue": 6098,
-   "line": "A hearing loop is an amazing piece of |technology|.",
-   "ko": "히어링 루프는 놀라운 |기술|이야.",
-   "before": ["", ""],
-   "after": ["It sends everything from Miss Rabbit's microphone right into your hearing aid.", "그건 모든 소리를 보내 줘 / 미스 래빗의 마이크에서 / 곧바로 네 보청기로."],
-   "exEn": "piece of |technology|", "exKo": "하나의 |기술|",
-   "context": "보청기로 소리를 잘 듣게 해 주는 장치를 설명해요."},
-  {"n": 944, "video": "Iv59e3QopC4", "start": 8310, "end": 8318, "cue": 8312,
+   "before": [
+    "This is a clothes shop.",
+    "여기는 옷 가게란다."
+   ],
+   "after": [
+    "Now hold your arms out.",
+    "이제 팔을 쭉 뻗어 보렴."
+   ],
+   "exEn": "|measure| you",
+   "exKo": "네 치수를 |재다|",
+   "context": "옷 가게에서 조지의 새 옷을 맞추려고 해요."
+  },
+  {
+   "n": 943,
+   "video": "Iv59e3QopC4",
+   "start": 19603,
+   "end": 19613,
+   "cue": 19608,
+   "replace": true,
+   "line": "He stole my |technology|. Officer, arrest this man.",
+   "ko": "그가 내 |기술|을 훔쳤어요. / 경관님, 이 사람을 체포하세요.",
+   "before": [
+    "That's how he beat me to the punch.",
+    "그래서 나보다 먼저 / 해낸 거였어요."
+   ],
+   "after": [
+    "Is this true?",
+    "사실인가요?"
+   ],
+   "exEn": "stole my |technology|",
+   "exKo": "내 |기술|을 훔치다",
+   "context": "발명품을 도둑맞았다고 신고해요."
+  },
+  {
+   "n": 944,
+   "video": "Iv59e3QopC4",
+   "start": 8310,
+   "end": 8318,
+   "cue": 8312,
    "line": "If you'll excuse us, we have an improbably enchanted insect to |inspect|.",
    "ko": "실례지만, / 우리에겐 믿기 힘들게 마법에 걸린 곤충이 있어서요 / |조사해야| 할.",
-   "before": ["Thank you, Gladstone, for your inspiring message.", "고마워, 글래드스톤, / 감동적인 말씀."],
-   "after": ["To the temple.", "신전으로."],
-   "exEn": "an insect to |inspect|", "exKo": "|조사할| 곤충",
-   "context": "대화를 서둘러 끝내고 조사하러 떠나려는 장면이에요."},
-  {"n": 945, "video": "1fGpkbfo3Ns", "start": 2816, "end": 2825, "cue": 2819,
-   "line": "|Imagine| what the tourist places must be like!",
-   "ko": "|상상해| 봐 / 관광지는 어떨지!",
-   "before": ["Wow, this is busy!", "와, 여기 붐비네!"],
-   "after": ["Look, Mummy! It's Miss Rabbit!", "봐요, 엄마! 미스 래빗이에요!"],
-   "exEn": "|imagine| what", "exKo": "무엇인지 |상상하다|",
-   "context": "파리 에펠탑 앞이 붐비는 것을 보고 농담을 해요."},
-  {"n": 947, "video": "QwbjPAoTcts", "start": 1900, "end": 1908, "cue": 1902,
+   "before": [
+    "Thank you, Gladstone, for your inspiring message.",
+    "고마워, 글래드스톤, / 감동적인 말씀."
+   ],
+   "after": [
+    "To the temple.",
+    "신전으로."
+   ],
+   "exEn": "an insect to |inspect|",
+   "exKo": "|조사할| 곤충",
+   "context": "대화를 서둘러 끝내고 조사하러 떠나려는 장면이에요."
+  },
+  {
+   "n": 945,
+   "video": "HlvK6DLwCz4",
+   "start": 114,
+   "end": 121,
+   "cue": 116,
+   "replace": true,
+   "line": "You draw the blueprint of anything you can |imagine| with your computer, creating a digital model.",
+   "ko": "|상상할| 수 있는 건 무엇이든 / 컴퓨터로 설계도를 그려서, / 디지털 모형을 만들어요.",
+   "before": [
+    "Think about you and your computer as the toy designer.",
+    "너와 컴퓨터가 / 장난감 디자이너라고 생각해 봐."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "anything you can |imagine|",
+   "exKo": "|상상할| 수 있는 무엇이든",
+   "context": "3D 프린터로 물건을 만드는 첫 단계를 설명해요."
+  },
+  {
+   "n": 946,
+   "video": "DwFhrV_gA2c",
+   "start": 509,
+   "end": 521,
+   "cue": 516,
+   "line": "This sign was clearly |visible|.",
+   "ko": "이 표지판은 분명히 / |눈에 보였어요|.",
+   "before": [
+    "What? A parking ticket? But that's outrageous. I was only parked for a moment.",
+    "뭐라고요? 주차 위반 딱지요? / 말도 안 돼요. / 잠깐 세워 뒀을 뿐인데."
+   ],
+   "after": [
+    "And you were parked in front of it.",
+    "그리고 당신은 / 바로 그 앞에 차를 세웠고요."
+   ],
+   "exEn": "clearly |visible|",
+   "exKo": "분명히 |눈에 보이는|",
+   "context": "주차 금지 표지판 앞에 차를 세웠다가 딱지를 받아요."
+  },
+  {
+   "n": 947,
+   "video": "QwbjPAoTcts",
+   "start": 1900,
+   "end": 1908,
+   "cue": 1902,
    "line": "And my |vacuum| won't work.",
    "ko": "그리고 내 |진공|청소기가 작동을 안 해요.",
-   "before": ["And the music is broken.", "그리고 음악도 고장 났어요."],
-   "after": ["And my computer has switched off.", "그리고 내 컴퓨터도 꺼졌어."],
-   "exEn": "my |vacuum|", "exKo": "내 |진공|청소기",
-   "context": "정전이 되어 집 안의 기계들이 모두 멈춘 장면이에요."},
-  {"n": 948, "video": "zc3vswcvpgo", "start": 150, "end": 157, "cue": 150,
+   "before": [
+    "And the music is broken.",
+    "그리고 음악도 고장 났어요."
+   ],
+   "after": [
+    "And my computer has switched off.",
+    "그리고 내 컴퓨터도 꺼졌어."
+   ],
+   "exEn": "my |vacuum|",
+   "exKo": "내 |진공|청소기",
+   "context": "정전이 되어 집 안의 기계들이 모두 멈춘 장면이에요."
+  },
+  {
+   "n": 948,
+   "video": "zc3vswcvpgo",
+   "start": 150,
+   "end": 157,
+   "cue": 150,
    "line": "She always |reacts| like that when someone pranks her.",
    "ko": "걔는 항상 그렇게 |반응해| / 누가 장난을 치면.",
-   "before": ["Oh, come on.", "에이, 왜 이래."],
-   "after": ["What on earth are you talking about?", "도대체 무슨 소리를 하는 거야?"],
-   "exEn": "|reacts| like that", "exKo": "그렇게 |반응하다|",
-   "context": "친구에게 친 장난을 두고 서로 말다툼을 해요."},
-  {"n": 949, "video": "Rlx1yXhMhYo", "start": 6663, "end": 6673, "cue": 6666,
-   "line": "Little children do not have |mobile| phones.",
-   "ko": "어린아이들은 |휴대| 전화가 없어요.",
-   "before": ["Uh... Madam Gazelle, we are little children.", "어... 가젤 선생님, 우리는 어린아이들인데요."],
-   "after": ["Oh, yes, of course.", "아, 그래, 물론이지."],
-   "exEn": "|mobile| phones", "exKo": "|휴대| 전화",
-   "context": "선생님이 전화기가 있는 사람을 찾자 아이들이 대답해요."},
-  {"n": 950, "video": "0nOeFSgiADc", "start": 2645, "end": 2651, "cue": 2647,
+   "before": [
+    "Oh, come on.",
+    "에이, 왜 이래."
+   ],
+   "after": [
+    "What on earth are you talking about?",
+    "도대체 무슨 소리를 하는 거야?"
+   ],
+   "exEn": "|reacts| like that",
+   "exKo": "그렇게 |반응하다|",
+   "context": "친구에게 친 장난을 두고 서로 말다툼을 해요."
+  },
+  {
+   "n": 949,
+   "video": "S6vTpKRvm2w",
+   "start": 30499,
+   "end": 30505,
+   "cue": 30501,
+   "replace": true,
+   "line": "You've reached Stacy's |mobile|. Leave a message and I'll get back to you.",
+   "ko": "스테이시의 |휴대 전화|입니다. / 메시지를 남겨 주시면 / 다시 연락드릴게요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Hey, Stace. It's Candace. Where are you?",
+    "안녕, 스테이스. 캔디스야. / 어디야?"
+   ],
+   "exEn": "Stacy's |mobile|",
+   "exKo": "스테이시의 |휴대 전화|",
+   "context": "친구에게 전화했는데 음성 메시지로 넘어가요."
+  },
+  {
+   "n": 950,
+   "video": "0nOeFSgiADc",
+   "start": 2645,
+   "end": 2651,
+   "cue": 2647,
    "line": "Aw, we have to |charge| it, Dad.",
    "ko": "아, 우리 이거 |충전해야| 해요, 아빠.",
-   "before": ["Oh, it's out of battery.", "아, 배터리가 다 됐네."],
-   "after": ["", ""],
-   "exEn": "|charge| it", "exKo": "그것을 |충전하다|",
-   "context": "타고 놀던 장난감이 멈추자 이유를 알아채요."},
-  {"n": 952, "video": "Iv59e3QopC4", "start": 30075, "end": 30083, "cue": 30079,
+   "before": [
+    "Oh, it's out of battery.",
+    "아, 배터리가 다 됐네."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|charge| it",
+   "exKo": "그것을 |충전하다|",
+   "context": "타고 놀던 장난감이 멈추자 이유를 알아채요."
+  },
+  {
+   "n": 951,
+   "video": "oJiD-Sja2-E",
+   "start": 1268,
+   "end": 1276,
+   "cue": 1270,
+   "line": "The love you have for your friends isn't divided, it's |multiplied|.",
+   "ko": "친구들을 향한 사랑은 / 나뉘는 게 아니라, / |곱절로 늘어나|.",
+   "before": [
+    "Kagami, you're just as much my best friend as Alya.",
+    "카가미, 너도 알리아만큼 / 내 가장 친한 친구야."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "it's |multiplied|",
+   "exKo": "|곱절로 늘어난다|",
+   "context": "친한 친구가 둘이어도 우정은 줄지 않는다고 말해 줘요."
+  },
+  {
+   "n": 952,
+   "video": "Iv59e3QopC4",
+   "start": 30075,
+   "end": 30083,
+   "cue": 30079,
    "line": "But you can't outwit |gravity|.",
    "ko": "하지만 |중력|을 꾀로 이길 수는 없어.",
-   "before": ["And usually on our expeditions, there's some kind of curse or villain that you can outwit.", "그리고 보통 우리 탐험에는, / 어떤 저주나 악당이 있지 / 꾀로 이길 수 있는."],
-   "after": ["", ""],
-   "exEn": "outwit |gravity|", "exKo": "|중력|을 꾀로 이기다",
-   "context": "높은 곳에서 위험에 처하자 걱정을 털어놓아요."},
-  {"n": 953, "video": "S6vTpKRvm2w", "start": 10241, "end": 10250, "cue": 10244,
+   "before": [
+    "And usually on our expeditions, there's some kind of curse or villain that you can outwit.",
+    "그리고 보통 우리 탐험에는, / 어떤 저주나 악당이 있지 / 꾀로 이길 수 있는."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "outwit |gravity|",
+   "exKo": "|중력|을 꾀로 이기다",
+   "context": "높은 곳에서 위험에 처하자 걱정을 털어놓아요."
+  },
+  {
+   "n": 953,
+   "video": "S6vTpKRvm2w",
+   "start": 10241,
+   "end": 10250,
+   "cue": 10244,
    "line": "I'm just going to leave the boys here to |browse| while I make some exchanges.",
    "ko": "나는 아이들을 여기 두고 갈게 / |둘러보게| / 내가 물건을 교환하는 동안.",
-   "before": ["I'm so proud of you.", "네가 정말 자랑스럽구나."],
-   "after": ["Back in a bit, working girl.", "금방 올게, 일하는 아가씨."],
-   "exEn": "here to |browse|", "exKo": "여기서 |둘러보도록|",
-   "context": "엄마가 장난감 가게에 아이들을 두고 볼일을 보러 가요."},
-  {"n": 954, "video": "p7rdqG8ZzK0", "start": 13235, "end": 13239, "cue": 13235,
+   "before": [
+    "I'm so proud of you.",
+    "네가 정말 자랑스럽구나."
+   ],
+   "after": [
+    "Back in a bit, working girl.",
+    "금방 올게, 일하는 아가씨."
+   ],
+   "exEn": "here to |browse|",
+   "exKo": "여기서 |둘러보도록|",
+   "context": "엄마가 장난감 가게에 아이들을 두고 볼일을 보러 가요."
+  },
+  {
+   "n": 954,
+   "video": "p7rdqG8ZzK0",
+   "start": 13235,
+   "end": 13239,
+   "cue": 13235,
    "line": "Don't forget to put your |devices| away.",
    "ko": "잊지 마 / 너희 |장치|들을 넣어 두는 걸.",
-   "before": ["", ""],
-   "after": ["", ""],
-   "exEn": "put your |devices| away", "exKo": "너의 |장치|들을 넣어 두다",
-   "context": "캠핑장에 도착해서 전자 기기를 넣어 두라고 일러 줘요."},
-  {"n": 955, "video": "Iv59e3QopC4", "start": 10631, "end": 10637, "cue": 10631,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "put your |devices| away",
+   "exKo": "너의 |장치|들을 넣어 두다",
+   "context": "캠핑장에 도착해서 전자 기기를 넣어 두라고 일러 줘요."
+  },
+  {
+   "n": 955,
+   "video": "Iv59e3QopC4",
+   "start": 10631,
+   "end": 10637,
+   "cue": 10631,
    "line": "I can't |delete| it now.",
    "ko": "이제 와서 그걸 |삭제할| 수는 없어.",
-   "before": ["", ""],
-   "after": ["Give it back.", "돌려줘."],
-   "exEn": "|delete| it", "exKo": "그것을 |삭제하다|",
-   "context": "이미 인기를 얻은 게시물을 지우지 못하겠다고 버텨요."},
-  {"n": 958, "video": "lBdbttgfmRw", "start": 3153, "end": 3168, "cue": 3155,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Give it back.",
+    "돌려줘."
+   ],
+   "exEn": "|delete| it",
+   "exKo": "그것을 |삭제하다|",
+   "context": "이미 인기를 얻은 게시물을 지우지 못하겠다고 버텨요."
+  },
+  {
+   "n": 958,
+   "video": "lBdbttgfmRw",
+   "start": 3153,
+   "end": 3168,
+   "cue": 3155,
    "line": "Let's get back to WEB-quarters so I can make a new |formula|, one that won't melt in hot weather.",
    "ko": "웹쿼터스로 돌아가자 / 내가 새 |공식|을 만들 수 있게, / 더운 날씨에도 녹지 않는 것으로.",
-   "before": ["But how do we do that without webs?", "하지만 거미줄 없이 그걸 어떻게 하지?"],
-   "after": ["", ""],
-   "exEn": "a new |formula|", "exKo": "새 |공식|",
-   "context": "더위에 거미줄이 녹아 버리자 새로 만들기로 해요."},
-  {"n": 959, "video": "o_YV7lSEbO0", "start": 33497, "end": 33510, "cue": 33497,
+   "before": [
+    "But how do we do that without webs?",
+    "하지만 거미줄 없이 그걸 어떻게 하지?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a new |formula|",
+   "exKo": "새 |공식|",
+   "context": "더위에 거미줄이 녹아 버리자 새로 만들기로 해요."
+  },
+  {
+   "n": 959,
+   "video": "o_YV7lSEbO0",
+   "start": 33497,
+   "end": 33510,
+   "cue": 33497,
    "line": "So, uh, which path |leads to| the glass bridge?",
    "ko": "그럼, 어, 어느 길이 유리 다리|로 이어질까요|?",
-   "before": ["That's it, the glass bridge.", "바로 저거예요, 유리 다리."],
-   "after": ["The path on the right or the path on the left?", "오른쪽 길일까요, 왼쪽 길일까요?"],
-   "exEn": "|leads to| the bridge", "exKo": "다리|로 이어지다|",
-   "context": "갈림길에서 어느 쪽으로 가야 할지 함께 생각해요."},
-  {"n": 960, "video": "0vbD8tg28D0", "start": 16051, "end": 16058, "cue": 16053,
+   "before": [
+    "That's it, the glass bridge.",
+    "바로 저거예요, 유리 다리."
+   ],
+   "after": [
+    "The path on the right or the path on the left?",
+    "오른쪽 길일까요, 왼쪽 길일까요?"
+   ],
+   "exEn": "|leads to| the bridge",
+   "exKo": "다리|로 이어지다|",
+   "context": "갈림길에서 어느 쪽으로 가야 할지 함께 생각해요."
+  },
+  {
+   "n": 960,
+   "video": "0vbD8tg28D0",
+   "start": 16051,
+   "end": 16058,
+   "cue": 16053,
    "line": "Well, we better |come up with| something.",
    "ko": "음, 우리 뭔가 |생각해 내야| 해.",
-   "before": ["Starry Sky.", "'별이 빛나는 하늘'."],
-   "after": ["The horse show starts soon.", "말 쇼가 곧 시작해."],
-   "exEn": "|come up with| something", "exKo": "뭔가를 |생각해 내다|",
-   "context": "쇼에 나갈 말의 이름을 급하게 지으려고 해요."}
+   "before": [
+    "Starry Sky.",
+    "'별이 빛나는 하늘'."
+   ],
+   "after": [
+    "The horse show starts soon.",
+    "말 쇼가 곧 시작해."
+   ],
+   "exEn": "|come up with| something",
+   "exKo": "뭔가를 |생각해 내다|",
+   "context": "쇼에 나갈 말의 이름을 급하게 지으려고 해요."
+  }
  ],
  "skipped": [
-  {"n": 936, "word": "cell", "reason": "세포 뜻은 brain cells 한 번뿐인데 길게 나열하는 문장 중간이고 자동 자막이 깨져 있음. 나머지는 전부 cell phone"},
-  {"n": 946, "word": "visible", "reason": "자막에 나오지 않음"},
-  {"n": 951, "word": "multiply", "reason": "자막에 나오지 않음"},
-  {"n": 956, "word": "wireless", "reason": "자막에 나오지 않음"},
-  {"n": 957, "word": "transmit", "reason": "자막에 나오지 않음(명사 transmitter만 있음)"}
+  {
+   "n": 956,
+   "word": "wireless",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 957,
+   "word": "transmit",
+   "reason": "자막에 나오지 않음(명사 transmitter만 있음)"
+  }
  ],
  "notes": [
   "933: washing machine(세탁기)의 machine. 한글은 뜻이 보이도록 '세탁 기계'로 적음",

@@ -1,0 +1,66 @@
+{
+ "day": 3,
+ "clips": [
+  {
+   "n": 69,
+   "video": "u5TITb4P2Mg",
+   "start": 239,
+   "end": 249,
+   "cue": 243,
+   "line": "Yes, I'm actually a bit miffed, a little bit |annoyed|, but then I don't want to have a barney with you.",
+   "ko": "맞아요, 사실 좀 언짢고, / 조금 |짜증 났지만|, / 그래도 당신과 다투고 싶지는 않아요.",
+   "before": [
+    "That probably means it isn't.",
+    "그건 아마 / 괜찮지 않다는 뜻이겠네요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a little bit |annoyed|",
+   "exKo": "조금 |짜증 난|",
+   "context": "'괜찮아요'라고 말하지만 속으로는 기분이 상한 상황을 설명해요."
+  },
+  {
+   "n": 79,
+   "video": "YAsDeXcYyTg",
+   "start": 259,
+   "end": 268,
+   "cue": 259,
+   "line": "Han argues that irrational beliefs can make us |anxious|.",
+   "ko": "한 박사는 주장해요 / 비합리적인 믿음이 / 우리를 |불안하게| 만들 수 있다고.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Irrational beliefs are beliefs that aren't based on things that are true.",
+    "비합리적인 믿음이란 / 사실에 근거하지 않은 믿음이에요."
+   ],
+   "exEn": "make us |anxious|",
+   "exKo": "우리를 |불안하게| 하다",
+   "context": "영어로 말하는 것이 왜 두려운지 연구 결과를 소개해요."
+  },
+  {
+   "n": 81,
+   "video": "Xeo5bOP7PFc",
+   "start": 28,
+   "end": 42,
+   "cue": 31,
+   "line": "Some people even experience seasonal affective disorder, also known as SAD, a mental health condition which makes them feel |depressed| during the winter months.",
+   "ko": "어떤 사람들은 계절성 정서 장애까지 겪어요, / SAD라고도 하는데, / 그들을 |우울하게| 만드는 정신 건강 상태예요 / 겨울 몇 달 동안.",
+   "before": [
+    "They can have a low mood and feel tired.",
+    "기분이 가라앉고 / 피곤함을 느낄 수 있어요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "feel |depressed|",
+   "exKo": "|우울함|을 느끼다",
+   "context": "겨울이 되면 기분이 가라앉는 사람들에 대해 이야기해요."
+  }
+ ],
+ "skipped": []
+}

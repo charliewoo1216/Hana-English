@@ -1,206 +1,583 @@
 {
  "day": 18,
  "clips": [
-  {"n": 511, "video": "PNWu3Gct3Ps", "start": 23846, "end": 23851, "cue": 23847,
+  {
+   "n": 511,
+   "video": "PNWu3Gct3Ps",
+   "start": 23846,
+   "end": 23851,
+   "cue": 23847,
    "line": "Uncle Stan, why can't we watch a |movie| that we'll all enjoy?",
    "ko": "스탠 할아버지, 왜 못 봐요 / |영화|를 / 우리 모두가 즐길 만한?",
-   "before": ["I can relate to this.", "이건 공감이 가네."],
-   "after": ["", ""],
-   "exEn": "watch a |movie|", "exKo": "|영화|를 보다",
-   "context": "다 같이 즐길 수 있는 영화를 보자고 조르는 장면이에요."},
-  {"n": 512, "video": "Rlx1yXhMhYo", "start": 6530, "end": 6538, "cue": 6532,
-   "line": "Yes, we have a jigsaw |puzzle|.",
-   "ko": "그래, 직소 |퍼즐|이 있단다.",
-   "before": ["Let me see.", "어디 보자."],
-   "after": ["We love jigsaws.", "우린 직소 퍼즐을 정말 좋아해요."],
-   "exEn": "a jigsaw |puzzle|", "exKo": "직소 |퍼즐|",
-   "context": "아이들이 좋아하는 놀잇감을 찾아 주는 장면이에요."},
-  {"n": 513, "video": "53PtlzrDjGI", "start": 1392, "end": 1403, "cue": 1395,
-   "line": "Uh, why don't we all play a |game|?",
-   "ko": "어, 우리 다 같이 |게임| 하는 게 어때?",
-   "before": ["I'm a big girl. George is little.", "난 다 큰 아이야. 조지가 어린 거지."],
-   "after": ["Yes. Let's play hide and seek.", "좋아. 숨바꼭질하자."],
-   "exEn": "play a |game|", "exKo": "|게임|을 하다",
-   "context": "아이들이 다투려 하자 같이 놀자고 제안해요."},
-  {"n": 514, "video": "NPHMvmQe8kA", "start": 641, "end": 651, "cue": 644,
+   "before": [
+    "I can relate to this.",
+    "이건 공감이 가네."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "watch a |movie|",
+   "exKo": "|영화|를 보다",
+   "context": "다 같이 즐길 수 있는 영화를 보자고 조르는 장면이에요."
+  },
+  {
+   "n": 512,
+   "video": "YBf9Enamu1E",
+   "start": 16232,
+   "end": 16242,
+   "cue": 16236,
+   "replace": true,
+   "line": "My amazing maze of amazement. It's a |puzzle| you have to walk through.",
+   "ko": "나의 놀라운 미로야. / 걸어서 통과해야 하는 / |퍼즐|이지.",
+   "before": [
+    "Testers? Um, for what?",
+    "시험해 보는 사람이요? / 음, 뭘요?"
+   ],
+   "after": [
+    "Seek your way to the middle. But beware.",
+    "가운데로 가는 길을 찾아. / 하지만 조심해."
+   ],
+   "exEn": "a |puzzle|",
+   "exKo": "|퍼즐|",
+   "context": "미로를 만들어 친구들에게 시험해 보라고 해요."
+  },
+  {
+   "n": 513,
+   "video": "Syjls_1iUzE",
+   "start": 368,
+   "end": 376,
+   "cue": 371,
+   "replace": true,
+   "line": "It is. It's our favorite |game|, right, Berkeley?",
+   "ko": "맞아. / 우리가 제일 좋아하는 |게임|이야, / 그렇지, 버클리?",
+   "before": [
+    "That looks like fun!",
+    "재미있어 보인다!"
+   ],
+   "after": [
+    "Oh, yeah! It's the best game ever.",
+    "응! / 최고의 게임이야."
+   ],
+   "exEn": "our favorite |game|",
+   "exKo": "우리가 제일 좋아하는 |게임|",
+   "context": "친구들이 술래잡기를 하며 놀아요."
+  },
+  {
+   "n": 514,
+   "video": "NPHMvmQe8kA",
+   "start": 641,
+   "end": 651,
+   "cue": 644,
    "line": "I'm really glad you found a book that suits your |interests|.",
    "ko": "정말 기쁘구나 / 네가 책을 찾아서 / 네 |관심사|에 맞는.",
-   "before": ["Thanks, Dad! I'm super excited to read this when we get home!", "고마워요, 아빠! 정말 기대돼요 / 이걸 읽는 게 / 집에 가서!"],
-   "after": ["Me, too! I'm also glad we're back outside again.", "저도요! 그리고 좋아요 / 우리가 다시 밖에 나와서."],
-   "exEn": "suits your |interests|", "exKo": "네 |관심사|에 맞다",
-   "context": "아빠가 아이에게 맞는 책을 구해 준 뒤 이야기하는 장면이에요."},
-  {"n": 515, "video": "0nOeFSgiADc", "start": 762, "end": 774, "cue": 768,
+   "before": [
+    "Thanks, Dad! I'm super excited to read this when we get home!",
+    "고마워요, 아빠! 정말 기대돼요 / 이걸 읽는 게 / 집에 가서!"
+   ],
+   "after": [
+    "Me, too! I'm also glad we're back outside again.",
+    "저도요! 그리고 좋아요 / 우리가 다시 밖에 나와서."
+   ],
+   "exEn": "suits your |interests|",
+   "exKo": "네 |관심사|에 맞다",
+   "context": "아빠가 아이에게 맞는 책을 구해 준 뒤 이야기하는 장면이에요."
+  },
+  {
+   "n": 515,
+   "video": "0nOeFSgiADc",
+   "start": 762,
+   "end": 774,
+   "cue": 768,
    "line": "I'll just take your |picture|.",
    "ko": "네 |사진|만 찍을게.",
-   "before": ["Let's get you a library card.", "도서관 카드를 만들어 줄게."],
-   "after": ["Look into this and smile.", "여기를 보고 웃어."],
-   "exEn": "take your |picture|", "exKo": "네 |사진|을 찍다",
-   "context": "도서관 놀이에서 카드에 넣을 사진을 찍는 장면이에요."},
-  {"n": 516, "video": "p7rdqG8ZzK0", "start": 24797, "end": 24804, "cue": 24797,
+   "before": [
+    "Let's get you a library card.",
+    "도서관 카드를 만들어 줄게."
+   ],
+   "after": [
+    "Look into this and smile.",
+    "여기를 보고 웃어."
+   ],
+   "exEn": "take your |picture|",
+   "exKo": "네 |사진|을 찍다",
+   "context": "도서관 놀이에서 카드에 넣을 사진을 찍는 장면이에요."
+  },
+  {
+   "n": 516,
+   "video": "p7rdqG8ZzK0",
+   "start": 24797,
+   "end": 24804,
+   "cue": 24797,
    "line": "I can't wait to check out some of the cool |musical| instruments being played today to celebrate hanami.",
    "ko": "빨리 보고 싶어 / 멋진 |음악| 악기들을 / 오늘 연주되는 / 하나미를 기념해서.",
-   "before": ["", ""],
-   "after": ["", ""],
-   "exEn": "|musical| instruments", "exKo": "|음악을 연주하는| 도구(악기)",
-   "context": "일본의 꽃놀이 축제에서 연주될 악기를 기대하는 장면이에요."},
-  {"n": 517, "video": "rvsVuXyyt4c", "start": 5153, "end": 5161, "cue": 5157,
-   "line": "Peppa loves to |dance|.",
-   "ko": "페파는 |춤추는| 걸 정말 좋아해요.",
-   "before": ["Okay!", "좋아요!"],
-   "after": ["Great moves, Peppa.", "멋진 동작이야, 페파."],
-   "exEn": "loves to |dance|", "exKo": "|춤추는| 것을 정말 좋아하다",
-   "context": "음악에 맞춰 춤추다가 멈추는 놀이를 하는 장면이에요."},
-  {"n": 518, "video": "UOctVeOug9k", "start": 11156, "end": 11164, "cue": 11159,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|musical| instruments",
+   "exKo": "|음악을 연주하는| 도구(악기)",
+   "context": "일본의 꽃놀이 축제에서 연주될 악기를 기대하는 장면이에요."
+  },
+  {
+   "n": 517,
+   "video": "13kojHv4BV4",
+   "start": 664,
+   "end": 674,
+   "cue": 668,
+   "replace": true,
+   "line": "But not as funny as watching Grandpa |dance|.",
+   "ko": "하지만 할아버지가 |춤추는| 걸 / 보는 것만큼 / 웃기진 않았어요.",
+   "before": [
+    "I don't even think she knew she was in the cupboard.",
+    "동생은 자기가 찬장에 있는 줄도 / 몰랐던 것 같아요."
+   ],
+   "after": [
+    "And Dad too.",
+    "아빠도요."
+   ],
+   "exEn": "watching Grandpa |dance|",
+   "exKo": "할아버지가 |춤추는| 것을 보기",
+   "context": "새해 전날 밤 재미있었던 일을 떠올려요."
+  },
+  {
+   "n": 518,
+   "video": "UOctVeOug9k",
+   "start": 11156,
+   "end": 11164,
+   "cue": 11159,
    "line": "My |activity| is playing pirates in my treehouse.",
    "ko": "내 |활동|은 해적 놀이를 하는 거야 / 내 나무 집에서.",
-   "before": ["Amber, James, and I each planned an activity for all of us.", "앰버, 제임스, 그리고 나는 각자 계획했어 / 활동을 하나씩 / 우리 모두를 위한."],
-   "after": ["All right!", "좋았어!"],
-   "exEn": "my |activity|", "exKo": "내 |활동|",
-   "context": "각자 준비한 놀이를 소개하는 장면이에요."},
-  {"n": 519, "video": "nVGtEkcMPfw", "start": 839, "end": 849, "cue": 839,
+   "before": [
+    "Amber, James, and I each planned an activity for all of us.",
+    "앰버, 제임스, 그리고 나는 각자 계획했어 / 활동을 하나씩 / 우리 모두를 위한."
+   ],
+   "after": [
+    "All right!",
+    "좋았어!"
+   ],
+   "exEn": "my |activity|",
+   "exKo": "내 |활동|",
+   "context": "각자 준비한 놀이를 소개하는 장면이에요."
+  },
+  {
+   "n": 519,
+   "video": "nVGtEkcMPfw",
+   "start": 839,
+   "end": 849,
+   "cue": 839,
    "line": "One time I got paste in my hair when I was doing |crafts|, and it got all tangly.",
    "ko": "한번은 머리에 풀이 묻었어 / |공예|를 하다가 / 그래서 머리가 온통 엉켰지.",
-   "before": ["It might take a while.", "시간이 좀 걸릴지도 몰라."],
-   "after": ["It took some time to get out.", "떼어 내는 데 시간이 좀 걸렸어."],
-   "exEn": "doing |crafts|", "exKo": "|공예|를 하다",
-   "context": "인형에 붙은 스티커를 떼어 주며 자기 경험을 이야기해요."},
-  {"n": 520, "video": "nszchmr9DFw", "start": 2756, "end": 2761, "cue": 2758,
+   "before": [
+    "It might take a while.",
+    "시간이 좀 걸릴지도 몰라."
+   ],
+   "after": [
+    "It took some time to get out.",
+    "떼어 내는 데 시간이 좀 걸렸어."
+   ],
+   "exEn": "doing |crafts|",
+   "exKo": "|공예|를 하다",
+   "context": "인형에 붙은 스티커를 떼어 주며 자기 경험을 이야기해요."
+  },
+  {
+   "n": 520,
+   "video": "nszchmr9DFw",
+   "start": 2756,
+   "end": 2761,
+   "cue": 2758,
    "line": "She |collects| them.",
    "ko": "그 애는 그걸 |모으거든|.",
-   "before": ["Trixie said to get a moonlight unicorn.", "트릭시가 그랬어 / 달빛 유니콘을 사라고."],
-   "after": ["But don't get one she's already got.", "하지만 사지는 마 / 그 애가 이미 가진 걸."],
-   "exEn": "|collects| them", "exKo": "그것들을 |모은다|",
-   "context": "생일 선물로 무엇을 사야 할지 알려 주는 장면이에요."},
-  {"n": 521, "video": "S6vTpKRvm2w", "start": 14619, "end": 14625, "cue": 14622,
+   "before": [
+    "Trixie said to get a moonlight unicorn.",
+    "트릭시가 그랬어 / 달빛 유니콘을 사라고."
+   ],
+   "after": [
+    "But don't get one she's already got.",
+    "하지만 사지는 마 / 그 애가 이미 가진 걸."
+   ],
+   "exEn": "|collects| them",
+   "exKo": "그것들을 |모은다|",
+   "context": "생일 선물로 무엇을 사야 할지 알려 주는 장면이에요."
+  },
+  {
+   "n": 521,
+   "video": "S6vTpKRvm2w",
+   "start": 14619,
+   "end": 14625,
+   "cue": 14622,
    "line": "I have a travel |chess| set in my bag over there.",
    "ko": "여행용 |체스| 세트가 있어 / 저기 내 가방 안에.",
-   "before": ["This backup of yours is taking forever.", "네 이 백업은 / 한참 걸리는구나."],
-   "after": ["", ""],
-   "exEn": "a travel |chess| set", "exKo": "여행용 |체스| 세트",
-   "context": "기다리는 동안 체스를 두자고 말을 꺼내는 장면이에요."},
-  {"n": 522, "video": "UOctVeOug9k", "start": 19002, "end": 19008, "cue": 19002,
+   "before": [
+    "This backup of yours is taking forever.",
+    "네 이 백업은 / 한참 걸리는구나."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a travel |chess| set",
+   "exKo": "여행용 |체스| 세트",
+   "context": "기다리는 동안 체스를 두자고 말을 꺼내는 장면이에요."
+  },
+  {
+   "n": 522,
+   "video": "UOctVeOug9k",
+   "start": 19002,
+   "end": 19008,
+   "cue": 19002,
    "line": "The Buttercups are |hiking| through Peppertree Forest tomorrow.",
    "ko": "버터컵 단원들은 |하이킹할| 거예요 / 페퍼트리 숲을 지나 / 내일.",
-   "before": ["My Buttercup uniform.", "제 버터컵 단복이에요."],
-   "after": ["Now, hold on a moment.", "자, 잠깐만 기다려 보렴."],
-   "exEn": "are |hiking| through", "exKo": "~을 지나 |하이킹하다|",
-   "context": "소피아가 내일 숲으로 하이킹을 간다고 말해요."},
-  {"n": 523, "video": "p7rdqG8ZzK0", "start": 34128, "end": 34143, "cue": 34136,
+   "before": [
+    "My Buttercup uniform.",
+    "제 버터컵 단복이에요."
+   ],
+   "after": [
+    "Now, hold on a moment.",
+    "자, 잠깐만 기다려 보렴."
+   ],
+   "exEn": "are |hiking| through",
+   "exKo": "~을 지나 |하이킹하다|",
+   "context": "소피아가 내일 숲으로 하이킹을 간다고 말해요."
+  },
+  {
+   "n": 523,
+   "video": "p7rdqG8ZzK0",
+   "start": 34128,
+   "end": 34143,
+   "cue": 34136,
    "line": "Oh my, Daisy, this Phantom Wing |comic| book is so exciting.",
    "ko": "어머, 데이지, 이 팬텀 윙 |만화|책은 / 정말 흥미진진해.",
-   "before": ["Little did they know, our hero, Phantom Wing, was watching from the shadows.", "그들은 전혀 몰랐다 / 우리의 영웅 팬텀 윙이 / 어둠 속에서 지켜보고 있다는 걸."],
-   "after": ["Let's see what happens next.", "다음에 무슨 일이 일어나는지 보자."],
-   "exEn": "|comic| book", "exKo": "|만화|책",
-   "context": "친구와 만화책을 함께 읽으며 감탄하는 장면이에요."},
-  {"n": 524, "video": "Rlx1yXhMhYo", "start": 5844, "end": 5850, "cue": 5845,
-   "line": "Are you |camping| too?",
-   "ko": "너희도 |캠핑하는| 거야?",
-   "before": ["Hello, Peppa!", "안녕, 페파!"],
-   "after": ["We're not camping. We're glamping!", "우린 캠핑하는 게 아니야. 글램핑하는 거야!"],
-   "exEn": "|camping| too", "exKo": "너희도 |캠핑하는|",
-   "context": "야외에서 만난 친구에게 묻는 장면이에요."},
-  {"n": 525, "video": "0vbD8tg28D0", "start": 581, "end": 592, "cue": 586,
+   "before": [
+    "Little did they know, our hero, Phantom Wing, was watching from the shadows.",
+    "그들은 전혀 몰랐다 / 우리의 영웅 팬텀 윙이 / 어둠 속에서 지켜보고 있다는 걸."
+   ],
+   "after": [
+    "Let's see what happens next.",
+    "다음에 무슨 일이 일어나는지 보자."
+   ],
+   "exEn": "|comic| book",
+   "exKo": "|만화|책",
+   "context": "친구와 만화책을 함께 읽으며 감탄하는 장면이에요."
+  },
+  {
+   "n": 524,
+   "video": "S6vTpKRvm2w",
+   "start": 6843,
+   "end": 6850,
+   "cue": 6845,
+   "replace": true,
+   "line": "What's the first thing you're going to do at |camp|?",
+   "ko": "|캠프|에서 / 제일 먼저 할 일이 뭐야?",
+   "before": [
+    "How about you, sis?",
+    "너는 어때, 누나?"
+   ],
+   "after": [
+    "First of all, it's not camp.",
+    "우선, 거긴 캠프가 아니야."
+   ],
+   "exEn": "at |camp|",
+   "exKo": "|캠프|에서",
+   "context": "여름에 갈 곳에 대해 남매가 이야기해요."
+  },
+  {
+   "n": 525,
+   "video": "0vbD8tg28D0",
+   "start": 581,
+   "end": 592,
+   "cue": 586,
    "line": "It was our |pleasure|.",
    "ko": "저희의 |기쁨|이었어요.",
-   "before": ["Happy Helpers, these windows have never shined like this before.", "해피 헬퍼스, 이 창문들이 이렇게 빛난 적은 없었어요 / 예전에는."],
-   "after": ["You can always count on the Happy Helpers.", "언제든 믿으셔도 돼요 / 해피 헬퍼스를."],
-   "exEn": "our |pleasure|", "exKo": "우리의 |기쁨|",
-   "context": "창문을 닦아 준 뒤 감사 인사에 답하는 장면이에요."},
-  {"n": 526, "video": "CSuSG6ft--Y", "start": 2552, "end": 2557, "cue": 2552,
+   "before": [
+    "Happy Helpers, these windows have never shined like this before.",
+    "해피 헬퍼스, 이 창문들이 이렇게 빛난 적은 없었어요 / 예전에는."
+   ],
+   "after": [
+    "You can always count on the Happy Helpers.",
+    "언제든 믿으셔도 돼요 / 해피 헬퍼스를."
+   ],
+   "exEn": "our |pleasure|",
+   "exKo": "우리의 |기쁨|",
+   "context": "창문을 닦아 준 뒤 감사 인사에 답하는 장면이에요."
+  },
+  {
+   "n": 526,
+   "video": "CSuSG6ft--Y",
+   "start": 2552,
+   "end": 2557,
+   "cue": 2552,
    "line": "And we need a |stamp|, too.",
    "ko": "그리고 |우표|도 필요하단다.",
-   "before": ["", ""],
-   "after": ["Grandpa has stamps.", "할아버지한테 우표가 있어요."],
-   "exEn": "need a |stamp|", "exKo": "|우표|가 필요하다",
-   "context": "엽서를 부치려면 우표가 있어야 한다고 말하는 장면이에요."},
-  {"n": 527, "video": "Rlx1yXhMhYo", "start": 7067, "end": 7075, "cue": 7069,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Grandpa has stamps.",
+    "할아버지한테 우표가 있어요."
+   ],
+   "exEn": "need a |stamp|",
+   "exKo": "|우표|가 필요하다",
+   "context": "엽서를 부치려면 우표가 있어야 한다고 말하는 장면이에요."
+  },
+  {
+   "n": 527,
+   "video": "Rlx1yXhMhYo",
+   "start": 7067,
+   "end": 7075,
+   "cue": 7069,
    "line": "You can |jog| while you work.",
    "ko": "|조깅할| 수 있잖아요 / 일하면서.",
-   "before": ["But I'm too busy here.", "하지만 난 여기서 너무 바빠요."],
-   "after": ["Alright, I will. I'll start this minute!", "좋아요, 그럴게요. 지금 당장 시작하죠!"],
-   "exEn": "|jog| while you work", "exKo": "일하면서 |조깅하다|",
-   "context": "바쁜 햄스터 선생님에게 운동할 방법을 알려 주는 장면이에요."},
-  {"n": 528, "video": "OEp8_8vl7eI", "start": 547, "end": 557, "cue": 549,
+   "before": [
+    "But I'm too busy here.",
+    "하지만 난 여기서 너무 바빠요."
+   ],
+   "after": [
+    "Alright, I will. I'll start this minute!",
+    "좋아요, 그럴게요. 지금 당장 시작하죠!"
+   ],
+   "exEn": "|jog| while you work",
+   "exKo": "일하면서 |조깅하다|",
+   "context": "바쁜 햄스터 선생님에게 운동할 방법을 알려 주는 장면이에요."
+  },
+  {
+   "n": 528,
+   "video": "OEp8_8vl7eI",
+   "start": 547,
+   "end": 557,
+   "cue": 549,
    "line": "Can you use your |magic| to help put it back together?",
    "ko": "|마법|을 써 주실 수 있어요 / 다시 붙이는 걸 돕도록?",
-   "before": ["I broke the new stained glass window in the throne room!", "제가 새 스테인드글라스 창문을 깼어요 / 왕좌의 방에 있는!"],
-   "after": ["Oh, yes, I could... if I didn't have a thousand more important things to do.", "아, 그래, 할 수 있지... / 더 중요한 일이 천 가지나 있지 않다면 말이야."],
-   "exEn": "use your |magic|", "exKo": "네 |마법|을 쓰다",
-   "context": "깨진 창문을 고쳐 달라고 마법사 세드릭에게 부탁해요."},
-  {"n": 529, "video": "1ZQIqNJPBuE", "start": 876, "end": 887, "cue": 878,
+   "before": [
+    "I broke the new stained glass window in the throne room!",
+    "제가 새 스테인드글라스 창문을 깼어요 / 왕좌의 방에 있는!"
+   ],
+   "after": [
+    "Oh, yes, I could... if I didn't have a thousand more important things to do.",
+    "아, 그래, 할 수 있지... / 더 중요한 일이 천 가지나 있지 않다면 말이야."
+   ],
+   "exEn": "use your |magic|",
+   "exKo": "네 |마법|을 쓰다",
+   "context": "깨진 창문을 고쳐 달라고 마법사 세드릭에게 부탁해요."
+  },
+  {
+   "n": 529,
+   "video": "1ZQIqNJPBuE",
+   "start": 876,
+   "end": 887,
+   "cue": 878,
    "line": "Hmm... Maybe you could turn this one into something else, or find another way to |fix| it!",
    "ko": "음... 어쩌면 이걸 다른 것으로 바꿀 수 있을 거야 / 아니면 다른 방법을 찾거나 / 그걸 |고칠|!",
-   "before": ["I don't have any more ice to make a new sculpture.", "얼음이 더 없어 / 새 조각을 만들."],
-   "after": ["I have an idea!", "나한테 생각이 있어!"],
-   "exEn": "|fix| it", "exKo": "그것을 |고치다|",
-   "context": "망가진 얼음 조각을 어떻게 할지 함께 고민해요."},
-  {"n": 530, "video": "53PtlzrDjGI", "start": 2908, "end": 2915, "cue": 2910,
-   "line": "That was my |favorite| comic.",
-   "ko": "그건 내가 |가장 좋아하던| 만화책이었어요.",
-   "before": ["Oh! An old comic.", "오! 오래된 만화책이네."],
-   "after": ["A tin toy.", "양철 장난감."],
-   "exEn": "my |favorite| comic", "exKo": "내가 |가장 좋아하는| 만화책",
-   "context": "옛 물건들을 하나씩 꺼내 보며 반가워하는 장면이에요."},
-  {"n": 532, "video": "u11cuD5YcEI", "start": 188, "end": 194, "cue": 188,
+   "before": [
+    "I don't have any more ice to make a new sculpture.",
+    "얼음이 더 없어 / 새 조각을 만들."
+   ],
+   "after": [
+    "I have an idea!",
+    "나한테 생각이 있어!"
+   ],
+   "exEn": "|fix| it",
+   "exKo": "그것을 |고치다|",
+   "context": "망가진 얼음 조각을 어떻게 할지 함께 고민해요."
+  },
+  {
+   "n": 530,
+   "video": "NPHMvmQe8kA",
+   "start": 676,
+   "end": 684,
+   "cue": 681,
+   "replace": true,
+   "line": "Brown? My |favorite| color!",
+   "ko": "갈색이요? / 제가 |가장 좋아하는| 색이에요!",
+   "before": [
+    "Who wants to get the hands-on experience?",
+    "누가 직접 해 볼래요?"
+   ],
+   "after": [
+    "Ooh! Very nice!",
+    "오! 아주 좋아요!"
+   ],
+   "exEn": "my |favorite| color",
+   "exKo": "내가 |가장 좋아하는| 색",
+   "context": "가족이 함께 일을 체험해 봐요."
+  },
+  {
+   "n": 532,
+   "video": "u11cuD5YcEI",
+   "start": 188,
+   "end": 194,
+   "cue": 188,
    "line": "I |volunteer| to go.",
    "ko": "제가 |자원해서| 가겠습니다.",
-   "before": ["", ""],
-   "after": ["Army Al reporting for duty.", "아미 앨, 임무 수행 준비 완료."],
-   "exEn": "|volunteer| to go", "exKo": "가겠다고 |자원하다|",
-   "context": "누가 갈지 묻자 먼저 나서는 장면이에요."},
-  {"n": 533, "video": "0nOeFSgiADc", "start": 1131, "end": 1136, "cue": 1131,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Army Al reporting for duty.",
+    "아미 앨, 임무 수행 준비 완료."
+   ],
+   "exEn": "|volunteer| to go",
+   "exKo": "가겠다고 |자원하다|",
+   "context": "누가 갈지 묻자 먼저 나서는 장면이에요."
+  },
+  {
+   "n": 533,
+   "video": "0nOeFSgiADc",
+   "start": 1131,
+   "end": 1136,
+   "cue": 1131,
    "line": "I didn't get to |chat| to him much this morning.",
    "ko": "그분이랑 별로 |이야기 나누지| 못했어 / 오늘 아침엔.",
-   "before": ["Well, I don't know.", "글쎄, 모르겠어."],
-   "after": ["Oh, too bad.", "아, 아쉽네."],
-   "exEn": "|chat| to him", "exKo": "그와 |이야기 나누다|",
-   "context": "아침에 만난 이웃의 안부를 묻자 대답하는 장면이에요."},
-  {"n": 534, "video": "gJ_QQeeYOJQ", "start": 115, "end": 124, "cue": 118,
+   "before": [
+    "Well, I don't know.",
+    "글쎄, 모르겠어."
+   ],
+   "after": [
+    "Oh, too bad.",
+    "아, 아쉽네."
+   ],
+   "exEn": "|chat| to him",
+   "exKo": "그와 |이야기 나누다|",
+   "context": "아침에 만난 이웃의 안부를 묻자 대답하는 장면이에요."
+  },
+  {
+   "n": 534,
+   "video": "gJ_QQeeYOJQ",
+   "start": 115,
+   "end": 124,
+   "cue": 118,
    "line": "Then you'll build a |model| castle and bring it into class for \"show and tell.\"",
    "ko": "그런 다음 여러분은 |모형| 성을 만들어서 / 교실에 가져올 거예요 / '보여 주고 말하기' 시간에.",
-   "before": ["Let your imaginations run free.", "상상력을 마음껏 펼쳐 보세요."],
-   "after": ["", ""],
-   "exEn": "a |model| castle", "exKo": "|모형| 성",
-   "context": "선생님이 성 만들기 숙제를 내 주는 장면이에요."},
-  {"n": 535, "video": "YBf9Enamu1E", "start": 36814, "end": 36820, "cue": 36814,
+   "before": [
+    "Let your imaginations run free.",
+    "상상력을 마음껏 펼쳐 보세요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a |model| castle",
+   "exKo": "|모형| 성",
+   "context": "선생님이 성 만들기 숙제를 내 주는 장면이에요."
+  },
+  {
+   "n": 535,
+   "video": "YBf9Enamu1E",
+   "start": 36814,
+   "end": 36820,
+   "cue": 36814,
    "line": "I'd love to learn how to |knit|.",
    "ko": "배우고 싶어요 / |뜨개질하는| 법을.",
-   "before": ["", ""],
-   "after": ["I'd be happy to teach you.", "기꺼이 가르쳐 줄게."],
-   "exEn": "how to |knit|", "exKo": "|뜨개질하는| 법",
-   "context": "뜨개질하는 공간을 구경하다가 배우고 싶다고 말해요."},
-  {"n": 536, "video": "PNWu3Gct3Ps", "start": 4, "end": 11, "cue": 4,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "I'd be happy to teach you.",
+    "기꺼이 가르쳐 줄게."
+   ],
+   "exEn": "how to |knit|",
+   "exKo": "|뜨개질하는| 법",
+   "context": "뜨개질하는 공간을 구경하다가 배우고 싶다고 말해요."
+  },
+  {
+   "n": 536,
+   "video": "PNWu3Gct3Ps",
+   "start": 4,
+   "end": 11,
+   "cue": 4,
    "line": "A time for |leisure|, recreation, and taking 'er easy.",
    "ko": "|여가|와 휴양, 그리고 느긋하게 쉬는 시간이지.",
-   "before": ["", ""],
-   "after": ["Unless you're me.", "나만 빼고 말이야."],
-   "exEn": "a time for |leisure|", "exKo": "|여가|를 위한 시간",
-   "context": "여름 방학이 어떤 때인지 말하며 이야기를 시작해요."},
-  {"n": 537, "video": "S6vTpKRvm2w", "start": 8405, "end": 8410, "cue": 8405,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Unless you're me.",
+    "나만 빼고 말이야."
+   ],
+   "exEn": "a time for |leisure|",
+   "exKo": "|여가|를 위한 시간",
+   "context": "여름 방학이 어떤 때인지 말하며 이야기를 시작해요."
+  },
+  {
+   "n": 537,
+   "video": "S6vTpKRvm2w",
+   "start": 8405,
+   "end": 8410,
+   "cue": 8405,
    "line": "It |involves| military-like stealth, precision, and timing.",
    "ko": "그건 |필요로 해| / 군대 같은 은밀함, 정확성, 그리고 타이밍을.",
-   "before": ["", ""],
-   "after": ["", ""],
-   "exEn": "it |involves|", "exKo": "그것은 ~을 |필요로 한다|",
-   "context": "몰래 들어가기 위한 계획을 설명하는 장면이에요."},
-  {"n": 539, "video": "S6vTpKRvm2w", "start": 14245, "end": 14255, "cue": 14251,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "it |involves|",
+   "exKo": "그것은 ~을 |필요로 한다|",
+   "context": "몰래 들어가기 위한 계획을 설명하는 장면이에요."
+  },
+  {
+   "n": 539,
+   "video": "S6vTpKRvm2w",
+   "start": 14245,
+   "end": 14255,
+   "cue": 14251,
    "line": "I would very much enjoy |going for a walk|.",
    "ko": "|산책하러 가면| 정말 좋겠어.",
-   "before": ["I was wondering if you want to go for a walk today.", "혹시 궁금해서 / 오늘 산책하러 가고 싶은지."],
-   "after": ["Wherever shall we go?", "어디로 갈까?"],
-   "exEn": "enjoy |going for a walk|", "exKo": "|산책하러 가는| 것을 즐기다",
-   "context": "제러미가 전화로 산책을 제안하자 캔디스가 대답해요."},
-  {"n": 540, "video": "S6vTpKRvm2w", "start": 16812, "end": 16822, "cue": 16812,
+   "before": [
+    "I was wondering if you want to go for a walk today.",
+    "혹시 궁금해서 / 오늘 산책하러 가고 싶은지."
+   ],
+   "after": [
+    "Wherever shall we go?",
+    "어디로 갈까?"
+   ],
+   "exEn": "enjoy |going for a walk|",
+   "exKo": "|산책하러 가는| 것을 즐기다",
+   "context": "제러미가 전화로 산책을 제안하자 캔디스가 대답해요."
+  },
+  {
+   "n": 540,
+   "video": "S6vTpKRvm2w",
+   "start": 16812,
+   "end": 16822,
+   "cue": 16812,
    "line": "See, Candace, even a trained professional has trouble |from time to time|.",
    "ko": "봤지, 캔디스, 훈련받은 전문가도 애를 먹는단다 / |가끔은|.",
-   "before": ["", ""],
-   "after": ["Now, I want you to just relax and park this car.", "자, 넌 그냥 긴장을 풀고 / 이 차를 주차하면 돼."],
-   "exEn": "trouble |from time to time|", "exKo": "|가끔| 겪는 어려움",
-   "context": "운전 연습을 하는 캔디스를 안심시키는 장면이에요."}
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Now, I want you to just relax and park this car.",
+    "자, 넌 그냥 긴장을 풀고 / 이 차를 주차하면 돼."
+   ],
+   "exEn": "trouble |from time to time|",
+   "exKo": "|가끔| 겪는 어려움",
+   "context": "운전 연습을 하는 캔디스를 안심시키는 장면이에요."
+  }
  ],
  "skipped": [
-  {"n": 531, "word": "mania", "reason": "자막에 단어가 나오지 않음"},
-  {"n": 538, "word": "spend ... on ~ing", "reason": "spend ... on ~ing 형태로 쓰인 장면 없음"}
+  {
+   "n": 531,
+   "word": "mania",
+   "reason": "자막에 단어가 나오지 않음"
+  },
+  {
+   "n": 538,
+   "word": "spend ... on ~ing",
+   "reason": "spend ... on ~ing 형태로 쓰인 장면 없음"
+  }
  ],
  "notes": [
   "511 movie: 자막 그대로 'Uncle Stan'으로 적음(작품에서는 Grunkle Stan이라고 부르기도 해서 실제 발음은 확인 필요)",

@@ -1,59 +1,450 @@
 {
- "UOctVeOug9k": ["Disney Jr. · 소피아 공주", "Sofia the First · Season 1"],
- "YBf9Enamu1E": ["Disney Jr. · 미키 마우스 펀하우스", "Mickey Mouse Funhouse · Season 1"],
- "o_YV7lSEbO0": ["Disney Jr. · 미키 마우스 클럽하우스", "Mickey Mouse Clubhouse · Season 1"],
- "p7rdqG8ZzK0": ["Disney Jr. · 미키 마우스 믹스드업 어드벤처", "Mickey Mouse Mixed-Up Adventures · Season 1"],
- "0vbD8tg28D0": ["Disney Jr. · 미키 마우스 믹스드업 어드벤처", "Mickey Mouse Mixed-Up Adventures · Happy Helpers"],
- "p_j3zzO5uvM": ["Disney Jr. · 미키 마우스 로드스터 레이서", "Mickey Mouse Roadster Racers · Season 1"],
- "70Y4YLxEhzs": ["Disney Jr. · 미니의 보우툰", "Minnie’s Bow-Toons · Mega Compilation"],
- "_uUuO9TTNEI": ["Disney Jr. · 미니의 보우툰", "Minnie’s Bow-Toons · 90 Minutes"],
- "63ZhTbEOIgI": ["Disney Jr. · 팬시 낸시", "Fancy Nancy · Chez Nancy / School de Fancy"],
- "13kojHv4BV4": ["Disney Jr. · 팬시 낸시", "Fancy Nancy · Holiday Full Episode"],
- "Kl6ELuJldCA": ["Disney Jr. · 팬시 낸시", "Fancy Nancy · Best Moments"],
- "eKLi73Igr_g": ["Disney Jr. · 팬시 낸시", "Fancy Nancy · Fancy It Yourself!"],
- "nszchmr9DFw": ["Disney Jr. · 블루이", "Bluey · 18 Full Episodes"],
- "lBdbttgfmRw": ["Disney Jr. · 스파이디와 놀라운 친구들", "Spidey and His Amazing Friends · Season 1"],
- "u11cuD5YcEI": ["Disney Jr. · 닥 맥스터핀스", "Doc McStuffins · Training Army Al / Spring Bingo Takes the Leap"],
- "ChNH6wjvhqs": ["Disney Jr. · 닥 맥스터핀스", "Doc McStuffins · Out of the Box / Run Down Race Car"],
- "Syjls_1iUzE": ["Disney Jr. · 닥 맥스터핀스", "Doc McStuffins · The Doc Is In"],
- "nVGtEkcMPfw": ["Disney Jr. · 닥 맥스터핀스", "Doc McStuffins · The Doc and Bella Are In"],
- "1ZQIqNJPBuE": ["Disney Jr. · 핸디 매니", "Handy Manny · New Year Full Episode"],
- "WEurGXf0grY": ["Disney Jr. · 소피아", "Sofia the First: Once Upon a Princess · Disney Jr."],
- "OEp8_8vl7eI": ["Disney Jr. · 소피아 공주", "Sofia the First · A Royal Mess"],
- "gJ_QQeeYOJQ": ["Disney Jr. 공식 영어판", "Sofia the First · The Shy Princess"],
- "Iv59e3QopC4": ["Disney Channel · 덕테일즈", "DuckTales · Season 1"],
- "PNWu3Gct3Ps": ["Disney Channel · 그래비티 폴스", "Gravity Falls · Season 1"],
- "S6vTpKRvm2w": ["Disney Channel · 피니와 퍼브", "Phineas and Ferb · Season 1"],
- "LzyEOtAXneA": ["Disney Channel · 피니와 퍼브", "Phineas and Ferb · Season 1 Best Moments"],
- "EhPzVV3JU3s": ["Disney Channel · 빅 시티 그린", "Big City Greens · Space Chicken / Steak Night"],
- "NPHMvmQe8kA": ["Disney Channel · 빅 시티 그린", "Big City Greens · Quiet Please / Chipwrecked"],
- "F49JQPo5W7A": ["Disney Channel · 빅 시티 그린", "Big City Greens · Holiday Full Episode"],
- "0nOeFSgiADc": ["Bluey 공식 영어판", "Bluey · 8 Hours of Full Episodes"],
- "RizLbny9r5E": ["Bluey 공식 영어판", "Bluey · 6 Hours of Full Episodes"],
- "SZ9PD-s2k4w": ["Bluey 공식 영어판", "Bluey · Best Full Episodes Season 2"],
- "T4uKrmq5i1U": ["Bluey 공식 영어판", "Bluey · Season 3 New Full Episodes"],
- "Rlx1yXhMhYo": ["Peppa Pig 공식 영어판", "Mummy Pig’s Relaxation Day · Peppa Pig Official"],
- "53PtlzrDjGI": ["Peppa Pig 공식 영어판", "When I Grow Up · Peppa Pig Official"],
- "QwbjPAoTcts": ["Peppa Pig 공식 영어판", "Peppa’s Dentist Adventure · Peppa Pig Official"],
- "LtHLUjVjRv4": ["Peppa Pig 공식 영어판", "Peppa Pig Tales · Peppa Pig Official"],
- "haBBMpRV1k8": ["Peppa Pig 공식 영어판", "Peppa Pig Tales · 4 Hours · Peppa Pig Official"],
- "rvsVuXyyt4c": ["Peppa Pig 공식 영어판", "Peppa Pig Tales 2026 · Peppa Pig Official"],
- "OLTfkbajk7M": ["Peppa Pig 공식 영어판", "Learning Different Jobs With Peppa · Peppa Pig Official"],
- "1fGpkbfo3Ns": ["Peppa Pig 공식 영어판", "George Needs New Clothes · Peppa Pig Official"],
- "uDiZzAxCLCc": ["Peppa Pig 공식 영어판", "Shopping at the Food Market · Peppa Pig Official"],
- "CSuSG6ft--Y": ["Peppa Pig 공식 영어판", "When I Grow Up · George Pig Official"],
- "tQzSSdqAdnA": ["Peppa Pig 공식 영어판", "George’s New Clothes · George Pig Official"],
- "_lMkyBg5rbw": ["퍼피 구조대 공식 영어판", "Humdinger Loses His Mustache!"],
- "8irSFvoyLHQ": ["English Singsing 공식 영어 애니메이션", "Good morning + More Kids Dialogues"],
- "OoGHrIBLA6Q": ["Miraculous 공식 영어판", "Furious Fu · Miraculous Official"],
- "KGiQM_zjE4s": ["미라큘러스 공식 영어판", "Miraculous World · New York, Shanghai, Paris"],
- "VcnfAvJQaqM": ["미라큘러스 공식 영어판", "Animaestro"],
- "575lggh0mbY": ["미라큘러스 공식 영어판", "Wishmaker"],
- "12tEPn8KdkY": ["미라큘러스 공식 영어판", "Collusion"],
- "kdt1KSjJStg": ["미라큘러스 공식 영어판", "Gang of Secrets"],
- "_WHv1OK3ne0": ["미라큘러스 공식 영어판", "Mr. Pigeon 72"],
- "zc3vswcvpgo": ["미라큘러스 공식 영어판", "Derision"],
- "oJiD-Sja2-E": ["미라큘러스 공식 영어판", "Perfection"],
- "bQ3BuyKg3Ik": ["미라큘러스 공식 영어판", "Rocketear"],
- "W2zoToKbhUc": ["미라큘러스 공식 영어판", "Revelation"]
+ "UOctVeOug9k": [
+  "Disney Jr. · 소피아 공주",
+  "Sofia the First · Season 1"
+ ],
+ "YBf9Enamu1E": [
+  "Disney Jr. · 미키 마우스 펀하우스",
+  "Mickey Mouse Funhouse · Season 1"
+ ],
+ "o_YV7lSEbO0": [
+  "Disney Jr. · 미키 마우스 클럽하우스",
+  "Mickey Mouse Clubhouse · Season 1"
+ ],
+ "p7rdqG8ZzK0": [
+  "Disney Jr. · 미키 마우스 믹스드업 어드벤처",
+  "Mickey Mouse Mixed-Up Adventures · Season 1"
+ ],
+ "0vbD8tg28D0": [
+  "Disney Jr. · 미키 마우스 믹스드업 어드벤처",
+  "Mickey Mouse Mixed-Up Adventures · Happy Helpers"
+ ],
+ "p_j3zzO5uvM": [
+  "Disney Jr. · 미키 마우스 로드스터 레이서",
+  "Mickey Mouse Roadster Racers · Season 1"
+ ],
+ "70Y4YLxEhzs": [
+  "Disney Jr. · 미니의 보우툰",
+  "Minnie’s Bow-Toons · Mega Compilation"
+ ],
+ "_uUuO9TTNEI": [
+  "Disney Jr. · 미니의 보우툰",
+  "Minnie’s Bow-Toons · 90 Minutes"
+ ],
+ "63ZhTbEOIgI": [
+  "Disney Jr. · 팬시 낸시",
+  "Fancy Nancy · Chez Nancy / School de Fancy"
+ ],
+ "13kojHv4BV4": [
+  "Disney Jr. · 팬시 낸시",
+  "Fancy Nancy · Holiday Full Episode"
+ ],
+ "Kl6ELuJldCA": [
+  "Disney Jr. · 팬시 낸시",
+  "Fancy Nancy · Best Moments"
+ ],
+ "eKLi73Igr_g": [
+  "Disney Jr. · 팬시 낸시",
+  "Fancy Nancy · Fancy It Yourself!"
+ ],
+ "nszchmr9DFw": [
+  "Disney Jr. · 블루이",
+  "Bluey · 18 Full Episodes"
+ ],
+ "lBdbttgfmRw": [
+  "Disney Jr. · 스파이디와 놀라운 친구들",
+  "Spidey and His Amazing Friends · Season 1"
+ ],
+ "u11cuD5YcEI": [
+  "Disney Jr. · 닥 맥스터핀스",
+  "Doc McStuffins · Training Army Al / Spring Bingo Takes the Leap"
+ ],
+ "ChNH6wjvhqs": [
+  "Disney Jr. · 닥 맥스터핀스",
+  "Doc McStuffins · Out of the Box / Run Down Race Car"
+ ],
+ "Syjls_1iUzE": [
+  "Disney Jr. · 닥 맥스터핀스",
+  "Doc McStuffins · The Doc Is In"
+ ],
+ "nVGtEkcMPfw": [
+  "Disney Jr. · 닥 맥스터핀스",
+  "Doc McStuffins · The Doc and Bella Are In"
+ ],
+ "1ZQIqNJPBuE": [
+  "Disney Jr. · 핸디 매니",
+  "Handy Manny · New Year Full Episode"
+ ],
+ "WEurGXf0grY": [
+  "Disney Jr. · 소피아",
+  "Sofia the First: Once Upon a Princess · Disney Jr."
+ ],
+ "OEp8_8vl7eI": [
+  "Disney Jr. · 소피아 공주",
+  "Sofia the First · A Royal Mess"
+ ],
+ "gJ_QQeeYOJQ": [
+  "Disney Jr. 공식 영어판",
+  "Sofia the First · The Shy Princess"
+ ],
+ "Iv59e3QopC4": [
+  "Disney Channel · 덕테일즈",
+  "DuckTales · Season 1"
+ ],
+ "PNWu3Gct3Ps": [
+  "Disney Channel · 그래비티 폴스",
+  "Gravity Falls · Season 1"
+ ],
+ "S6vTpKRvm2w": [
+  "Disney Channel · 피니와 퍼브",
+  "Phineas and Ferb · Season 1"
+ ],
+ "LzyEOtAXneA": [
+  "Disney Channel · 피니와 퍼브",
+  "Phineas and Ferb · Season 1 Best Moments"
+ ],
+ "EhPzVV3JU3s": [
+  "Disney Channel · 빅 시티 그린",
+  "Big City Greens · Space Chicken / Steak Night"
+ ],
+ "NPHMvmQe8kA": [
+  "Disney Channel · 빅 시티 그린",
+  "Big City Greens · Quiet Please / Chipwrecked"
+ ],
+ "F49JQPo5W7A": [
+  "Disney Channel · 빅 시티 그린",
+  "Big City Greens · Holiday Full Episode"
+ ],
+ "0nOeFSgiADc": [
+  "Bluey 공식 영어판",
+  "Bluey · 8 Hours of Full Episodes"
+ ],
+ "RizLbny9r5E": [
+  "Bluey 공식 영어판",
+  "Bluey · 6 Hours of Full Episodes"
+ ],
+ "SZ9PD-s2k4w": [
+  "Bluey 공식 영어판",
+  "Bluey · Best Full Episodes Season 2"
+ ],
+ "T4uKrmq5i1U": [
+  "Bluey 공식 영어판",
+  "Bluey · Season 3 New Full Episodes"
+ ],
+ "Rlx1yXhMhYo": [
+  "Peppa Pig 공식 영어판",
+  "Mummy Pig’s Relaxation Day · Peppa Pig Official"
+ ],
+ "53PtlzrDjGI": [
+  "Peppa Pig 공식 영어판",
+  "When I Grow Up · Peppa Pig Official"
+ ],
+ "QwbjPAoTcts": [
+  "Peppa Pig 공식 영어판",
+  "Peppa’s Dentist Adventure · Peppa Pig Official"
+ ],
+ "LtHLUjVjRv4": [
+  "Peppa Pig 공식 영어판",
+  "Peppa Pig Tales · Peppa Pig Official"
+ ],
+ "haBBMpRV1k8": [
+  "Peppa Pig 공식 영어판",
+  "Peppa Pig Tales · 4 Hours · Peppa Pig Official"
+ ],
+ "rvsVuXyyt4c": [
+  "Peppa Pig 공식 영어판",
+  "Peppa Pig Tales 2026 · Peppa Pig Official"
+ ],
+ "OLTfkbajk7M": [
+  "Peppa Pig 공식 영어판",
+  "Learning Different Jobs With Peppa · Peppa Pig Official"
+ ],
+ "1fGpkbfo3Ns": [
+  "Peppa Pig 공식 영어판",
+  "George Needs New Clothes · Peppa Pig Official"
+ ],
+ "uDiZzAxCLCc": [
+  "Peppa Pig 공식 영어판",
+  "Shopping at the Food Market · Peppa Pig Official"
+ ],
+ "CSuSG6ft--Y": [
+  "Peppa Pig 공식 영어판",
+  "When I Grow Up · George Pig Official"
+ ],
+ "tQzSSdqAdnA": [
+  "Peppa Pig 공식 영어판",
+  "George’s New Clothes · George Pig Official"
+ ],
+ "_lMkyBg5rbw": [
+  "퍼피 구조대 공식 영어판",
+  "Humdinger Loses His Mustache!"
+ ],
+ "8irSFvoyLHQ": [
+  "English Singsing 공식 영어 애니메이션",
+  "Good morning + More Kids Dialogues"
+ ],
+ "OoGHrIBLA6Q": [
+  "Miraculous 공식 영어판",
+  "Furious Fu · Miraculous Official"
+ ],
+ "KGiQM_zjE4s": [
+  "미라큘러스 공식 영어판",
+  "Miraculous World · New York, Shanghai, Paris"
+ ],
+ "VcnfAvJQaqM": [
+  "미라큘러스 공식 영어판",
+  "Animaestro"
+ ],
+ "575lggh0mbY": [
+  "미라큘러스 공식 영어판",
+  "Wishmaker"
+ ],
+ "12tEPn8KdkY": [
+  "미라큘러스 공식 영어판",
+  "Collusion"
+ ],
+ "kdt1KSjJStg": [
+  "미라큘러스 공식 영어판",
+  "Gang of Secrets"
+ ],
+ "_WHv1OK3ne0": [
+  "미라큘러스 공식 영어판",
+  "Mr. Pigeon 72"
+ ],
+ "zc3vswcvpgo": [
+  "미라큘러스 공식 영어판",
+  "Derision"
+ ],
+ "oJiD-Sja2-E": [
+  "미라큘러스 공식 영어판",
+  "Perfection"
+ ],
+ "bQ3BuyKg3Ik": [
+  "미라큘러스 공식 영어판",
+  "Rocketear"
+ ],
+ "W2zoToKbhUc": [
+  "미라큘러스 공식 영어판",
+  "Revelation"
+ ],
+ "0hxFR6tezAc": [
+  "Peekaboo Kidz 공식 교육 채널",
+  "What Is Depression? · The Dr Binocs Show"
+ ],
+ "2PJwdgVyHr0": [
+  "Bluey 공식 영어판",
+  "A Letter from Dad · Bluey Compilation"
+ ],
+ "2Z5iHh2omRA": [
+  "BBC Learning English 공식",
+  "3D printers · 6 Minute English"
+ ],
+ "3cTM7s6UQrg": [
+  "BBC Learning English 공식",
+  "6 Minute English · 'Human behaviour 3' Box Set"
+ ],
+ "4uviHrd2Zh4": [
+  "BBC Learning English 공식",
+  "6 Minute English · 'Weird & wonderful' Box Set"
+ ],
+ "6Bzmb8uFQz4": [
+  "BBC Learning English 공식",
+  "What's your dream job? · Real Easy English"
+ ],
+ "AesgRREuCQI": [
+  "Free School 공식 교육 채널",
+  "Castles for Kids: What is a Castle?"
+ ],
+ "Aktz1IsFXAg": [
+  "BBC Learning English 공식",
+  "6 Minute English · 'Personality' Box Set"
+ ],
+ "DwFhrV_gA2c": [
+  "Peppa Pig 공식 영어판",
+  "The Marble Run WORLD RECORD"
+ ],
+ "EiCs_8ZKVJc": [
+  "BBC Learning English 공식",
+  "Does climate change make you anxious? · 6 Minute English"
+ ],
+ "JriTpFSQvyQ": [
+  "BBC Learning English 공식",
+  "6 Minute English · 'Language 4' Box Set"
+ ],
+ "KLf25wR7bNQ": [
+  "BBC Learning English 공식",
+  "How do you take your tea? · Real Easy English"
+ ],
+ "LXrh2AJa8nU": [
+  "BBC Learning English 공식",
+  "Late nights: Bad for health? BBC News Review"
+ ],
+ "M42Gp-AqKQo": [
+  "BBC Learning English 공식",
+  "I must be cruel, only to be kind - Shakespeare Speaks"
+ ],
+ "MrCklBFENkQ": [
+  "BBC Learning English 공식",
+  "Being slim: Is it in our genes? · 6 Minute English"
+ ],
+ "PVMCRMIgGcM": [
+  "BBC Learning English 공식",
+  "A healthy diet can include ultra-processed foods, study suggests"
+ ],
+ "QpYHnyO4-_U": [
+  "PBS KIDS 공식",
+  "Arthur · Through the Looking Glasses"
+ ],
+ "Sn6y6jYZ6Fg": [
+  "Peppa Pig 공식 영어판",
+  "The School Project"
+ ],
+ "WZFagRjAPOc": [
+  "Peppa Pig 공식 영어판",
+  "Penny Polar Bear's Mummies"
+ ],
+ "WcnNYtitN2g": [
+  "Peppa Pig 공식 영어판",
+  "Mummy Pig is the Strongest"
+ ],
+ "Xeo5bOP7PFc": [
+  "BBC Learning English 공식",
+  "How to love winter (even if you hate it!) · 6 Minute English"
+ ],
+ "YAsDeXcYyTg": [
+  "BBC Learning English 공식",
+  "Scared to speak English? · 6 Minute English"
+ ],
+ "bwYEdYaXExw": [
+  "BBC Learning English 공식",
+  "'Human body' expressions 2 · Box Set"
+ ],
+ "cjBmuCd1u0c": [
+  "Peppa Pig 공식 영어판",
+  "Peppa's First Day Of Work In The Office"
+ ],
+ "dJZ9CSbGueU": [
+  "BBC Learning English 공식",
+  "Personalised diets · 6 Minute English"
+ ],
+ "iwfLPYyPSv0": [
+  "Peppa Pig 공식 영어판",
+  "Painting with Hands and Potatoes with Peppa Pig"
+ ],
+ "k188_aGDklQ": [
+  "BBC Learning English 공식",
+  "Work emails: Office English episode 1"
+ ],
+ "lTfnbume5vQ": [
+  "Peppa Pig 공식 영어판",
+  "Peppa Pig Looks After Baby Chicks"
+ ],
+ "mZZVdQyYwg0": [
+  "BBC Learning English 공식",
+  "6 Minute English · 'The Human Body' Box Set"
+ ],
+ "n0rrgJ4MGdY": [
+  "BBC Learning English 공식",
+  "A real conversation in easy English about hair · Real Easy English"
+ ],
+ "pjFlVc-EDzc": [
+  "BBC Learning English 공식",
+  "What should you eat for a better night’s sleep? · 6 Minute English"
+ ],
+ "ssEOLoy8hcw": [
+  "BBC Learning English 공식",
+  "COP31 talks end with no agreement"
+ ],
+ "u5TITb4P2Mg": [
+  "BBC Learning English 공식",
+  "What English phrases really mean · 6 Minute English"
+ ],
+ "uE9Ik3ISYBc": [
+  "BBC Learning English 공식",
+  "50% adults overweight or obese by 2050: Global study"
+ ],
+ "uT8loXNAnzc": [
+  "BBC Learning English 공식",
+  "Is the weather in the UK really that bad? | Weather Words"
+ ],
+ "yvUGdsjPPGI": [
+  "Peppa Pig 공식 영어판",
+  "The Olden Days · Peppa Pig Official Minisodes"
+ ],
+ "lVFXbzzm1Bw": [
+  "BBC Learning English 공식",
+  "Millennials and business · 6 Minute English"
+ ],
+ "whb80ZkoxRY": [
+  "BBC Learning English 공식",
+  "6 Minute English · 'Fashion and Shopping' Box Set"
+ ],
+ "w5HVWjxuTAo": [
+  "Twinkl 공식 교육 채널",
+  "How to Make a DIY Four Part Art Pocket Folder"
+ ],
+ "4C4wlOAscvY": [
+  "BBC Learning English 공식",
+  "Talking about food · Real Easy English"
+ ],
+ "E660YrTDYrk": [
+  "Peppa Pig 공식 영어판",
+  "Grandpa Pig Gets an X-Ray! · Peppa Pig Adventures"
+ ],
+ "8RQ0ZiA-mKA": [
+  "BBC Learning English 공식",
+  "Astronauts home after 9 months in space"
+ ],
+ "EJaCDXUKbWk": [
+  "BBC Learning English 공식",
+  "How to talk about winter in English"
+ ],
+ "PXsPu1uWBng": [
+  "Peppa Pig 공식 영어판",
+  "Peppa Pig's Horsey Twinkle Toes Present"
+ ],
+ "9DXq7SRkD54": [
+  "BBC Learning English 공식",
+  "6 Minute English · 'Business & Work' Box Set"
+ ],
+ "2mnL9jPVzsk": [
+  "BBC Learning English 공식",
+  "Talking about clothes shopping · Easy English Conversations"
+ ],
+ "MlHJCNLa__k": [
+  "BBC Learning English 공식",
+  "Migrants cross Spanish border · Learning English from the News"
+ ],
+ "M5Rpl8vJ7c0": [
+  "Sesame Street 공식",
+  "Be Proud with Ava DuVernay"
+ ],
+ "HlvK6DLwCz4": [
+  "Nat Geo Kids 공식",
+  "How 3D Printers Work"
+ ],
+ "z9TIlM96lT8": [
+  "Crash Course Kids 공식",
+  "Gotta Eat! · Crash Course Kids"
+ ],
+ "j918PoWWaB0": [
+  "SciShow Kids 공식",
+  "How Do Our Bodies Move?"
+ ],
+ "n2aF9Hw3VsI": [
+  "Curious George 공식",
+  "George Goes to the Fair"
+ ],
+ "yCHHSShppXg": [
+  "Blippi 공식 교육 채널",
+  "Blippi Explores a Boat"
+ ],
+ "_iOBJ6YWjrs": [
+  "Blippi 공식 교육 채널",
+  "Blippi Makes Tie-Dye T-Shirts"
+ ],
+ "DNV8enpVwok": [
+  "Smithsonian 국립항공우주박물관 공식",
+  "The Attack on Pearl Harbor"
+ ]
 }

@@ -1,200 +1,579 @@
 {
  "day": 37,
  "clips": [
-  {"n": 1081, "video": "KGiQM_zjE4s", "start": 6061, "end": 6072, "cue": 6065,
+  {
+   "n": 1081,
+   "video": "KGiQM_zjE4s",
+   "start": 6061,
+   "end": 6072,
+   "cue": 6065,
    "line": "Revenge is the opposite of the |values| of the dragon.",
    "ko": "복수는 정반대야 / 용의 |가치|와는.",
-   "before": ["I want revenge on the guy who destroyed my whole life.", "난 복수하고 싶어 / 내 인생 전부를 망가뜨린 그 사람에게."],
-   "after": ["Your judgment and your intentions are clouded.", "너의 판단과 의도가 / 흐려져 있어."],
-   "exEn": "the |values| of the dragon", "exKo": "용의 |가치|",
-   "context": "복수하고 싶다는 말에 그것은 용의 가르침과 다르다고 타일러요."},
-  {"n": 1082, "video": "KGiQM_zjE4s", "start": 5055, "end": 5069, "cue": 5057,
+   "before": [
+    "I want revenge on the guy who destroyed my whole life.",
+    "난 복수하고 싶어 / 내 인생 전부를 망가뜨린 그 사람에게."
+   ],
+   "after": [
+    "Your judgment and your intentions are clouded.",
+    "너의 판단과 의도가 / 흐려져 있어."
+   ],
+   "exEn": "the |values| of the dragon",
+   "exKo": "용의 |가치|",
+   "context": "복수하고 싶다는 말에 그것은 용의 가르침과 다르다고 타일러요."
+  },
+  {
+   "n": 1082,
+   "video": "KGiQM_zjE4s",
+   "start": 5055,
+   "end": 5069,
+   "cue": 5057,
    "line": "Besides, his kung fu school had lost all its |local| customers, but he thought he could teach kung fu loving tourists.",
    "ko": "게다가 아버지의 쿵후 도장은 / |지역| 손님을 모두 잃었지만, / 아버지는 가르칠 수 있다고 생각하셨어 / 쿵후를 좋아하는 관광객들을.",
-   "before": ["He wanted me to know it.", "아버지는 내가 그걸 알기를 바라셨어."],
-   "after": ["But his school went up in smoke, and with it, everything he believed in.", "하지만 도장은 연기 속에 사라졌어, / 그리고 그와 함께 / 아버지가 믿던 모든 것도."],
-   "exEn": "its |local| customers", "exKo": "그곳의 |지역| 손님들",
-   "context": "영어를 배우게 된 사연과 아버지의 쿵후 도장 이야기를 들려줘요."},
-  {"n": 1083, "video": "0vbD8tg28D0", "start": 18629, "end": 18635, "cue": 18630,
+   "before": [
+    "He wanted me to know it.",
+    "아버지는 내가 그걸 알기를 바라셨어."
+   ],
+   "after": [
+    "But his school went up in smoke, and with it, everything he believed in.",
+    "하지만 도장은 연기 속에 사라졌어, / 그리고 그와 함께 / 아버지가 믿던 모든 것도."
+   ],
+   "exEn": "its |local| customers",
+   "exKo": "그곳의 |지역| 손님들",
+   "context": "영어를 배우게 된 사연과 아버지의 쿵후 도장 이야기를 들려줘요."
+  },
+  {
+   "n": 1083,
+   "video": "0vbD8tg28D0",
+   "start": 18629,
+   "end": 18635,
+   "cue": 18630,
    "line": "We should look for a |crowd|.",
    "ko": "|군중|이 모인 곳을 찾아야 해.",
-   "before": ["Thank you.", "고마워."],
-   "after": ["The more orders we get, the better.", "주문을 더 많이 받을수록 / 더 좋으니까."],
-   "exEn": "look for a |crowd|", "exKo": "|군중|을 찾다",
-   "context": "주문을 많이 받으려고 사람이 많은 곳을 찾기로 해요."},
-  {"n": 1084, "video": "KGiQM_zjE4s", "start": 5315, "end": 5324, "cue": 5317,
+   "before": [
+    "Thank you.",
+    "고마워."
+   ],
+   "after": [
+    "The more orders we get, the better.",
+    "주문을 더 많이 받을수록 / 더 좋으니까."
+   ],
+   "exEn": "look for a |crowd|",
+   "exKo": "|군중|을 찾다",
+   "context": "주문을 많이 받으려고 사람이 많은 곳을 찾기로 해요."
+  },
+  {
+   "n": 1084,
+   "video": "KGiQM_zjE4s",
+   "start": 5315,
+   "end": 5324,
+   "cue": 5317,
    "line": "What if that poor man's taken on a |debt| to buy these earrings?",
    "ko": "만약 그 불쌍한 아저씨가 |빚|을 졌으면 어떡해 / 이 귀걸이를 사려고?",
-   "before": ["Get them!", "저들을 잡아!"],
-   "after": ["Marinette, stop arguing and run.", "마리네뜨, 그만 따지고 뛰어."],
-   "exEn": "taken on a |debt|", "exKo": "|빚|을 졌다",
-   "context": "쫓기는 와중에도 귀걸이를 산 사람을 걱정해요."},
-  {"n": 1085, "video": "Iv59e3QopC4", "start": 287, "end": 293, "cue": 287,
+   "before": [
+    "Get them!",
+    "저들을 잡아!"
+   ],
+   "after": [
+    "Marinette, stop arguing and run.",
+    "마리네뜨, 그만 따지고 뛰어."
+   ],
+   "exEn": "taken on a |debt|",
+   "exKo": "|빚|을 졌다",
+   "context": "쫓기는 와중에도 귀걸이를 산 사람을 걱정해요."
+  },
+  {
+   "n": 1085,
+   "video": "Iv59e3QopC4",
+   "start": 287,
+   "end": 293,
+   "cue": 287,
    "line": "Every dent is coming out of your |salary|.",
    "ko": "찌그러진 자국 하나하나 / 자네 |급여|에서 깎을 걸세.",
-   "before": ["Eyes on the road, McQuack.", "앞을 보고 운전하게, 맥쿽."],
-   "after": ["Absolutely.", "물론이죠."],
-   "exEn": "out of your |salary|", "exKo": "네 |급여|에서",
-   "context": "운전사에게 차를 조심해서 몰라고 경고하는 장면이에요."},
-  {"n": 1086, "video": "Iv59e3QopC4", "start": 10311, "end": 10317, "cue": 10313,
+   "before": [
+    "Eyes on the road, McQuack.",
+    "앞을 보고 운전하게, 맥쿽."
+   ],
+   "after": [
+    "Absolutely.",
+    "물론이죠."
+   ],
+   "exEn": "out of your |salary|",
+   "exKo": "네 |급여|에서",
+   "context": "운전사에게 차를 조심해서 몰라고 경고하는 장면이에요."
+  },
+  {
+   "n": 1086,
+   "video": "Iv59e3QopC4",
+   "start": 10311,
+   "end": 10317,
+   "cue": 10313,
    "line": "Everyone |invests| in my company.",
    "ko": "모두가 내 회사에 |투자하지|.",
-   "before": ["I build hype for a fake product.", "나는 가짜 제품에 대한 기대를 잔뜩 부풀려."],
-   "after": ["Kablam! I'm a billionaire.", "짜잔! 나는 억만장자가 되는 거야."],
-   "exEn": "|invests| in my company", "exKo": "내 회사에 |투자한다|",
-   "context": "가짜 제품으로 돈을 벌려는 계획을 털어놓는 장면이에요."},
-  {"n": 1087, "video": "p7rdqG8ZzK0", "start": 37853, "end": 37858, "cue": 37853,
+   "before": [
+    "I build hype for a fake product.",
+    "나는 가짜 제품에 대한 기대를 잔뜩 부풀려."
+   ],
+   "after": [
+    "Kablam! I'm a billionaire.",
+    "짜잔! 나는 억만장자가 되는 거야."
+   ],
+   "exEn": "|invests| in my company",
+   "exKo": "내 회사에 |투자한다|",
+   "context": "가짜 제품으로 돈을 벌려는 계획을 털어놓는 장면이에요."
+  },
+  {
+   "n": 1087,
+   "video": "p7rdqG8ZzK0",
+   "start": 37853,
+   "end": 37858,
+   "cue": 37853,
    "line": "I'm on |duty|.",
    "ko": "나는 |임무| 수행 중이야.",
-   "before": ["No dancing.", "춤은 안 돼."],
-   "after": ["Dance, Goofy, dance.", "춤춰, 구피, 춤춰."],
-   "exEn": "on |duty|", "exKo": "|임무| 중인",
-   "context": "맡은 일이 있어서 춤을 추지 않으려고 해요."},
-  {"n": 1088, "video": "Iv59e3QopC4", "start": 9789, "end": 9796, "cue": 9790,
+   "before": [
+    "No dancing.",
+    "춤은 안 돼."
+   ],
+   "after": [
+    "Dance, Goofy, dance.",
+    "춤춰, 구피, 춤춰."
+   ],
+   "exEn": "on |duty|",
+   "exKo": "|임무| 중인",
+   "context": "맡은 일이 있어서 춤을 추지 않으려고 해요."
+  },
+  {
+   "n": 1088,
+   "video": "Iv59e3QopC4",
+   "start": 9789,
+   "end": 9796,
+   "cue": 9790,
    "line": "I'm just updating my |status| to hostage.",
    "ko": "그냥 내 |상태|를 '인질'로 바꾸는 중이야.",
-   "before": ["What are you doing?", "뭐 하는 거야?"],
-   "after": ["Feel like this could be huge for my online presence.", "이게 엄청난 도움이 될 것 같거든 / 내 온라인 인지도에."],
-   "exEn": "updating my |status|", "exKo": "내 |상태|를 업데이트하는",
-   "context": "붙잡힌 상황에서도 SNS에 올릴 생각만 해요."},
-  {"n": 1089, "video": "p_j3zzO5uvM", "start": 21068, "end": 21074, "cue": 21068,
+   "before": [
+    "What are you doing?",
+    "뭐 하는 거야?"
+   ],
+   "after": [
+    "Feel like this could be huge for my online presence.",
+    "이게 엄청난 도움이 될 것 같거든 / 내 온라인 인지도에."
+   ],
+   "exEn": "updating my |status|",
+   "exKo": "내 |상태|를 업데이트하는",
+   "context": "붙잡힌 상황에서도 SNS에 올릴 생각만 해요."
+  },
+  {
+   "n": 1089,
+   "video": "p_j3zzO5uvM",
+   "start": 21068,
+   "end": 21074,
+   "cue": 21068,
    "line": "Oh, it's so thrilling just being around all this |culture|.",
    "ko": "아, 정말 설레요 / 이 모든 |문화| 속에 있는 것만으로도.",
-   "before": ["", ""],
-   "after": ["It's so fancy.", "정말 근사해요."],
-   "exEn": "all this |culture|", "exKo": "이 모든 |문화|",
-   "context": "미술관의 작품들에 둘러싸여 감탄하는 장면이에요."},
-  {"n": 1090, "video": "p7rdqG8ZzK0", "start": 68, "end": 72, "cue": 68,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "It's so fancy.",
+    "정말 근사해요."
+   ],
+   "exEn": "all this |culture|",
+   "exKo": "이 모든 |문화|",
+   "context": "미술관의 작품들에 둘러싸여 감탄하는 장면이에요."
+  },
+  {
+   "n": 1090,
+   "video": "p7rdqG8ZzK0",
+   "start": 68,
+   "end": 72,
+   "cue": 68,
    "line": "Hello, |citizens| of Hot Dog Hills.",
    "ko": "안녕하세요, 핫도그 힐스 |시민| 여러분.",
-   "before": ["", ""],
-   "after": ["", ""],
-   "exEn": "|citizens| of Hot Dog Hills", "exKo": "핫도그 힐스의 |시민|들",
-   "context": "행사를 시작하며 마을 사람들에게 인사해요."},
-  {"n": 1091, "video": "S6vTpKRvm2w", "start": 9533, "end": 9543, "cue": 9534,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|citizens| of Hot Dog Hills",
+   "exKo": "핫도그 힐스의 |시민|들",
+   "context": "행사를 시작하며 마을 사람들에게 인사해요."
+  },
+  {
+   "n": 1091,
+   "video": "S6vTpKRvm2w",
+   "start": 9533,
+   "end": 9543,
+   "cue": 9534,
    "line": "If it's anything like Candace's parsnip allergy, I don't blame him for not wanting to appear in |public|.",
    "ko": "그게 캔디스의 파스닙 알레르기 같은 거라면, / 그를 탓할 수 없지 / |사람들 앞|에 나서고 싶어 하지 않는 걸.",
-   "before": ["Well, that's a bummer.", "이런, 아쉽네."],
-   "after": ["She gets blotchy, red, weird voice thingy.", "얘는 얼룩덜룩해지고, 빨개지고, 목소리도 이상해지거든."],
-   "exEn": "appear in |public|", "exKo": "|사람들 앞|에 나서다",
-   "context": "알레르기 때문에 공연이 취소됐다는 소식을 듣고 이야기해요."},
-  {"n": 1092, "video": "0vbD8tg28D0", "start": 6828, "end": 6834, "cue": 6828,
+   "before": [
+    "Well, that's a bummer.",
+    "이런, 아쉽네."
+   ],
+   "after": [
+    "She gets blotchy, red, weird voice thingy.",
+    "얘는 얼룩덜룩해지고, 빨개지고, 목소리도 이상해지거든."
+   ],
+   "exEn": "appear in |public|",
+   "exKo": "|사람들 앞|에 나서다",
+   "context": "알레르기 때문에 공연이 취소됐다는 소식을 듣고 이야기해요."
+  },
+  {
+   "n": 1092,
+   "video": "0vbD8tg28D0",
+   "start": 6828,
+   "end": 6834,
+   "cue": 6828,
    "line": "Some light reading material that I always |supply| to my guests.",
    "ko": "가볍게 읽을거리예요 / 제가 손님들께 항상 |제공하는|.",
-   "before": ["", ""],
-   "after": ["Enjoy.", "즐기세요."],
-   "exEn": "|supply| to my guests", "exKo": "손님들에게 |제공하다|",
-   "context": "손님에게 읽을거리를 건네는 장면이에요."},
-  {"n": 1093, "video": "KGiQM_zjE4s", "start": 5173, "end": 5179, "cue": 5173,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Enjoy.",
+    "즐기세요."
+   ],
+   "exEn": "|supply| to my guests",
+   "exKo": "손님들에게 |제공하다|",
+   "context": "손님에게 읽을거리를 건네는 장면이에요."
+  },
+  {
+   "n": 1093,
+   "video": "KGiQM_zjE4s",
+   "start": 5173,
+   "end": 5179,
+   "cue": 5173,
    "line": "That's the law of supply and |demand|, baby.",
    "ko": "그게 바로 공급과 |수요|의 법칙이지, 이봐.",
-   "before": ["", ""],
-   "after": ["It's precious to her, then it's precious to me.", "저 애한테 소중하다면, / 나한테도 소중한 거지."],
-   "exEn": "supply and |demand|", "exKo": "공급과 |수요|",
-   "context": "소중한 귀걸이를 돌려주는 대가로 큰돈을 요구하는 장면이에요."},
-  {"n": 1094, "video": "PNWu3Gct3Ps", "start": 4456, "end": 4470, "cue": 4463,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "It's precious to her, then it's precious to me.",
+    "저 애한테 소중하다면, / 나한테도 소중한 거지."
+   ],
+   "exEn": "supply and |demand|",
+   "exKo": "공급과 |수요|",
+   "context": "소중한 귀걸이를 돌려주는 대가로 큰돈을 요구하는 장면이에요."
+  },
+  {
+   "n": 1094,
+   "video": "PNWu3Gct3Ps",
+   "start": 4456,
+   "end": 4470,
+   "cue": 4463,
    "line": "It's |imported| all the way from Colombia.",
    "ko": "저 멀리 콜롬비아에서 |수입한| 거예요.",
-   "before": ["Well, I haven't seen the boy around, but since you're here, you simply must come in for coffee.", "글쎄요, 그 애는 못 봤지만, / 이왕 오셨으니 / 꼭 들어와서 커피 한잔하세요."],
-   "after": ["Wow. I went to jail there once.", "와. 나 거기서 감옥에 간 적 있는데."],
-   "exEn": "|imported| all the way", "exKo": "멀리서 |수입한|",
-   "context": "집에 찾아온 손님에게 커피를 권하는 장면이에요."},
-  {"n": 1096, "video": "Iv59e3QopC4", "start": 26921, "end": 26929, "cue": 26923,
+   "before": [
+    "Well, I haven't seen the boy around, but since you're here, you simply must come in for coffee.",
+    "글쎄요, 그 애는 못 봤지만, / 이왕 오셨으니 / 꼭 들어와서 커피 한잔하세요."
+   ],
+   "after": [
+    "Wow. I went to jail there once.",
+    "와. 나 거기서 감옥에 간 적 있는데."
+   ],
+   "exEn": "|imported| all the way",
+   "exKo": "멀리서 |수입한|",
+   "context": "집에 찾아온 손님에게 커피를 권하는 장면이에요."
+  },
+  {
+   "n": 1096,
+   "video": "Iv59e3QopC4",
+   "start": 26921,
+   "end": 26929,
+   "cue": 26923,
    "line": "Also, how much money do I need for an |account|?",
    "ko": "그리고, 돈이 얼마나 있어야 하나요 / |계좌|를 만들려면?",
-   "before": ["Are they actually suitable for playing polo?", "그게 실제로 폴로 경기를 하기에 알맞은가요?"],
-   "after": ["Is no money acceptable?", "돈이 없어도 되나요?"],
-   "exEn": "need for an |account|", "exKo": "|계좌|에 필요하다",
-   "context": "은행에서 계좌를 만들려고 이것저것 물어보는 장면이에요."},
-  {"n": 1098, "video": "Iv59e3QopC4", "start": 1214, "end": 1228, "cue": 1221,
+   "before": [
+    "Are they actually suitable for playing polo?",
+    "그게 실제로 폴로 경기를 하기에 알맞은가요?"
+   ],
+   "after": [
+    "Is no money acceptable?",
+    "돈이 없어도 되나요?"
+   ],
+   "exEn": "need for an |account|",
+   "exKo": "|계좌|에 필요하다",
+   "context": "은행에서 계좌를 만들려고 이것저것 물어보는 장면이에요."
+  },
+  {
+   "n": 1097,
+   "video": "Iv59e3QopC4",
+   "start": 1357,
+   "end": 1369,
+   "cue": 1357,
+   "replace": true,
+   "line": "Welcome new |employees| to Glomgold Industries, where our employees are the greatest treasure of all.",
+   "ko": "글롬골드 산업에 오신 / 새 |직원| 여러분 환영합니다, / 이곳에서는 직원이 / 가장 큰 보물이죠.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "new |employees|",
+   "exKo": "새 |직원|들",
+   "context": "회사 사장이 새로 고용한 직원들을 맞이해요."
+  },
+  {
+   "n": 1098,
+   "video": "Iv59e3QopC4",
+   "start": 1214,
+   "end": 1228,
+   "cue": 1221,
    "line": "Four times if you count each monster as an |individual| time.",
    "ko": "네 번이지 / 괴물 하나하나를 |개별| 횟수로 센다면.",
-   "before": ["In the short time I've known you, you've wrecked my home and my money bin, unleashed several ancient evils, and almost got me killed twice.", "너희를 알게 된 짧은 시간 동안, / 너희는 내 집과 금고를 망가뜨리고, / 고대의 악을 여럿 풀어놓고, / 나를 두 번이나 죽일 뻔했다."],
-   "after": ["", ""],
-   "exEn": "an |individual| time", "exKo": "|개별| 횟수",
-   "context": "아이들이 일으킨 소동을 하나하나 따지는 장면이에요."},
-  {"n": 1099, "video": "PNWu3Gct3Ps", "start": 21223, "end": 21229, "cue": 21223,
+   "before": [
+    "In the short time I've known you, you've wrecked my home and my money bin, unleashed several ancient evils, and almost got me killed twice.",
+    "너희를 알게 된 짧은 시간 동안, / 너희는 내 집과 금고를 망가뜨리고, / 고대의 악을 여럿 풀어놓고, / 나를 두 번이나 죽일 뻔했다."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "an |individual| time",
+   "exKo": "|개별| 횟수",
+   "context": "아이들이 일으킨 소동을 하나하나 따지는 장면이에요."
+  },
+  {
+   "n": 1099,
+   "video": "PNWu3Gct3Ps",
+   "start": 21223,
+   "end": 21229,
+   "cue": 21223,
    "line": "Look, Robbie, I'm not sure this |relationship|'s working.",
    "ko": "있잖아, 로비, / 이 |관계|가 잘 되고 있는지 모르겠어.",
-   "before": ["", ""],
-   "after": ["Maybe I should see other people.", "다른 사람들을 만나 봐야 할 것 같아."],
-   "exEn": "this |relationship|", "exKo": "이 |관계|",
-   "context": "남자 친구에게 헤어지자는 뜻을 꺼내는 장면이에요."},
-  {"n": 1100, "video": "1ZQIqNJPBuE", "start": 135, "end": 152, "cue": 138,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Maybe I should see other people.",
+    "다른 사람들을 만나 봐야 할 것 같아."
+   ],
+   "exEn": "this |relationship|",
+   "exKo": "이 |관계|",
+   "context": "남자 친구에게 헤어지자는 뜻을 꺼내는 장면이에요."
+  },
+  {
+   "n": 1100,
+   "video": "1ZQIqNJPBuE",
+   "start": 135,
+   "end": 152,
+   "cue": 138,
    "line": "Dropping a globo - a ball - at midnight is a |tradition| that started a long, long time ago, to mark the beginning of a new year.",
    "ko": "글로보, 즉 공을 자정에 떨어뜨리는 것은 / 아주 아주 오래전에 시작된 |전통|이야 / 새해의 시작을 알리기 위한.",
-   "before": ["Ooh, wait... I'm a hammer.", "어, 잠깐... 내가 망치잖아."],
-   "after": ["And in order to continue that tradition in Sheet Rock Hills, we need to hang up this ball for Mayor Rosa!", "그리고 그 전통을 시트록 힐스에서 이어 가려면, / 로사 시장님을 위해 이 공을 매달아야 해!"],
-   "exEn": "is a |tradition|", "exKo": "|전통|이다",
-   "context": "새해맞이에 공을 떨어뜨리는 이유를 설명해요."},
-  {"n": 1101, "video": "Iv59e3QopC4", "start": 27684, "end": 27696, "cue": 27688,
+   "before": [
+    "Ooh, wait... I'm a hammer.",
+    "어, 잠깐... 내가 망치잖아."
+   ],
+   "after": [
+    "And in order to continue that tradition in Sheet Rock Hills, we need to hang up this ball for Mayor Rosa!",
+    "그리고 그 전통을 시트록 힐스에서 이어 가려면, / 로사 시장님을 위해 이 공을 매달아야 해!"
+   ],
+   "exEn": "is a |tradition|",
+   "exKo": "|전통|이다",
+   "context": "새해맞이에 공을 떨어뜨리는 이유를 설명해요."
+  },
+  {
+   "n": 1101,
+   "video": "Iv59e3QopC4",
+   "start": 27684,
+   "end": 27696,
+   "cue": 27688,
    "line": "You report to them, the Waddle |consumer|, thanks to our brand new Hero on Demand app.",
    "ko": "자네는 그들에게 보고하는 거야, / 와들 |소비자|에게, / 우리의 새로운 '히어로 온 디맨드' 앱 덕분에.",
-   "before": ["Reporting to me? No, no, no, no.", "나한테 보고한다고? 아니, 아니, 아니."],
-   "after": ["We're going to be huge.", "우린 크게 성공할 거야."],
-   "exEn": "the Waddle |consumer|", "exKo": "와들 |소비자|",
-   "context": "히어로가 이제 앱 사용자들의 부름을 받게 된다고 알려 줘요."},
-  {"n": 1102, "video": "lBdbttgfmRw", "start": 6559, "end": 6572, "cue": 6565,
+   "before": [
+    "Reporting to me? No, no, no, no.",
+    "나한테 보고한다고? 아니, 아니, 아니."
+   ],
+   "after": [
+    "We're going to be huge.",
+    "우린 크게 성공할 거야."
+   ],
+   "exEn": "the Waddle |consumer|",
+   "exKo": "와들 |소비자|",
+   "context": "히어로가 이제 앱 사용자들의 부름을 받게 된다고 알려 줘요."
+  },
+  {
+   "n": 1102,
+   "video": "lBdbttgfmRw",
+   "start": 6559,
+   "end": 6572,
+   "cue": 6565,
    "line": "Wonderful, I knew you could handle the |responsibility|.",
    "ko": "훌륭해, / 너희가 그 |책임|을 감당할 줄 알았어.",
-   "before": ["But with some teamwork and some superhero smarts and webs, we got it back.", "하지만 팀워크와 / 슈퍼히어로의 지혜와 거미줄로 / 되찾았어요."],
-   "after": ["But I also called for another reason.", "그런데 다른 이유도 있어서 전화했단다."],
-   "exEn": "handle the |responsibility|", "exKo": "|책임|을 감당하다",
-   "context": "맡긴 물건을 무사히 되찾았다는 말을 듣고 칭찬해요."},
-  {"n": 1103, "video": "W2zoToKbhUc", "start": 181, "end": 188, "cue": 181,
+   "before": [
+    "But with some teamwork and some superhero smarts and webs, we got it back.",
+    "하지만 팀워크와 / 슈퍼히어로의 지혜와 거미줄로 / 되찾았어요."
+   ],
+   "after": [
+    "But I also called for another reason.",
+    "그런데 다른 이유도 있어서 전화했단다."
+   ],
+   "exEn": "handle the |responsibility|",
+   "exKo": "|책임|을 감당하다",
+   "context": "맡긴 물건을 무사히 되찾았다는 말을 듣고 칭찬해요."
+  },
+  {
+   "n": 1103,
+   "video": "W2zoToKbhUc",
+   "start": 181,
+   "end": 188,
+   "cue": 181,
    "line": "My son got close to this Marinette Dupain-Cheng, who's been nothing but a terrible |influence| on him.",
    "ko": "내 아들은 이 마리네뜨 뒤팽쳉과 가까워졌어, / 그 애는 아들에게 끔찍한 |영향|만 끼쳤지.",
-   "before": ["You failed.", "넌 실패했어."],
-   "after": ["", ""],
-   "exEn": "a terrible |influence|", "exKo": "끔찍한 |영향|",
-   "context": "아들의 친구 관계를 못마땅해하며 꾸짖는 장면이에요."},
-  {"n": 1104, "video": "0vbD8tg28D0", "start": 20487, "end": 20496, "cue": 20487,
+   "before": [
+    "You failed.",
+    "넌 실패했어."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a terrible |influence|",
+   "exKo": "끔찍한 |영향|",
+   "context": "아들의 친구 관계를 못마땅해하며 꾸짖는 장면이에요."
+  },
+  {
+   "n": 1104,
+   "video": "0vbD8tg28D0",
+   "start": 20487,
+   "end": 20496,
+   "cue": 20487,
    "line": "Minnie, Goofy, do you mind setting up the |obstacles|?",
    "ko": "미니, 구피, / |장애물|을 설치해 줄래요?",
-   "before": ["How can we help?", "저희가 어떻게 도울까요?"],
-   "after": ["And Daisy and Cuckoo-Loca, can you be the announcers?", "그리고 데이지와 쿠쿠로카, / 아나운서를 맡아 줄래요?"],
-   "exEn": "setting up the |obstacles|", "exKo": "|장애물|을 설치하기",
-   "context": "로열 올림픽 준비를 위해 할 일을 나눠 맡겨요."},
-  {"n": 1105, "video": "PNWu3Gct3Ps", "start": 25287, "end": 25294, "cue": 25289,
+   "before": [
+    "How can we help?",
+    "저희가 어떻게 도울까요?"
+   ],
+   "after": [
+    "And Daisy and Cuckoo-Loca, can you be the announcers?",
+    "그리고 데이지와 쿠쿠로카, / 아나운서를 맡아 줄래요?"
+   ],
+   "exEn": "setting up the |obstacles|",
+   "exKo": "|장애물|을 설치하기",
+   "context": "로열 올림픽 준비를 위해 할 일을 나눠 맡겨요."
+  },
+  {
+   "n": 1105,
+   "video": "PNWu3Gct3Ps",
+   "start": 25287,
+   "end": 25294,
+   "cue": 25289,
    "line": "This kid broke in and stole my |property|.",
    "ko": "이 꼬마가 몰래 들어와서 / 내 |재산|을 훔쳤어요.",
-   "before": ["Gideon's a fraud.", "기디언은 사기꾼이에요."],
-   "after": ["Arrest him, officer.", "저 애를 체포해요, 경찰관님."],
-   "exEn": "stole my |property|", "exKo": "내 |재산|을 훔쳤다",
-   "context": "사람들 앞에서 기디언의 잘못을 고발하는 장면이에요."},
-  {"n": 1107, "video": "S6vTpKRvm2w", "start": 33194, "end": 33200, "cue": 33196,
+   "before": [
+    "Gideon's a fraud.",
+    "기디언은 사기꾼이에요."
+   ],
+   "after": [
+    "Arrest him, officer.",
+    "저 애를 체포해요, 경찰관님."
+   ],
+   "exEn": "stole my |property|",
+   "exKo": "내 |재산|을 훔쳤다",
+   "context": "사람들 앞에서 기디언의 잘못을 고발하는 장면이에요."
+  },
+  {
+   "n": 1107,
+   "video": "S6vTpKRvm2w",
+   "start": 33194,
+   "end": 33200,
+   "cue": 33196,
    "line": "Thanks to all the viewers who |donated|.",
    "ko": "|기부해 주신| 모든 시청자 여러분 덕분입니다.",
-   "before": ["Seems they've just found a cure.", "방금 치료법을 찾은 것 같네요."],
-   "after": ["Bye now.", "그럼 안녕히 계세요."],
-   "exEn": "viewers who |donated|", "exKo": "|기부한| 시청자들",
-   "context": "모금 방송을 마무리하며 인사해요."},
-  {"n": 1108, "video": "YBf9Enamu1E", "start": 10330, "end": 10336, "cue": 10330,
+   "before": [
+    "Seems they've just found a cure.",
+    "방금 치료법을 찾은 것 같네요."
+   ],
+   "after": [
+    "Bye now.",
+    "그럼 안녕히 계세요."
+   ],
+   "exEn": "viewers who |donated|",
+   "exKo": "|기부한| 시청자들",
+   "context": "모금 방송을 마무리하며 인사해요."
+  },
+  {
+   "n": 1108,
+   "video": "YBf9Enamu1E",
+   "start": 10330,
+   "end": 10336,
+   "cue": 10330,
    "line": "I |predict| that today will be fun.",
    "ko": "내가 |예측하건대| / 오늘은 재미있을 거야.",
-   "before": ["", ""],
-   "after": ["Or a peacock's going to bite me.", "아니면 공작새가 나를 물거나."],
-   "exEn": "I |predict| that", "exKo": "나는 ~라고 |예측한다|",
-   "context": "축제에 도착해 들뜬 마음으로 말해요."},
-  {"n": 1109, "video": "70Y4YLxEhzs", "start": 5949, "end": 5955, "cue": 5949,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Or a peacock's going to bite me.",
+    "아니면 공작새가 나를 물거나."
+   ],
+   "exEn": "I |predict| that",
+   "exKo": "나는 ~라고 |예측한다|",
+   "context": "축제에 도착해 들뜬 마음으로 말해요."
+  },
+  {
+   "n": 1109,
+   "video": "70Y4YLxEhzs",
+   "start": 5949,
+   "end": 5955,
+   "cue": 5949,
    "line": "Can't wait to |show off| my Disco Duck moves at Goofy's big dance party.",
    "ko": "빨리 |자랑하고| 싶어 / 내 디스코 덕 춤 솜씨를 / 구피의 큰 댄스파티에서.",
-   "before": ["", ""],
-   "after": ["", ""],
-   "exEn": "can't wait to |show off|", "exKo": "빨리 |자랑하고| 싶다",
-   "context": "댄스파티를 앞두고 들떠 있어요."},
-  {"n": 1110, "video": "S6vTpKRvm2w", "start": 4565, "end": 4573, "cue": 4565,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "can't wait to |show off|",
+   "exKo": "빨리 |자랑하고| 싶다",
+   "context": "댄스파티를 앞두고 들떠 있어요."
+  },
+  {
+   "n": 1110,
+   "video": "S6vTpKRvm2w",
+   "start": 4565,
+   "end": 4573,
+   "cue": 4565,
    "line": "We came down here |looking for| a mummy, and I'm not leaving without one.",
    "ko": "우리는 미라를 |찾으러| 여기 내려왔으니, / 하나 없이는 안 떠날 거야.",
-   "before": ["But you know what?", "하지만 그거 알아?"],
-   "after": ["Let's get him.", "저 녀석을 잡자."],
-   "exEn": "|looking for| a mummy", "exKo": "미라를 |찾는|",
-   "context": "무서워하면서도 미라를 찾겠다고 다짐해요."}
+   "before": [
+    "But you know what?",
+    "하지만 그거 알아?"
+   ],
+   "after": [
+    "Let's get him.",
+    "저 녀석을 잡자."
+   ],
+   "exEn": "|looking for| a mummy",
+   "exKo": "미라를 |찾는|",
+   "context": "무서워하면서도 미라를 찾겠다고 다짐해요."
+  }
  ],
  "skipped": [
-  {"n": 1095, "word": "export", "reason": "자막에 나오는 장면 없음"},
-  {"n": 1097, "word": "employ", "reason": "동사 employ로 쓰인 장면 없음. employer, employee만 나옴"},
-  {"n": 1106, "word": "moral", "reason": "moral로 쓰인 장면 없음. morally(부사)와 사람 이름 Morales뿐"}
+  {
+   "n": 1095,
+   "word": "export",
+   "reason": "자막에 나오는 장면 없음"
+  },
+  {
+   "n": 1106,
+   "word": "moral",
+   "reason": "moral로 쓰인 장면 없음. morally(부사)와 사람 이름 Morales뿐"
+  }
  ],
  "notes": [
   "1087 duty: 'on duty'(근무 중) 표현으로 쓰임",

@@ -1,0 +1,90 @@
+{
+ "day": 1,
+ "clips": [
+  {
+   "n": 3,
+   "video": "M5Rpl8vJ7c0",
+   "start": 112,
+   "end": 119,
+   "cue": 116,
+   "replace": true,
+   "line": "Be |proud| of who you are and what you can do.",
+   "ko": "너 자신을 / 그리고 네가 할 수 있는 것을 / |자랑스러워해|.",
+   "before": [
+    "We all have so much to be proud of.",
+    "우리 모두 / 자랑스러워할 게 정말 많아요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "be |proud| of",
+   "exKo": "~을 |자랑스러워하다|",
+   "context": "자기 자신을 자랑스럽게 여기자고 이야기해요."
+  },
+  {
+   "n": 14,
+   "video": "zc3vswcvpgo",
+   "start": 809,
+   "end": 816,
+   "cue": 813,
+   "replace": true,
+   "line": "Your behavior is |cruel| and unacceptable.",
+   "ko": "네 행동은 / |잔인하고| / 용납할 수 없어.",
+   "before": [
+    "How could you say that in front of me and do such awful things to Marinette?",
+    "어떻게 내 앞에서 그런 말을 하고 / 마리네뜨에게 / 그렇게 끔찍한 짓을 할 수 있어?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|cruel| and unacceptable",
+   "exKo": "|잔인하고| 용납할 수 없는",
+   "context": "친구를 괴롭히는 아이에게 따끔하게 말해요."
+  },
+  {
+   "n": 15,
+   "video": "2PJwdgVyHr0",
+   "start": 1572,
+   "end": 1584,
+   "cue": 1577,
+   "replace": true,
+   "line": "Yeah, then I'll be the lion tamer, but I'm really |mean|, and that's why you want to run away.",
+   "ko": "응, 그럼 난 사자 조련사 할게, / 근데 난 진짜 |못돼서|, / 그래서 네가 도망가고 싶은 거야.",
+   "before": [
+    "I'll be a circus lion, and I want to run away back to the jungle.",
+    "난 서커스 사자 할래, / 그리고 정글로 도망가고 싶어."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "really |mean|",
+   "exKo": "진짜 |못된|",
+   "context": "서커스 놀이를 하며 각자 맡을 역할을 정해요."
+  },
+  {
+   "n": 17,
+   "video": "OEp8_8vl7eI",
+   "start": 657,
+   "end": 664,
+   "cue": 659,
+   "replace": true,
+   "line": "Right, enough |evil| cackling! Let's get that amulet!",
+   "ko": "좋아, |사악한| 웃음은 그만! / 저 목걸이를 차지하자!",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Where's Cedric?",
+    "세드릭은 어디 있지?"
+   ],
+   "exEn": "|evil| cackling",
+   "exKo": "|사악한| 웃음",
+   "context": "나쁜 마법사가 목걸이를 빼앗으려고 해요."
+  }
+ ],
+ "skipped": []
+}

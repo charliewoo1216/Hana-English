@@ -1,0 +1,88 @@
+{
+ "day": 5,
+ "clips": [
+  {
+   "n": 137,
+   "video": "S6vTpKRvm2w",
+   "start": 32074,
+   "end": 32084,
+   "cue": 32078,
+   "replace": true,
+   "line": "Why am I arguing this? Hand me the |suit|.",
+   "ko": "내가 왜 이걸로 다투고 있지? / 그 |슈트| 이리 줘.",
+   "before": [
+    "Candace, we are just kids.",
+    "캔디스, 우리는 그냥 애들이야."
+   ],
+   "after": [
+    "Let me turn on the oxygen.",
+    "산소를 켜 줄게."
+   ],
+   "exEn": "the |suit|",
+   "exKo": "그 |슈트|",
+   "context": "우주복을 입고 직접 나서려고 해요."
+  },
+  {
+   "n": 140,
+   "video": "PNWu3Gct3Ps",
+   "start": 12333,
+   "end": 12344,
+   "cue": 12338,
+   "line": "What's wrong? Are you saying these |heels| are too high?",
+   "ko": "왜 그래? / 이 |굽 높은 구두|가 / 너무 높다는 거야?",
+   "before": [
+    "High heels. You shouldn't have.",
+    "하이힐이네요. / 이런 걸 다 주시고."
+   ],
+   "after": [
+    "Do they make you uncomfortable?",
+    "그거 신으면 불편하니?"
+   ],
+   "exEn": "these |heels|",
+   "exKo": "이 |굽 높은 구두|",
+   "context": "생각지도 못한 하이힐을 선물로 받고 당황해요."
+  },
+  {
+   "n": 142,
+   "video": "whb80ZkoxRY",
+   "start": 1272,
+   "end": 1280,
+   "cue": 1276,
+   "line": "Yes, it's just |sandals| for you and sports trainers for me.",
+   "ko": "맞아요, 당신은 그냥 |샌들|이고 / 저는 운동화죠.",
+   "before": [
+    "Men don't have a style of footwear that can define them.",
+    "남자들에게는 / 자신을 드러내는 신발 스타일이 없어요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "just |sandals|",
+   "exKo": "그냥 |샌들|",
+   "context": "남자들이 즐겨 신는 신발에 대해 농담을 주고받아요."
+  },
+  {
+   "n": 146,
+   "video": "eKLi73Igr_g",
+   "start": 539,
+   "end": 549,
+   "cue": 545,
+   "replace": true,
+   "line": "I am going to show you how to make a plain outfit fancy, even an outfit as plain as |overalls|.",
+   "ko": "평범한 옷을 / 멋지게 만드는 방법을 보여 줄게요, / |멜빵바지|처럼 평범한 옷이라도요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "as plain as |overalls|",
+   "exKo": "|멜빵바지|만큼 평범한",
+   "context": "평범한 옷을 꾸미는 방법을 알려 줘요."
+  }
+ ],
+ "skipped": []
+}

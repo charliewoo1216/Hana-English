@@ -33,7 +33,7 @@ def main():
     a = ap.parse_args()
     rows = js('middleRows', '\nconst middleTitles'); titles = js('middleTitles', '\nconst middleStories')
     clips = json.loads(re.search(r'const middleYoutubeClips=(\{.*?\});\nconst middleRows=', HTML, re.S).group(1))
-    caps = {os.path.basename(f)[:-5]: json.load(open(f, encoding='utf-8')) for f in glob.glob(os.path.join(a.caps, '*.json')) if not f.endswith('.words.json')}
+    caps = {os.path.basename(f)[:-5]: json.load(open(f, encoding='utf-8')) for f in glob.glob(os.path.join(a.caps, '*.json')) if not f.endswith('.words.json') and not os.path.basename(f).startswith('@')}
     todo = [r for r in rows if str(r[0]) not in clips and (not a.day or (r[0] - 1) // 30 + 1 == a.day) and (not a.word or r[0] == a.word)]
     per_day = {}
     for n, word, meaning, *_ in todo:

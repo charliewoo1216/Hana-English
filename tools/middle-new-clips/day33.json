@@ -1,176 +1,523 @@
 {
  "day": 33,
  "clips": [
-  {"n": 961, "video": "Iv59e3QopC4", "start": 11107, "end": 11112, "cue": 11108,
+  {
+   "n": 961,
+   "video": "Iv59e3QopC4",
+   "start": 11107,
+   "end": 11112,
+   "cue": 11108,
    "line": "The |Earth| spins on its axis.",
    "ko": "|지구|가 자전축을 중심으로 도는 거야.",
-   "before": ["You know, a mummy doesn't actually bring you the sun, right?", "있잖아, 미라가 실제로 해를 가져다주는 건 아니야, 그렇지?"],
-   "after": ["", ""],
-   "exEn": "The |Earth| spins", "exKo": "|지구|가 돈다",
-   "context": "해가 뜨는 건 미라 덕분이 아니라고 알려 주는 장면이에요."},
-  {"n": 962, "video": "QwbjPAoTcts", "start": 2355, "end": 2365, "cue": 2358,
-   "line": "This is the |planet| called Saturn.",
-   "ko": "이건 |행성|이란다 / 토성이라고 불리는.",
-   "before": ["Are there other things in the sky?", "하늘에 다른 것들도 있어요?"],
-   "after": ["Wow! What are those pretty rings?", "와! 저 예쁜 고리들은 뭐예요?"],
-   "exEn": "the |planet| called Saturn", "exKo": "토성이라고 불리는 |행성|",
-   "context": "밤하늘에 보이는 것을 아이들에게 알려 주는 장면이에요."},
-  {"n": 963, "video": "haBBMpRV1k8", "start": 1691, "end": 1708, "cue": 1691,
-   "line": "I feel at one with the |universe|.",
-   "ko": "나는 |우주|와 하나가 된 기분이야.",
-   "before": ["You're telling me.", "내 말이 그 말이야."],
-   "after": ["Peppa and George must use their watering cans to water as many flowers as possible.", "페파와 조지는 물뿌리개를 써서 / 되도록 많은 꽃에 물을 줘야 해요."],
-   "exEn": "at one with the |universe|", "exKo": "|우주|와 하나가 된",
-   "context": "평화로운 분위기에 푹 빠져서 감탄해요."},
-  {"n": 964, "video": "1fGpkbfo3Ns", "start": 1162, "end": 1170, "cue": 1165,
+   "before": [
+    "You know, a mummy doesn't actually bring you the sun, right?",
+    "있잖아, 미라가 실제로 해를 가져다주는 건 아니야, 그렇지?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "The |Earth| spins",
+   "exKo": "|지구|가 돈다",
+   "context": "해가 뜨는 건 미라 덕분이 아니라고 알려 주는 장면이에요."
+  },
+  {
+   "n": 962,
+   "video": "S6vTpKRvm2w",
+   "start": 30148,
+   "end": 30154,
+   "cue": 30151,
+   "replace": true,
+   "line": "That |planet| doesn't even exist anymore.",
+   "ko": "그 |행성|은 / 이제 없잖아.",
+   "before": [
+    "A model of Pluto?",
+    "명왕성 모형이라고?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "that |planet|",
+   "exKo": "그 |행성|",
+   "context": "명왕성 모형을 보고 놀려요."
+  },
+  {
+   "n": 963,
+   "video": "KGiQM_zjE4s",
+   "start": 7457,
+   "end": 7468,
+   "cue": 7465,
+   "replace": true,
+   "line": "Parallel |universes|? Why didn't you tell me about this?",
+   "ko": "평행 |우주|라고? / 왜 나한테 / 이걸 말 안 해 줬어?",
+   "before": [
+    "They're the holders of the Miraculous from one of the billions of parallel universes in existence.",
+    "그들은 수십억 개의 평행 우주 중 / 한 곳에서 온 / 미라큘러스의 주인들이야."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "parallel |universes|",
+   "exKo": "평행 |우주|",
+   "context": "다른 세계에서 온 영웅들의 정체를 알게 돼요."
+  },
+  {
+   "n": 964,
+   "video": "1fGpkbfo3Ns",
+   "start": 1162,
+   "end": 1170,
+   "cue": 1165,
    "line": "It is the |solar| system, with all the planets.",
    "ko": "이건 |태양|계예요 / 모든 행성이 다 있는.",
-   "before": ["And what mask is yours, Edmond?", "그럼 네 가면은 뭐니, 에드먼드?"],
-   "after": ["I see.", "그렇구나."],
-   "exEn": "the |solar| system", "exKo": "|태양|계",
-   "context": "에드먼드가 자기가 만든 가면을 설명하는 장면이에요."},
-  {"n": 965, "video": "Iv59e3QopC4", "start": 32300, "end": 32310, "cue": 32300,
+   "before": [
+    "And what mask is yours, Edmond?",
+    "그럼 네 가면은 뭐니, 에드먼드?"
+   ],
+   "after": [
+    "I see.",
+    "그렇구나."
+   ],
+   "exEn": "the |solar| system",
+   "exKo": "|태양|계",
+   "context": "에드먼드가 자기가 만든 가면을 설명하는 장면이에요."
+  },
+  {
+   "n": 965,
+   "video": "Iv59e3QopC4",
+   "start": 32300,
+   "end": 32310,
+   "cue": 32300,
    "line": "Ah, the perfect vantage point to view the |lunar| eclipse.",
    "ko": "아, 완벽하게 전망 좋은 자리로군 / |월|식을 보기에.",
-   "before": ["", ""],
-   "after": ["Just me, the night sky, and a swirling shadow vortex.", "나와 밤하늘, / 그리고 소용돌이치는 그림자 회오리뿐이야."],
-   "exEn": "the |lunar| eclipse", "exKo": "|월|식",
-   "context": "월식을 보려고 좋은 자리를 잡은 장면이에요."},
-  {"n": 966, "video": "Iv59e3QopC4", "start": 25406, "end": 25413, "cue": 25407,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Just me, the night sky, and a swirling shadow vortex.",
+    "나와 밤하늘, / 그리고 소용돌이치는 그림자 회오리뿐이야."
+   ],
+   "exEn": "the |lunar| eclipse",
+   "exKo": "|월|식",
+   "context": "월식을 보려고 좋은 자리를 잡은 장면이에요."
+  },
+  {
+   "n": 966,
+   "video": "Iv59e3QopC4",
+   "start": 25406,
+   "end": 25413,
+   "cue": 25407,
    "line": "How are you going to distract an entire |crew| of bloodthirsty pirates?",
    "ko": "어떻게 주의를 돌릴 건데 / 피에 굶주린 해적 |선원들| 전체의?",
-   "before": ["Get them!", "저놈들 잡아라!"],
-   "after": ["", ""],
-   "exEn": "|crew| of bloodthirsty pirates", "exKo": "피에 굶주린 해적 |선원들|",
-   "context": "혼자서 해적들을 막겠다는 말에 놀라서 묻는 장면이에요."},
-  {"n": 967, "video": "LzyEOtAXneA", "start": 6485, "end": 6494, "cue": 6488,
+   "before": [
+    "Get them!",
+    "저놈들 잡아라!"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|crew| of bloodthirsty pirates",
+   "exKo": "피에 굶주린 해적 |선원들|",
+   "context": "혼자서 해적들을 막겠다는 말에 놀라서 묻는 장면이에요."
+  },
+  {
+   "n": 967,
+   "video": "LzyEOtAXneA",
+   "start": 6485,
+   "end": 6494,
+   "cue": 6488,
    "line": "Good thing we built two |rockets|.",
    "ko": "|로켓|을 두 대 만들어 둬서 다행이야.",
-   "before": ["We should probably go help her.", "우리가 가서 도와줘야 할 것 같아."],
-   "after": ["Wow, it's pretty.", "와, 예쁘다."],
-   "exEn": "built two |rockets|", "exKo": "|로켓| 두 대를 만들었다",
-   "context": "남은 로켓을 타고 따라가려고 해요."},
-  {"n": 968, "video": "o_YV7lSEbO0", "start": 5678, "end": 5694, "cue": 5678,
+   "before": [
+    "We should probably go help her.",
+    "우리가 가서 도와줘야 할 것 같아."
+   ],
+   "after": [
+    "Wow, it's pretty.",
+    "와, 예쁘다."
+   ],
+   "exEn": "built two |rockets|",
+   "exKo": "|로켓| 두 대를 만들었다",
+   "context": "남은 로켓을 타고 따라가려고 해요."
+  },
+  {
+   "n": 968,
+   "video": "o_YV7lSEbO0",
+   "start": 5678,
+   "end": 5694,
+   "cue": 5678,
    "line": "And don't forget, we used a baby elephant to weigh the balloon back down from |outer| space.",
    "ko": "그리고 잊지 마, / 우리는 아기 코끼리를 써서 / 풍선을 무겁게 눌러 다시 내려오게 했잖아 / 지구 |바깥의| 우주에서.",
-   "before": ["We caught the seven blue flags.", "우리는 파란 깃발 일곱 개를 잡았어."],
-   "after": ["And finally, we used a rope ladder to rescue Pete.", "그리고 마지막으로, / 줄사다리를 써서 피트를 구했지."],
-   "exEn": "from |outer| space", "exKo": "지구 |바깥의| 우주에서",
-   "context": "오늘 한 일을 하나씩 되짚어 보는 장면이에요."},
-  {"n": 969, "video": "UOctVeOug9k", "start": 28420, "end": 28430, "cue": 28420,
+   "before": [
+    "We caught the seven blue flags.",
+    "우리는 파란 깃발 일곱 개를 잡았어."
+   ],
+   "after": [
+    "And finally, we used a rope ladder to rescue Pete.",
+    "그리고 마지막으로, / 줄사다리를 써서 피트를 구했지."
+   ],
+   "exEn": "from |outer| space",
+   "exKo": "지구 |바깥의| 우주에서",
+   "context": "오늘 한 일을 하나씩 되짚어 보는 장면이에요."
+  },
+  {
+   "n": 969,
+   "video": "UOctVeOug9k",
+   "start": 28420,
+   "end": 28430,
+   "cue": 28420,
    "line": "I'm reading a book about mermaids right now, and it says a lot of times they only come up to the |surface| when they know humans aren't looking.",
    "ko": "저 지금 인어에 관한 책을 읽고 있는데요, / 거기 보면 인어들은 대개 / 물 |표면|으로 올라온대요 / 사람들이 안 보고 있다는 걸 알 때만.",
-   "before": ["Maybe they stayed underwater.", "어쩌면 계속 물속에 있었을지도 몰라요."],
-   "after": ["Nonsense.", "말도 안 되는 소리."],
-   "exEn": "come up to the |surface|", "exKo": "물 |표면|으로 올라오다",
-   "context": "인어를 본 사람이 왜 없는지 소피아가 설명하는 장면이에요."},
-  {"n": 970, "video": "nszchmr9DFw", "start": 1820, "end": 1825, "cue": 1822,
+   "before": [
+    "Maybe they stayed underwater.",
+    "어쩌면 계속 물속에 있었을지도 몰라요."
+   ],
+   "after": [
+    "Nonsense.",
+    "말도 안 되는 소리."
+   ],
+   "exEn": "come up to the |surface|",
+   "exKo": "물 |표면|으로 올라오다",
+   "context": "인어를 본 사람이 왜 없는지 소피아가 설명하는 장면이에요."
+  },
+  {
+   "n": 970,
+   "video": "nszchmr9DFw",
+   "start": 1820,
+   "end": 1825,
+   "cue": 1822,
    "line": "|Mercury|.",
    "ko": "|수성|이요.",
-   "before": ["And what's this planet called?", "그럼 이 행성은 이름이 뭐지?"],
-   "after": ["Good.", "잘했어."],
-   "exEn": "|Mercury|", "exKo": "|수성|",
-   "context": "잠자리에서 행성 책을 보며 이름을 맞히는 장면이에요."},
-  {"n": 971, "video": "UOctVeOug9k", "start": 2053, "end": 2058, "cue": 2053,
+   "before": [
+    "And what's this planet called?",
+    "그럼 이 행성은 이름이 뭐지?"
+   ],
+   "after": [
+    "Good.",
+    "잘했어."
+   ],
+   "exEn": "|Mercury|",
+   "exKo": "|수성|",
+   "context": "잠자리에서 행성 책을 보며 이름을 맞히는 장면이에요."
+  },
+  {
+   "n": 971,
+   "video": "UOctVeOug9k",
+   "start": 2053,
+   "end": 2058,
+   "cue": 2053,
    "line": "I'm the princess of |Venus|.",
    "ko": "나는 |금성|의 공주야.",
-   "before": ["Look at me.", "나 좀 봐."],
-   "after": ["", ""],
-   "exEn": "the princess of |Venus|", "exKo": "|금성|의 공주",
-   "context": "행성들 사이에서 신나게 장난치는 장면이에요."},
-  {"n": 972, "video": "0nOeFSgiADc", "start": 2933, "end": 2942, "cue": 2936,
+   "before": [
+    "Look at me.",
+    "나 좀 봐."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the princess of |Venus|",
+   "exKo": "|금성|의 공주",
+   "context": "행성들 사이에서 신나게 장난치는 장면이에요."
+  },
+  {
+   "n": 972,
+   "video": "0nOeFSgiADc",
+   "start": 2933,
+   "end": 2942,
+   "cue": 2936,
    "line": "Yeah, to get to |Mars|, we need a chief scientist to put us into hypersleep.",
    "ko": "응, |화성|에 가려면 / 수석 과학자가 필요해 / 우리를 초수면 상태에 들게 해 줄.",
-   "before": ["Well, I'm not sure we can pretend that.", "글쎄, 우리가 그런 척을 할 수 있을지 모르겠어."],
-   "after": ["Oh, okay.", "아, 알았어."],
-   "exEn": "get to |Mars|", "exKo": "|화성|에 가다",
-   "context": "아이들이 우주 탐험 놀이의 역할을 정하는 장면이에요."},
-  {"n": 974, "video": "QwbjPAoTcts", "start": 2365, "end": 2376, "cue": 2369,
-   "line": "|Saturn| is very, very cold.",
-   "ko": "|토성|은 아주, 아주 춥단다.",
-   "before": ["They are made of rock and ice.", "그건 바위와 얼음으로 이루어져 있단다."],
-   "after": ["We could build a snowman, George!", "우리 눈사람을 만들 수 있겠다, 조지!"],
-   "exEn": "|Saturn| is very, very cold", "exKo": "|토성|은 아주 춥다",
-   "context": "토성이 어떤 곳인지 아이들에게 알려 주는 장면이에요."},
-  {"n": 975, "video": "QwbjPAoTcts", "start": 2358, "end": 2369, "cue": 2362,
-   "line": "Wow! What are those pretty |rings|?",
-   "ko": "와! 저 예쁜 |고리|들은 뭐예요?",
-   "before": ["This is the planet called Saturn.", "이건 토성이라고 불리는 행성이란다."],
-   "after": ["They are made of rock and ice.", "그건 바위와 얼음으로 이루어져 있단다."],
-   "exEn": "those pretty |rings|", "exKo": "저 예쁜 |고리|들",
-   "context": "토성을 둘러싼 것이 무엇인지 궁금해해요."},
-  {"n": 976, "video": "S6vTpKRvm2w", "start": 33144, "end": 33149, "cue": 33144,
+   "before": [
+    "Well, I'm not sure we can pretend that.",
+    "글쎄, 우리가 그런 척을 할 수 있을지 모르겠어."
+   ],
+   "after": [
+    "Oh, okay.",
+    "아, 알았어."
+   ],
+   "exEn": "get to |Mars|",
+   "exKo": "|화성|에 가다",
+   "context": "아이들이 우주 탐험 놀이의 역할을 정하는 장면이에요."
+  },
+  {
+   "n": 974,
+   "video": "YBf9Enamu1E",
+   "start": 3153,
+   "end": 3163,
+   "cue": 3157,
+   "replace": true,
+   "line": "If you look out the window, you'll see the planet |Saturn|.",
+   "ko": "창밖을 보시면, / 행성 |토성|이 / 보일 거예요.",
+   "before": [
+    "Welcome aboard, folks. Captain Funny here.",
+    "탑승을 환영합니다, 여러분. / 퍼니 기장입니다."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the planet |Saturn|",
+   "exKo": "행성 |토성|",
+   "context": "우주선 기장이 창밖 풍경을 안내해요."
+  },
+  {
+   "n": 975,
+   "video": "YBf9Enamu1E",
+   "start": 3157,
+   "end": 3170,
+   "cue": 3164,
+   "replace": true,
+   "line": "Those are |rings|. And Saturn's rings are made of dust, rocks, and ice.",
+   "ko": "그건 |고리|예요. / 그리고 토성의 고리는 / 먼지와 돌, 얼음으로 되어 있어요.",
+   "before": [
+    "Ooh, Saturn has a really nice sidewalk all the way around it.",
+    "오, 토성은 빙 둘러서 / 정말 멋진 인도가 있네요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "those are |rings|",
+   "exKo": "그건 |고리|",
+   "context": "토성 둘레의 고리를 설명해요."
+  },
+  {
+   "n": 976,
+   "video": "S6vTpKRvm2w",
+   "start": 33144,
+   "end": 33149,
+   "cue": 33144,
    "line": "It's also been said that if you wish on a |comet|, your wish will come true.",
    "ko": "이런 말도 있단다, / |혜성|에 소원을 빌면 / 그 소원이 이루어진다고.",
-   "before": ["", ""],
-   "after": ["Wow.", "우와."],
-   "exEn": "wish on a |comet|", "exKo": "|혜성|에 소원을 빌다",
-   "context": "아빠가 오늘 밤 지나갈 혜성 이야기를 들려주는 장면이에요."},
-  {"n": 977, "video": "o_YV7lSEbO0", "start": 10335, "end": 10340, "cue": 10335,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Wow.",
+    "우와."
+   ],
+   "exEn": "wish on a |comet|",
+   "exKo": "|혜성|에 소원을 빌다",
+   "context": "아빠가 오늘 밤 지나갈 혜성 이야기를 들려주는 장면이에요."
+  },
+  {
+   "n": 977,
+   "video": "o_YV7lSEbO0",
+   "start": 10335,
+   "end": 10340,
+   "cue": 10335,
    "line": "The |telescope| will help us see things far, far away.",
    "ko": "|망원경|은 우리가 볼 수 있게 도와줄 거야 / 아주아주 멀리 있는 것들을.",
-   "before": ["", ""],
-   "after": ["", ""],
-   "exEn": "The |telescope| will help", "exKo": "|망원경|이 도와줄 것이다",
-   "context": "멀리 있는 친구를 찾으려고 도구를 꺼내요."},
-  {"n": 980, "video": "S6vTpKRvm2w", "start": 31503, "end": 31512, "cue": 31503,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "The |telescope| will help",
+   "exKo": "|망원경|이 도와줄 것이다",
+   "context": "멀리 있는 친구를 찾으려고 도구를 꺼내요."
+  },
+  {
+   "n": 980,
+   "video": "S6vTpKRvm2w",
+   "start": 31503,
+   "end": 31512,
+   "cue": 31503,
    "line": "He's built a |space station|, and due to budget cuts, we have no way of getting you into space.",
    "ko": "그자가 |우주 정거장|을 지었는데, / 예산 삭감 때문에 / 자네를 우주로 보낼 방법이 없네.",
-   "before": ["It's Doofenshmirtz.", "두펜슈머츠 일이네."],
-   "after": ["Now, I've contacted the president.", "자, 내가 대통령께 연락을 해 두었네."],
-   "exEn": "built a |space station|", "exKo": "|우주 정거장|을 지었다",
-   "context": "요원 P가 새 임무를 전달받는 장면이에요."},
-  {"n": 981, "video": "Iv59e3QopC4", "start": 32761, "end": 32770, "cue": 32761,
+   "before": [
+    "It's Doofenshmirtz.",
+    "두펜슈머츠 일이네."
+   ],
+   "after": [
+    "Now, I've contacted the president.",
+    "자, 내가 대통령께 연락을 해 두었네."
+   ],
+   "exEn": "built a |space station|",
+   "exKo": "|우주 정거장|을 지었다",
+   "context": "요원 P가 새 임무를 전달받는 장면이에요."
+  },
+  {
+   "n": 981,
+   "video": "Iv59e3QopC4",
+   "start": 32761,
+   "end": 32770,
+   "cue": 32761,
    "line": "Magica used the power of the |eclipse| to escape Scrooge's dime, only to trap him there instead.",
    "ko": "매지카가 |월식|의 힘을 이용해서 / 스크루지 할아버지의 동전에서 빠져나왔고, / 대신 할아버지를 거기에 가둬 버렸어.",
-   "before": ["Uh, guys, check this out.", "어, 얘들아, 이것 좀 봐."],
-   "after": ["We have to get to that dime and save Scrooge ourselves.", "우리가 직접 그 동전을 찾아가서 / 스크루지 할아버지를 구해야 해."],
-   "exEn": "the power of the |eclipse|", "exKo": "|월식|의 힘",
-   "context": "아이들이 무슨 일이 벌어졌는지 알아내는 장면이에요."},
-  {"n": 982, "video": "S6vTpKRvm2w", "start": 287, "end": 292, "cue": 288,
+   "before": [
+    "Uh, guys, check this out.",
+    "어, 얘들아, 이것 좀 봐."
+   ],
+   "after": [
+    "We have to get to that dime and save Scrooge ourselves.",
+    "우리가 직접 그 동전을 찾아가서 / 스크루지 할아버지를 구해야 해."
+   ],
+   "exEn": "the power of the |eclipse|",
+   "exKo": "|월식|의 힘",
+   "context": "아이들이 무슨 일이 벌어졌는지 알아내는 장면이에요."
+  },
+  {
+   "n": 982,
+   "video": "S6vTpKRvm2w",
+   "start": 287,
+   "end": 292,
+   "cue": 288,
    "line": "Did a |satellite| crash into the house?",
    "ko": "|위성|이 집에 추락하기라도 했니?",
-   "before": ["Mom, you got to come home right now.", "엄마, 지금 당장 집에 오셔야 해요."],
-   "after": ["No, no, no.", "아니, 아니, 아니에요."],
-   "exEn": "Did a |satellite| crash", "exKo": "|위성|이 추락했니",
-   "context": "딸의 다급한 전화에 엄마가 농담으로 받아치는 장면이에요."},
-  {"n": 983, "video": "S6vTpKRvm2w", "start": 113, "end": 121, "cue": 113,
+   "before": [
+    "Mom, you got to come home right now.",
+    "엄마, 지금 당장 집에 오셔야 해요."
+   ],
+   "after": [
+    "No, no, no.",
+    "아니, 아니, 아니에요."
+   ],
+   "exEn": "Did a |satellite| crash",
+   "exKo": "|위성|이 추락했니",
+   "context": "딸의 다급한 전화에 엄마가 농담으로 받아치는 장면이에요."
+  },
+  {
+   "n": 983,
+   "video": "S6vTpKRvm2w",
+   "start": 113,
+   "end": 121,
+   "cue": 113,
    "line": "What if, uh, what if a satellite falls out of |orbit| and crashes into the house?",
    "ko": "만약에, 어, 만약에 위성이 |궤도|를 벗어나서 / 집에 추락하면요?",
-   "before": ["Like what?", "예를 들면 어떤 거?"],
-   "after": ["If that happens, you're in charge.", "그런 일이 생기면, 네가 책임자야."],
-   "exEn": "falls out of |orbit|", "exKo": "|궤도|를 벗어나다",
-   "context": "책임자가 되고 싶어서 비상 상황을 지어내는 장면이에요."},
-  {"n": 986, "video": "S6vTpKRvm2w", "start": 33136, "end": 33146, "cue": 33138,
+   "before": [
+    "Like what?",
+    "예를 들면 어떤 거?"
+   ],
+   "after": [
+    "If that happens, you're in charge.",
+    "그런 일이 생기면, 네가 책임자야."
+   ],
+   "exEn": "falls out of |orbit|",
+   "exKo": "|궤도|를 벗어나다",
+   "context": "책임자가 되고 싶어서 비상 상황을 지어내는 장면이에요."
+  },
+  {
+   "n": 984,
+   "video": "YBf9Enamu1E",
+   "start": 25851,
+   "end": 25862,
+   "cue": 25854,
+   "replace": true,
+   "line": "We'll be the heroes. Hero of the |galaxy|, your tasks are complete.",
+   "ko": "우리가 영웅이 될 거야. / |은하|의 영웅이여, / 임무를 마쳤다.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "hero of the |galaxy|",
+   "exKo": "|은하|의 영웅",
+   "context": "우주 모험 게임을 끝내고 칭찬을 받아요."
+  },
+  {
+   "n": 986,
+   "video": "S6vTpKRvm2w",
+   "start": 33136,
+   "end": 33146,
+   "cue": 33138,
    "line": "Kermillian's Comet was named after an ancient Danville |astronomer|, Augustus Kermillian, who discovered the comet.",
    "ko": "커밀리언 혜성은 이름을 따온 거란다 / 옛날 댄빌의 |천문학자| 오거스터스 커밀리언에게서, / 그 혜성을 발견한.",
-   "before": ["Why is it called Kermillian's Comet, Dad?", "왜 커밀리언 혜성이라고 불러요, 아빠?"],
-   "after": ["", ""],
-   "exEn": "an ancient Danville |astronomer|", "exKo": "옛날 댄빌의 |천문학자|",
-   "context": "혜성 이름이 어디서 왔는지 아빠가 알려 주는 장면이에요."},
-  {"n": 989, "video": "UOctVeOug9k", "start": 9999, "end": 10002, "cue": 9999,
+   "before": [
+    "Why is it called Kermillian's Comet, Dad?",
+    "왜 커밀리언 혜성이라고 불러요, 아빠?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "an ancient Danville |astronomer|",
+   "exKo": "옛날 댄빌의 |천문학자|",
+   "context": "혜성 이름이 어디서 왔는지 아빠가 알려 주는 장면이에요."
+  },
+  {
+   "n": 989,
+   "video": "UOctVeOug9k",
+   "start": 9999,
+   "end": 10002,
+   "cue": 9999,
    "line": "Is your cottage |far from| here?",
    "ko": "너희 오두막은 여기|에서 멀리| 있니?",
-   "before": ["", ""],
-   "after": ["No, not really.", "아니, 별로 안 멀어."],
-   "exEn": "|far from| here", "exKo": "여기|에서 멀리|",
-   "context": "친구의 집이 어디쯤인지 물어보는 장면이에요."},
-  {"n": 990, "video": "_uUuO9TTNEI", "start": 2273, "end": 2286, "cue": 2279,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "No, not really.",
+    "아니, 별로 안 멀어."
+   ],
+   "exEn": "|far from| here",
+   "exKo": "여기|에서 멀리|",
+   "context": "친구의 집이 어디쯤인지 물어보는 장면이에요."
+  },
+  {
+   "n": 990,
+   "video": "_uUuO9TTNEI",
+   "start": 2273,
+   "end": 2286,
+   "cue": 2279,
    "line": "Oh, ladies, do you |by chance| have a pet that's as stylish as I am?",
    "ko": "오, 아가씨들, |혹시| 애완동물이 있나요 / 저만큼 세련된?",
-   "before": ["Your perfect match might be just around the corner.", "너에게 딱 맞는 짝이 / 바로 가까이에 있을지도 몰라."],
-   "after": ["", ""],
-   "exEn": "do you |by chance| have", "exKo": "|혹시| ~이 있나요",
-   "context": "손님이 자기와 어울리는 애완동물을 찾으러 온 장면이에요."}
+   "before": [
+    "Your perfect match might be just around the corner.",
+    "너에게 딱 맞는 짝이 / 바로 가까이에 있을지도 몰라."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "do you |by chance| have",
+   "exKo": "|혹시| ~이 있나요",
+   "context": "손님이 자기와 어울리는 애완동물을 찾으러 온 장면이에요."
+  }
  ],
  "skipped": [
-  {"n": 973, "word": "Jupiter", "reason": "자막에 나오지 않음"},
-  {"n": 978, "word": "Milky Way", "reason": "자막에 나오지 않음"},
-  {"n": 979, "word": "space shuttle", "reason": "자막에 나오지 않음"},
-  {"n": 984, "word": "galaxy", "reason": "노래 가사와 감탄사(Great galaxies)로만 나오고, 자막도 깨져 있음"},
-  {"n": 985, "word": "astronomy", "reason": "자막에 나오지 않음"},
-  {"n": 987, "word": "Big Bang", "reason": "한 번 나오는데 'get a big bang out of this'(큰 재미)라는 다른 뜻"},
-  {"n": 988, "word": "light year", "reason": "자막에 나오지 않음"}
+  {
+   "n": 973,
+   "word": "Jupiter",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 978,
+   "word": "Milky Way",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 979,
+   "word": "space shuttle",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 985,
+   "word": "astronomy",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 987,
+   "word": "Big Bang",
+   "reason": "한 번 나오는데 'get a big bang out of this'(큰 재미)라는 다른 뜻"
+  },
+  {
+   "n": 988,
+   "word": "light year",
+   "reason": "자막에 나오지 않음"
+  }
  ],
  "notes": [
   "986 astronomer: 자동 자막의 'Chameleon'을 작품 속 이름 'Kermillian'(Comet Kermillian 에피소드)으로 고쳐 적음. 추정이 섞여 있어 확인 필요",

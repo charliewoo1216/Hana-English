@@ -1,137 +1,407 @@
 {
  "day": 14,
  "clips": [
-  {"n": 392, "video": "uDiZzAxCLCc", "start": 1767, "end": 1776, "cue": 1771,
+  {
+   "n": 392,
+   "video": "uDiZzAxCLCc",
+   "start": 1767,
+   "end": 1776,
+   "cue": 1771,
    "line": "No, it's too |high|.",
    "ko": "안 돼, 너무 |높아|.",
-   "before": ["Let me have a go.", "내가 한번 해 볼게."],
-   "after": ["What can we do?", "어떻게 하지?"],
-   "exEn": "too |high|", "exKo": "너무 |높은|",
-   "context": "공이 나무에 걸렸는데 손이 닿지 않아요."},
-  {"n": 393, "video": "rvsVuXyyt4c", "start": 6451, "end": 6462, "cue": 6455,
-   "line": "Some toilets are very |low| down.",
-   "ko": "어떤 변기는 아주 |낮은| 곳에 있어요.",
-   "before": ["There are lots of different kinds of toilets in the toilet museum.", "여러 종류의 변기가 많이 있어요 / 변기 박물관에는."],
-   "after": ["Some you have to build yourself.", "어떤 것은 직접 만들어야 해요."],
-   "exEn": "very |low| down", "exKo": "아주 |낮은| 곳에",
-   "context": "변기 박물관에서 여러 가지 변기를 구경해요."},
-  {"n": 397, "video": "Rlx1yXhMhYo", "start": 2287, "end": 2299, "cue": 2291,
-   "line": "And we roll them |flat| with a rolling pin.",
-   "ko": "그리고 그것들을 밀어서 |납작하게| 만들어요 / 밀대로.",
-   "before": ["One, two, three, four!", "하나, 둘, 셋, 넷!"],
-   "after": ["Ah! It looks like a pizza now!", "아! 이제 피자처럼 보여요!"],
-   "exEn": "roll them |flat|", "exKo": "밀어서 |납작하게| 하다",
-   "context": "피자 반죽을 공 모양으로 나눈 뒤 밀대로 펴요."},
-  {"n": 399, "video": "_lMkyBg5rbw", "start": 280, "end": 286, "cue": 280,
+   "before": [
+    "Let me have a go.",
+    "내가 한번 해 볼게."
+   ],
+   "after": [
+    "What can we do?",
+    "어떻게 하지?"
+   ],
+   "exEn": "too |high|",
+   "exKo": "너무 |높은|",
+   "context": "공이 나무에 걸렸는데 손이 닿지 않아요."
+  },
+  {
+   "n": 393,
+   "video": "Iv59e3QopC4",
+   "start": 9679,
+   "end": 9689,
+   "cue": 9683,
+   "replace": true,
+   "line": "Here are the high-impact trampolines, the |low|-impact trampolines, and of course the no-impact trampolines.",
+   "ko": "여기는 충격이 큰 트램펄린, / 충격이 |낮은| 트램펄린, / 그리고 물론 / 충격이 없는 트램펄린이에요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|low|-impact",
+   "exKo": "충격이 |낮은|",
+   "context": "새로 연 놀이 공간을 소개해요."
+  },
+  {
+   "n": 397,
+   "video": "S6vTpKRvm2w",
+   "start": 14632,
+   "end": 14641,
+   "cue": 14635,
+   "replace": true,
+   "line": "Do you like my any-flat-surface magnet belt? It sticks to any |flat| surface.",
+   "ko": "내 '모든 평면' 자석 벨트 마음에 드나? / 어떤 |평평한| 면에도 / 달라붙지.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "any |flat| surface",
+   "exKo": "어떤 |평평한| 면",
+   "context": "악당이 새로 만든 발명품을 자랑해요."
+  },
+  {
+   "n": 399,
+   "video": "_lMkyBg5rbw",
+   "start": 280,
+   "end": 286,
+   "cue": 280,
    "line": "That looks too |deep| even for me.",
    "ko": "저건 너무 |깊어| 보여 / 나한테도.",
-   "before": ["", ""],
-   "after": ["", ""],
-   "exEn": "too |deep|", "exKo": "너무 |깊은|",
-   "context": "구조하러 가는 길에 깊은 곳을 보고 망설여요."},
-  {"n": 401, "video": "haBBMpRV1k8", "start": 3508, "end": 3527, "cue": 3519,
-   "line": "The foam is |light| enough to float and strong enough to hold the car.",
-   "ko": "스펀지는 물에 뜰 만큼 |가볍고| / 자동차를 버틸 만큼 튼튼해요.",
-   "before": ["Peppa is trying some very soft foam for her bridge.", "페파는 아주 부드러운 스펀지를 써 보고 있어요 / 다리를 만드는 데."],
-   "after": ["", ""],
-   "exEn": "|light| enough to float", "exKo": "물에 뜰 만큼 |가벼운|",
-   "context": "다리 만들기 실험에서 알맞은 재료를 찾아내요."},
-  {"n": 402, "video": "53PtlzrDjGI", "start": 232, "end": 245, "cue": 235,
-   "line": "I want to be |famous| for jumping in muddy puddles!",
-   "ko": "난 |유명해지고| 싶어요 / 진흙 웅덩이에서 뛰는 걸로!",
-   "before": ["Uh, there aren't that many jobs...", "어, 그런 직업은 그리 많지 않은데..."],
-   "after": ["I want to be famous for having a big tummy, Peppa, but that's never going to happen.", "난 배가 커다란 걸로 유명해지고 싶단다, 페파, / 하지만 그런 일은 절대 없을 거야."],
-   "exEn": "be |famous| for", "exKo": "~으로 |유명하다|",
-   "context": "페파가 커서 무엇이 되고 싶은지 이야기해요."},
-  {"n": 403, "video": "rvsVuXyyt4c", "start": 4296, "end": 4305, "cue": 4296,
-   "line": "If your glasses are |colorful|, everything will look more fun!",
-   "ko": "안경이 |알록달록하면|, / 모든 게 더 재미있어 보일 거예요!",
-   "before": ["", ""],
-   "after": ["Oh, they are smart, aren't they?", "오, 정말 멋지구나, 그렇지?"],
-   "exEn": "glasses are |colorful|", "exKo": "안경이 |알록달록하다|",
-   "context": "페파가 아빠의 출근용 안경을 골라 줘요."},
-  {"n": 405, "video": "0nOeFSgiADc", "start": 15, "end": 21, "cue": 18,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "too |deep|",
+   "exKo": "너무 |깊은|",
+   "context": "구조하러 가는 길에 깊은 곳을 보고 망설여요."
+  },
+  {
+   "n": 401,
+   "video": "Syjls_1iUzE",
+   "start": 306,
+   "end": 313,
+   "cue": 308,
+   "replace": true,
+   "line": "And I betcha that green |light| means Ricardo's all recharged.",
+   "ko": "그리고 장담하는데 / 저 초록 |불빛|은 / 리카르도가 다 충전됐다는 뜻이야.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "that green |light|",
+   "exKo": "저 초록 |불빛|",
+   "context": "장난감 로봇의 충전이 끝났는지 확인해요."
+  },
+  {
+   "n": 402,
+   "video": "13kojHv4BV4",
+   "start": 539,
+   "end": 549,
+   "cue": 543,
+   "replace": true,
+   "line": "Attention, everyone. Time to play my |famous| New Year's resolution game.",
+   "ko": "모두 주목. / 내 |유명한| 새해 결심 게임을 / 할 시간이야.",
+   "before": [
+    "Just a few more minutes, kiddo.",
+    "몇 분만 더 있으면 돼, 얘야."
+   ],
+   "after": [
+    "Yeah! Great idea.",
+    "좋아요! 멋진 생각이에요."
+   ],
+   "exEn": "my |famous| game",
+   "exKo": "내 |유명한| 게임",
+   "context": "새해 전날 밤 가족들과 게임을 해요."
+  },
+  {
+   "n": 403,
+   "video": "UOctVeOug9k",
+   "start": 33438,
+   "end": 33445,
+   "cue": 33439,
+   "replace": true,
+   "line": "Look at us. We're like big |colorful| bird girls.",
+   "ko": "우리 좀 봐. / 우리 꼭 크고 |화려한| / 새 소녀들 같아.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "I truly am a genius.",
+    "난 정말 천재야."
+   ],
+   "exEn": "big |colorful| bird girls",
+   "exKo": "크고 |화려한| 새 소녀들",
+   "context": "마법으로 깃털이 돋아난 친구들이 서로를 보고 웃어요."
+  },
+  {
+   "n": 405,
+   "video": "0nOeFSgiADc",
+   "start": 15,
+   "end": 21,
+   "cue": 18,
    "line": "It's made of |metal|.",
    "ko": "그건 |금속|으로 만들어졌어.",
-   "before": ["Well, I get an axe and chop a hole in it.", "그럼, 난 도끼를 가져와서 / 거기에 구멍을 낼 거야."],
-   "after": ["Your axe breaks.", "네 도끼가 부러져."],
-   "exEn": "made of |metal|", "exKo": "|금속|으로 만들어진",
-   "context": "상상 놀이에서 잠긴 뚜껑을 어떻게 열지 서로 말을 주고받아요."},
-  {"n": 406, "video": "QwbjPAoTcts", "start": 149, "end": 161, "cue": 153,
-   "line": "It's not a real dinosaur, it's made of |plastic|.",
-   "ko": "진짜 공룡이 아니에요, / |플라스틱|으로 만든 거예요.",
-   "before": ["Very pleased to meet you, Mr. Dinosaur.", "만나서 정말 반갑구나, 공룡 씨."],
-   "after": ["Hold tight.", "꽉 잡으렴."],
-   "exEn": "made of |plastic|", "exKo": "|플라스틱|으로 만든",
-   "context": "치과에서 조지의 공룡 장난감을 두고 이야기해요."},
-  {"n": 407, "video": "53PtlzrDjGI", "start": 5999, "end": 6011, "cue": 6003,
-   "line": "It's a |wide| river full of ducks.",
-   "ko": "|넓은| 강이란다 / 오리로 가득한.",
-   "before": ["What's Duck Land?", "오리 나라가 뭐예요?"],
-   "after": ["Duck Land! Let's go to Duck Land!", "오리 나라! 오리 나라에 가요!"],
-   "exEn": "a |wide| river", "exKo": "|넓은| 강",
-   "context": "어디로 놀러 갈지 고르는 장면이에요."},
-  {"n": 408, "video": "p7rdqG8ZzK0", "start": 4431, "end": 4444, "cue": 4436,
+   "before": [
+    "Well, I get an axe and chop a hole in it.",
+    "그럼, 난 도끼를 가져와서 / 거기에 구멍을 낼 거야."
+   ],
+   "after": [
+    "Your axe breaks.",
+    "네 도끼가 부러져."
+   ],
+   "exEn": "made of |metal|",
+   "exKo": "|금속|으로 만들어진",
+   "context": "상상 놀이에서 잠긴 뚜껑을 어떻게 열지 서로 말을 주고받아요."
+  },
+  {
+   "n": 406,
+   "video": "HlvK6DLwCz4",
+   "start": 83,
+   "end": 92,
+   "cue": 86,
+   "replace": true,
+   "line": "You can print with |plastic|, ceramics, glass, metal.",
+   "ko": "|플라스틱|, 도자기, 유리, 금속으로 / 인쇄할 수 있어.",
+   "before": [
+    "Can a 3D printer print with other stuff? Oh yeah!",
+    "3D 프린터로 다른 재료도 인쇄할 수 있어요? / 물론이지!"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "print with |plastic|",
+   "exKo": "|플라스틱|으로 인쇄하다",
+   "context": "3D 프린터로 쓸 수 있는 재료를 알려 줘요."
+  },
+  {
+   "n": 407,
+   "video": "o_YV7lSEbO0",
+   "start": 32514,
+   "end": 32524,
+   "cue": 32518,
+   "replace": true,
+   "line": "Well, is this box |wide| enough? It's a perfect match.",
+   "ko": "그럼, 이 상자는 충분히 |넓을까|? / 딱 맞아.",
+   "before": [
+    "Will this box work? No, that box is too wide.",
+    "이 상자는 될까? / 아니, 그 상자는 너무 넓어."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|wide| enough",
+   "exKo": "충분히 |넓은|",
+   "context": "리본 크기에 맞는 상자를 찾고 있어요."
+  },
+  {
+   "n": 408,
+   "video": "p7rdqG8ZzK0",
+   "start": 4431,
+   "end": 4444,
+   "cue": 4436,
    "line": "And these lug nuts are |tighter| than I thought.",
    "ko": "그리고 이 바퀴 너트는 더 |꽉 조여| 있네 / 내 생각보다.",
-   "before": ["I've got to fix that flat.", "펑크 난 타이어를 고쳐야 해."],
-   "after": ["Huh? This is no wrench.", "어? 이건 렌치가 아니잖아."],
-   "exEn": "|tighter| than I thought", "exKo": "생각보다 더 |꽉 조인|",
-   "context": "미키가 펑크 난 타이어를 갈아 끼우려고 해요."},
-  {"n": 409, "video": "1fGpkbfo3Ns", "start": 2547, "end": 2553, "cue": 2547,
-   "line": "Oh, no! The string has come |loose|!",
-   "ko": "오, 이런! 끈이 |풀려| 버렸어요!",
-   "before": ["", ""],
-   "after": ["Ah! My balloon!", "아! 내 풍선!"],
-   "exEn": "come |loose|", "exKo": "|느슨해져| 풀리다",
-   "context": "카니발 행진 중에 풍선을 묶은 끈이 풀려요."},
-  {"n": 410, "video": "lBdbttgfmRw", "start": 7176, "end": 7184, "cue": 7176,
+   "before": [
+    "I've got to fix that flat.",
+    "펑크 난 타이어를 고쳐야 해."
+   ],
+   "after": [
+    "Huh? This is no wrench.",
+    "어? 이건 렌치가 아니잖아."
+   ],
+   "exEn": "|tighter| than I thought",
+   "exKo": "생각보다 더 |꽉 조인|",
+   "context": "미키가 펑크 난 타이어를 갈아 끼우려고 해요."
+  },
+  {
+   "n": 409,
+   "video": "13kojHv4BV4",
+   "start": 498,
+   "end": 506,
+   "cue": 501,
+   "replace": true,
+   "line": "Guess we must've danced a wire |loose|.",
+   "ko": "우리가 춤추다가 / 전선이 |헐거워졌나| 봐.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "No worries. I'm on it.",
+    "걱정 마. 내가 고칠게."
+   ],
+   "exEn": "a wire |loose|",
+   "exKo": "|헐거워진| 전선",
+   "context": "신나게 춤추다 음악이 꺼져 버려요."
+  },
+  {
+   "n": 410,
+   "video": "lBdbttgfmRw",
+   "start": 7176,
+   "end": 7184,
+   "cue": 7176,
    "line": "His claws and his tail and his teeth are all too |sharp|.",
    "ko": "발톱도 꼬리도 이빨도 / 전부 너무 |날카로워|.",
-   "before": ["Our plan is not working.", "우리 계획이 통하지 않아."],
-   "after": ["", ""],
-   "exEn": "too |sharp|", "exKo": "너무 |날카로운|",
-   "context": "공룡 악당을 거미줄로 막으려다 실패한 장면이에요."},
-  {"n": 411, "video": "S6vTpKRvm2w", "start": 9858, "end": 9873, "cue": 9858,
+   "before": [
+    "Our plan is not working.",
+    "우리 계획이 통하지 않아."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "too |sharp|",
+   "exKo": "너무 |날카로운|",
+   "context": "공룡 악당을 거미줄로 막으려다 실패한 장면이에요."
+  },
+  {
+   "n": 411,
+   "video": "S6vTpKRvm2w",
+   "start": 9858,
+   "end": 9873,
+   "cue": 9858,
    "line": "But now, prepare to be astounded when the amazing semi-aquatic Perry, aided by Ferb, attempts to jump through that hoop into the |shallow| pond.",
    "ko": "자 이제, 깜짝 놀랄 준비를 하세요 / 놀라운 반수생 동물 페리가, / 퍼브의 도움을 받아, / 저 고리를 통과해 뛰어들 테니까요 / |얕은| 연못으로.",
-   "before": ["", ""],
-   "after": ["", ""],
-   "exEn": "the |shallow| pond", "exKo": "|얕은| 연못",
-   "context": "페리의 묘기를 관객에게 소개하는 장면이에요."},
-  {"n": 415, "video": "0vbD8tg28D0", "start": 19812, "end": 19820, "cue": 19812,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |shallow| pond",
+   "exKo": "|얕은| 연못",
+   "context": "페리의 묘기를 관객에게 소개하는 장면이에요."
+  },
+  {
+   "n": 412,
+   "video": "QpYHnyO4-_U",
+   "start": 678,
+   "end": 692,
+   "cue": 683,
+   "line": "I start with this |oval| shape, and then I give him eyes and a little triangle for his nose.",
+   "ko": "먼저 이 |타원형| 모양으로 시작해서, / 그다음 눈을 그려 주고 / 코로 작은 세모를 그려요.",
+   "before": [
+    "I invented a pet that Arthur could have.",
+    "저는 아서가 키울 수 있는 / 반려동물을 만들어 냈어요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "this |oval| shape",
+   "exKo": "이 |타원형| 모양",
+   "context": "작가가 강아지 캐릭터를 그리는 방법을 보여 줘요."
+  },
+  {
+   "n": 415,
+   "video": "0vbD8tg28D0",
+   "start": 19812,
+   "end": 19820,
+   "cue": 19812,
    "line": "Hey, you might want to fix that |crack| on the sidewalk.",
    "ko": "저기, 저 |틈|은 고치는 게 좋겠어요 / 인도에 난.",
-   "before": ["Hi, Happy Helpers.", "안녕하세요, 해피 헬퍼스."],
-   "after": ["", ""],
-   "exEn": "that |crack|", "exKo": "저 |틈|",
-   "context": "손님이 인도가 갈라진 것을 알려 줘요."},
-  {"n": 416, "video": "0vbD8tg28D0", "start": 4814, "end": 4827, "cue": 4816,
+   "before": [
+    "Hi, Happy Helpers.",
+    "안녕하세요, 해피 헬퍼스."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "that |crack|",
+   "exKo": "저 |틈|",
+   "context": "손님이 인도가 갈라진 것을 알려 줘요."
+  },
+  {
+   "n": 416,
+   "video": "0vbD8tg28D0",
+   "start": 4814,
+   "end": 4827,
+   "cue": 4816,
    "line": "Well, I don't recall, but when I glanced out my window, I saw its |glittering| rainbow glow.",
    "ko": "글쎄, 기억은 안 나지만, / 창밖을 흘끗 봤을 때 / |반짝이는| 무지갯빛을 봤어.",
-   "before": ["Did it mention me?", "내 얘기는 했어?"],
-   "after": ["Oh, it was the most beautiful creature I've ever seen.", "아, 내가 본 것 중 가장 아름다운 동물이었어."],
-   "exEn": "its |glittering| rainbow glow", "exKo": "|반짝이는| 무지갯빛",
-   "context": "유니콘을 봤다는 친구에게 어떻게 생겼는지 물어봐요."},
-  {"n": 418, "video": "QwbjPAoTcts", "start": 1108, "end": 1117, "cue": 1110,
-   "line": "There's a little |wooden| bird inside called a cuckoo.",
-   "ko": "안에 |나무로 만든| 작은 새가 있단다 / 뻐꾸기라고 하는.",
-   "before": ["Why is it called a cuckoo clock?", "왜 뻐꾸기시계라고 불러요?"],
-   "after": ["I've never seen a cuckoo.", "난 뻐꾸기를 본 적이 없어요."],
-   "exEn": "a little |wooden| bird", "exKo": "|나무로 만든| 작은 새",
-   "context": "오래된 뻐꾸기시계를 보며 이름의 유래를 물어봐요."},
-  {"n": 419, "video": "S6vTpKRvm2w", "start": 3467, "end": 3473, "cue": 3469,
+   "before": [
+    "Did it mention me?",
+    "내 얘기는 했어?"
+   ],
+   "after": [
+    "Oh, it was the most beautiful creature I've ever seen.",
+    "아, 내가 본 것 중 가장 아름다운 동물이었어."
+   ],
+   "exEn": "its |glittering| rainbow glow",
+   "exKo": "|반짝이는| 무지갯빛",
+   "context": "유니콘을 봤다는 친구에게 어떻게 생겼는지 물어봐요."
+  },
+  {
+   "n": 418,
+   "video": "AesgRREuCQI",
+   "start": 262,
+   "end": 273,
+   "cue": 269,
+   "replace": true,
+   "line": "After the portcullis was usually a thick, |wooden| gate.",
+   "ko": "내리닫이 쇠창살 뒤에는 / 보통 두꺼운 |나무| 문이 있었어요.",
+   "before": [
+    "The holes in a portcullis allowed the defenders to fire through it at advancing enemies.",
+    "쇠창살의 구멍으로 / 수비병들은 다가오는 적에게 / 활을 쏠 수 있었어요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a thick, |wooden| gate",
+   "exKo": "두꺼운 |나무| 문",
+   "context": "성의 입구가 어떻게 지켜졌는지 설명해요."
+  },
+  {
+   "n": 419,
+   "video": "S6vTpKRvm2w",
+   "start": 3467,
+   "end": 3473,
+   "cue": 3469,
    "line": "You mean crushed ice |covered with| blue carbs?",
    "ko": "그러니까 잘게 부순 얼음이라는 거네 / 파란 탄수화물로 |덮인|?",
-   "before": ["It's a snow cone. You want some?", "이건 빙수야. 좀 먹을래?"],
-   "after": ["Lame.", "시시해."],
-   "exEn": "|covered with| blue carbs", "exKo": "파란 탄수화물로 |덮인|",
-   "context": "빙수를 권하자 시큰둥하게 대꾸하는 장면이에요."}
+   "before": [
+    "It's a snow cone. You want some?",
+    "이건 빙수야. 좀 먹을래?"
+   ],
+   "after": [
+    "Lame.",
+    "시시해."
+   ],
+   "exEn": "|covered with| blue carbs",
+   "exKo": "파란 탄수화물로 |덮인|",
+   "context": "빙수를 권하자 시큰둥하게 대꾸하는 장면이에요."
+  }
  ],
  "skipped": [
-  {"n": 412, "word": "oval", "reason": "1건뿐이고 자동 자막이 깨져 있음(타원 뜻이 아님)"},
-  {"n": 417, "word": "firm", "reason": "단단한·회사 뜻 장면 없음. '단호한' 뜻 1건(70Y4YLxEhzs 4023초 \"we have to be nice and firm\")과 Ferb를 잘못 적은 것뿐"},
-  {"n": 420, "word": "prefer A to B", "reason": "prefer ... to ... 형태로 쓰인 장면 없음. prefer 단독만 있음"}
+  {
+   "n": 417,
+   "word": "firm",
+   "reason": "단단한·회사 뜻 장면 없음. '단호한' 뜻 1건(70Y4YLxEhzs 4023초 \"we have to be nice and firm\")과 Ferb를 잘못 적은 것뿐"
+  },
+  {
+   "n": 420,
+   "word": "prefer A to B",
+   "reason": "prefer ... to ... 형태로 쓰인 장면 없음. prefer 단독만 있음"
+  }
  ],
  "notes": [
   "409 loose: 카드 뜻은 '헐렁한'이지만 장면은 끈이 '풀린/느슨해진' 뜻(come loose).",

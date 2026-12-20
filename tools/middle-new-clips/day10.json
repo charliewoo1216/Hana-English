@@ -1,128 +1,417 @@
 {
  "day": 10,
  "clips": [
-  {"n": 273, "video": "o_YV7lSEbO0", "start": 26618, "end": 26630, "cue": 26625,
+  {
+   "n": 273,
+   "video": "o_YV7lSEbO0",
+   "start": 26618,
+   "end": 26630,
+   "cue": 26625,
    "line": "The |eraser|!",
    "ko": "|지우개|요!",
-   "before": ["What Mouseketool can we use to take away the extra hearts?", "어떤 마우스케툴을 쓰면 / 남는 하트를 없앨 수 있을까?"],
-   "after": ["Right!", "맞았어!"],
-   "exEn": "the |eraser|", "exKo": "그 |지우개|",
-   "context": "남는 그림을 없애려면 어떤 도구가 필요한지 골라요."},
-  {"n": 274, "video": "0nOeFSgiADc", "start": 741, "end": 748, "cue": 743,
+   "before": [
+    "What Mouseketool can we use to take away the extra hearts?",
+    "어떤 마우스케툴을 쓰면 / 남는 하트를 없앨 수 있을까?"
+   ],
+   "after": [
+    "Right!",
+    "맞았어!"
+   ],
+   "exEn": "the |eraser|",
+   "exKo": "그 |지우개|",
+   "context": "남는 그림을 없애려면 어떤 도구가 필요한지 골라요."
+  },
+  {
+   "n": 274,
+   "video": "0nOeFSgiADc",
+   "start": 741,
+   "end": 748,
+   "cue": 743,
    "line": "This is my |desk|.",
    "ko": "여기가 내 |책상|이야.",
-   "before": ["I'm the library lady.", "난 도서관 사서야."],
-   "after": ["I've got a stamp and a computer.", "도장이랑 컴퓨터도 있어."],
-   "exEn": "my |desk|", "exKo": "내 |책상|",
-   "context": "도서관 놀이를 하며 자기 자리를 소개해요."},
-  {"n": 276, "video": "53PtlzrDjGI", "start": 1651, "end": 1658, "cue": 1653,
-   "line": "Peppa, George, you're staying in my |room| tonight.",
-   "ko": "페파, 조지, 너희는 오늘 밤 / 내 |방|에서 잘 거야.",
-   "before": ["We're a noisy family.", "우린 시끄러운 가족이거든."],
-   "after": ["Oh, goodie!", "와, 신난다!"],
-   "exEn": "in my |room|", "exKo": "내 |방|에서",
-   "context": "사촌 집에 놀러 가서 잘 곳을 안내받아요."},
-  {"n": 277, "video": "NPHMvmQe8kA", "start": 1067, "end": 1073, "cue": 1069,
+   "before": [
+    "I'm the library lady.",
+    "난 도서관 사서야."
+   ],
+   "after": [
+    "I've got a stamp and a computer.",
+    "도장이랑 컴퓨터도 있어."
+   ],
+   "exEn": "my |desk|",
+   "exKo": "내 |책상|",
+   "context": "도서관 놀이를 하며 자기 자리를 소개해요."
+  },
+  {
+   "n": 276,
+   "video": "OEp8_8vl7eI",
+   "start": 386,
+   "end": 394,
+   "cue": 390,
+   "replace": true,
+   "line": "Wonderful! Let's go to the music |room|! Quickly!",
+   "ko": "좋아요! / 음악 |실|로 가요! / 빨리요!",
+   "before": [
+    "Well, I suppose the surprise can wait a bit longer.",
+    "음, 깜짝 선물은 / 조금 더 기다려도 되겠구나."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the music |room|",
+   "exKo": "음악 |실|",
+   "context": "들키지 않으려고 아빠를 다른 방으로 데려가요."
+  },
+  {
+   "n": 277,
+   "video": "NPHMvmQe8kA",
+   "start": 1067,
+   "end": 1073,
+   "cue": 1069,
    "line": "Put the |company| to work for you.",
    "ko": "|회사|가 널 위해 일하게 하렴.",
-   "before": ["You don't have to go it alone, son.", "혼자서 다 해낼 필요는 없단다, 아들아."],
-   "after": ["The company?", "회사요?"],
-   "exEn": "put the |company| to work", "exKo": "|회사|가 일하게 하다",
-   "context": "일이 자꾸 꼬인다는 아들에게 아버지가 조언해요."},
-  {"n": 278, "video": "Iv59e3QopC4", "start": 60, "end": 72, "cue": 60,
+   "before": [
+    "You don't have to go it alone, son.",
+    "혼자서 다 해낼 필요는 없단다, 아들아."
+   ],
+   "after": [
+    "The company?",
+    "회사요?"
+   ],
+   "exEn": "put the |company| to work",
+   "exKo": "|회사|가 일하게 하다",
+   "context": "일이 자꾸 꼬인다는 아들에게 아버지가 조언해요."
+  },
+  {
+   "n": 278,
+   "video": "Iv59e3QopC4",
+   "start": 60,
+   "end": 72,
+   "cue": 60,
    "line": "You can't wear this to your job |interview|.",
    "ko": "이걸 입고 갈 수는 없어요 / 취직 |면접|에.",
-   "before": ["Good morning, Uncle Donald.", "좋은 아침이에요, 도널드 삼촌."],
-   "after": ["You got to dress for the job you want, not the job you have, which is no job.", "원하는 직업에 맞게 입어야죠, / 지금 가진 직업 말고요, / 지금은 직업이 없지만요."],
-   "exEn": "your job |interview|", "exKo": "삼촌의 취직 |면접|",
-   "context": "면접 보러 가는 삼촌의 옷차림을 조카들이 챙겨 줘요."},
-  {"n": 283, "video": "1fGpkbfo3Ns", "start": 2557, "end": 2564, "cue": 2561,
-   "line": "We have to |call| the rescue service!",
-   "ko": "구조대에 |전화해야| 해요!",
-   "before": ["I'm flying away! Help!", "날아가고 있어요! 도와줘요!"],
-   "after": ["", ""],
-   "exEn": "|call| the rescue service", "exKo": "구조대에 |전화하다|",
-   "context": "누군가 하늘로 날아가 버려서 급히 도움을 청해요."},
-  {"n": 285, "video": "Iv59e3QopC4", "start": 11911, "end": 11923, "cue": 11914,
+   "before": [
+    "Good morning, Uncle Donald.",
+    "좋은 아침이에요, 도널드 삼촌."
+   ],
+   "after": [
+    "You got to dress for the job you want, not the job you have, which is no job.",
+    "원하는 직업에 맞게 입어야죠, / 지금 가진 직업 말고요, / 지금은 직업이 없지만요."
+   ],
+   "exEn": "your job |interview|",
+   "exKo": "삼촌의 취직 |면접|",
+   "context": "면접 보러 가는 삼촌의 옷차림을 조카들이 챙겨 줘요."
+  },
+  {
+   "n": 280,
+   "video": "HlvK6DLwCz4",
+   "start": 95,
+   "end": 104,
+   "cue": 98,
+   "replace": true,
+   "line": "The possibilities of 3D |printers| are endless. There's many different shapes and sizes of 3D printers.",
+   "ko": "3D |프린터|의 가능성은 / 끝이 없어. / 3D 프린터는 / 모양도 크기도 아주 다양해.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "3D |printers|",
+   "exKo": "3D |프린터|",
+   "context": "3D 프린터로 무엇을 만들 수 있는지 알려 줘요."
+  },
+  {
+   "n": 281,
+   "video": "iwfLPYyPSv0",
+   "start": 2476,
+   "end": 2488,
+   "cue": 2480,
+   "line": "Now we put the drawings in an |envelope| and post them to Mr. Potato.",
+   "ko": "이제 그림들을 |봉투|에 넣어서 / 미스터 포테이토에게 부치자.",
+   "before": [
+    "Oh, excellent!",
+    "오, 훌륭해!"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "in an |envelope|",
+   "exKo": "|봉투|에",
+   "context": "채소 그림을 그려 방송국에 보내려고 해요."
+  },
+  {
+   "n": 282,
+   "video": "w5HVWjxuTAo",
+   "start": 0,
+   "end": 10,
+   "cue": 0,
+   "line": "Here's how you make a DIY four-part art |folder|.",
+   "ko": "직접 만드는 네 칸짜리 미술 |서류철|은 / 이렇게 만들어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Fold the first piece of card vertically in half like this.",
+    "첫 번째 판지를 / 이렇게 세로로 반 접으세요."
+   ],
+   "exEn": "art |folder|",
+   "exKo": "미술 |서류철|",
+   "context": "그림을 넣어 둘 서류철을 직접 만드는 방법을 알려 줘요."
+  },
+  {
+   "n": 283,
+   "video": "gJ_QQeeYOJQ",
+   "start": 801,
+   "end": 808,
+   "cue": 805,
+   "replace": true,
+   "line": "Yes, yeah. I'll have my princess |call| your princess.",
+   "ko": "그래, 응. / 내 공주가 네 공주에게 / |전화하게| 할게.",
+   "before": [
+    "I had the greatest day ever! Come back tomorrow!",
+    "최고의 하루였어! / 내일 또 와!"
+   ],
+   "after": [
+    "Best friends forever!",
+    "영원한 단짝!"
+   ],
+   "exEn": "|call| your princess",
+   "exKo": "네 공주에게 |전화하다|",
+   "context": "헤어지며 다음에 또 연락하자고 장난스럽게 말해요."
+  },
+  {
+   "n": 285,
+   "video": "Iv59e3QopC4",
+   "start": 11911,
+   "end": 11923,
+   "cue": 11914,
    "line": "If we can get him back across the |seal|, maybe he'll stop trying to destroy everyone.",
    "ko": "그를 |봉인| 너머로 돌려보낼 수 있다면, / 어쩌면 모두를 없애려는 걸 / 멈출지도 몰라.",
-   "before": ["Oh, man.", "아, 이런."],
-   "after": ["How are we going to get a 10-foot mummy back across the seal?", "3미터나 되는 미라를 어떻게 / 봉인 너머로 돌려보내?"],
-   "exEn": "across the |seal|", "exKo": "|봉인| 너머로",
-   "context": "풀려난 미라를 막을 방법을 궁리해요."},
-  {"n": 286, "video": "p_j3zzO5uvM", "start": 8811, "end": 8817, "cue": 8811,
+   "before": [
+    "Oh, man.",
+    "아, 이런."
+   ],
+   "after": [
+    "How are we going to get a 10-foot mummy back across the seal?",
+    "3미터나 되는 미라를 어떻게 / 봉인 너머로 돌려보내?"
+   ],
+   "exEn": "across the |seal|",
+   "exKo": "|봉인| 너머로",
+   "context": "풀려난 미라를 막을 방법을 궁리해요."
+  },
+  {
+   "n": 286,
+   "video": "p_j3zzO5uvM",
+   "start": 8811,
+   "end": 8817,
+   "cue": 8811,
    "line": "Paper |clips| for the office.",
    "ko": "사무실에서 쓸 종이 |클립|.",
-   "before": ["", ""],
-   "after": ["Um, we still need paper clips for the office.", "음, 사무실에서 쓸 종이 클립을 / 아직 사야 해."],
-   "exEn": "paper |clips|", "exKo": "종이 |클립|",
-   "context": "쇼핑하다가 원래 사려던 물건을 떠올려요."},
-  {"n": 287, "video": "Rlx1yXhMhYo", "start": 5565, "end": 5574, "cue": 5568,
-   "line": "Now, we |pin| it to the straw!",
-   "ko": "이제, 이걸 빨대에 |핀으로 고정해요|!",
-   "before": ["Just one side of each corner, Freddy.", "모서리마다 한쪽만이야, 프레디."],
-   "after": ["Maybe I should do the pinning, Peppa...", "핀 꽂는 건 내가 하는 게 좋겠구나, 페파..."],
-   "exEn": "|pin| it to the straw", "exKo": "빨대에 |핀으로 고정하다|",
-   "context": "종이로 바람개비를 만드는 장면이에요."},
-  {"n": 289, "video": "PNWu3Gct3Ps", "start": 20071, "end": 20083, "cue": 20076,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Um, we still need paper clips for the office.",
+    "음, 사무실에서 쓸 종이 클립을 / 아직 사야 해."
+   ],
+   "exEn": "paper |clips|",
+   "exKo": "종이 |클립|",
+   "context": "쇼핑하다가 원래 사려던 물건을 떠올려요."
+  },
+  {
+   "n": 287,
+   "video": "0vbD8tg28D0",
+   "start": 21488,
+   "end": 21501,
+   "cue": 21494,
+   "replace": true,
+   "line": "A 7-10 split. That's the same |pin| problem that Clarabelle had last year when she lost the championship.",
+   "ko": "7-10 스플릿이네요. / 클라라벨이 작년에 우승을 놓쳤을 때와 / 똑같은 |핀| 문제예요.",
+   "before": [
+    "Roly Bully has left four pins standing.",
+    "롤리 불리가 핀 네 개를 남겼어요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the same |pin| problem",
+   "exKo": "똑같은 |핀| 문제",
+   "context": "볼링 경기에서 남은 핀을 중계해요."
+  },
+  {
+   "n": 289,
+   "video": "PNWu3Gct3Ps",
+   "start": 20071,
+   "end": 20083,
+   "cue": 20076,
    "line": "Okay, so I was cleaning up behind this |bookcase| and boom, mystery door.",
    "ko": "그러니까, 내가 이 |책장| 뒤를 청소하고 있었는데 / 짜잔, 수수께끼의 문이 나온 거야.",
-   "before": ["Dudes, I found some kind of secret hidden room in the shack.", "얘들아, 내가 오두막에서 / 비밀의 숨겨진 방 같은 걸 찾았어."],
-   "after": ["This old shack is full of weird secrets.", "이 낡은 오두막은 / 이상한 비밀로 가득해."],
-   "exEn": "behind this |bookcase|", "exKo": "이 |책장| 뒤에",
-   "context": "숨겨진 방을 어떻게 찾았는지 친구들에게 알려 줘요."},
-  {"n": 290, "video": "p_j3zzO5uvM", "start": 10171, "end": 10181, "cue": 10171,
+   "before": [
+    "Dudes, I found some kind of secret hidden room in the shack.",
+    "얘들아, 내가 오두막에서 / 비밀의 숨겨진 방 같은 걸 찾았어."
+   ],
+   "after": [
+    "This old shack is full of weird secrets.",
+    "이 낡은 오두막은 / 이상한 비밀로 가득해."
+   ],
+   "exEn": "behind this |bookcase|",
+   "exKo": "이 |책장| 뒤에",
+   "context": "숨겨진 방을 어떻게 찾았는지 친구들에게 알려 줘요."
+  },
+  {
+   "n": 290,
+   "video": "p_j3zzO5uvM",
+   "start": 10171,
+   "end": 10181,
+   "cue": 10171,
    "line": "Hi, this is Mr. Doozy speaking, |manager| of the Snoozy Doozy Bed and Breakfast, that cute little hotel just outside of town.",
    "ko": "안녕하세요, 저는 두지입니다, / 스누지 두지 민박의 |관리자|고요, / 마을 바로 외곽에 있는 그 아담한 호텔 말이에요.",
-   "before": ["Minnie speaking.", "미니입니다."],
-   "after": ["", ""],
-   "exEn": "|manager| of the Snoozy Doozy", "exKo": "스누지 두지의 |관리자|",
-   "context": "도움을 청하려고 전화를 걸어 자기소개를 해요."},
-  {"n": 291, "video": "0vbD8tg28D0", "start": 9262, "end": 9265, "cue": 9262,
+   "before": [
+    "Minnie speaking.",
+    "미니입니다."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|manager| of the Snoozy Doozy",
+   "exKo": "스누지 두지의 |관리자|",
+   "context": "도움을 청하려고 전화를 걸어 자기소개를 해요."
+  },
+  {
+   "n": 291,
+   "video": "0vbD8tg28D0",
+   "start": 9262,
+   "end": 9265,
+   "cue": 9262,
    "line": "What's with the flying |calculator|?",
    "ko": "저 날아다니는 |계산기|는 뭐야?",
-   "before": ["", ""],
-   "after": ["", ""],
-   "exEn": "the flying |calculator|", "exKo": "날아다니는 |계산기|",
-   "context": "낯선 기계가 날아다니는 것을 보고 물어봐요."},
-  {"n": 293, "video": "S6vTpKRvm2w", "start": 17868, "end": 17874, "cue": 17868,
-   "line": "Quick, could you hand me that |staple| gun right over there?",
-   "ko": "얼른, 저기 있는 |스테이플| 건 좀 건네줄래?",
-   "before": ["", ""],
-   "after": ["Thank you.", "고마워."],
-   "exEn": "that |staple| gun", "exKo": "저 |스테이플| 건(철심을 박는 도구)",
-   "context": "파티 장식을 달다가 도구를 건네 달라고 부탁해요."},
-  {"n": 296, "video": "575lggh0mbY", "start": 36, "end": 46, "cue": 40,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the flying |calculator|",
+   "exKo": "날아다니는 |계산기|",
+   "context": "낯선 기계가 날아다니는 것을 보고 물어봐요."
+  },
+  {
+   "n": 293,
+   "video": "w5HVWjxuTAo",
+   "start": 17,
+   "end": 27,
+   "cue": 22,
+   "line": "Secure the edges by |stapling| the ends like this.",
+   "ko": "끝부분을 이렇게 |스테이플러로 찍어서| / 가장자리를 고정하세요.",
+   "before": [
+    "Open the card out and place the first piece of card inside.",
+    "판지를 펼치고 / 첫 번째 판지를 안에 넣으세요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|stapling| the ends",
+   "exKo": "끝을 |스테이플러로 고정하기|",
+   "context": "종이 서류철의 가장자리를 단단히 붙이는 단계예요."
+  },
+  {
+   "n": 296,
+   "video": "575lggh0mbY",
+   "start": 36,
+   "end": 46,
+   "cue": 40,
    "line": "The |document| that Marinette just handed you includes a map of Paris with the locations of each career booth.",
    "ko": "마리네트가 방금 나눠 준 |서류|에는 / 파리 지도가 들어 있습니다 / 각 직업 부스의 위치가 표시된.",
-   "before": ["You'll meet professionals who will tell you about their careers.", "여러분은 전문가들을 만날 겁니다 / 자기 직업에 대해 이야기해 줄."],
-   "after": ["", ""],
-   "exEn": "the |document|", "exKo": "그 |서류|",
-   "context": "선생님이 직업 체험 행사를 안내해요."},
-  {"n": 299, "video": "KGiQM_zjE4s", "start": 5035, "end": 5042, "cue": 5035,
+   "before": [
+    "You'll meet professionals who will tell you about their careers.",
+    "여러분은 전문가들을 만날 겁니다 / 자기 직업에 대해 이야기해 줄."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "the |document|",
+   "exKo": "그 |서류|",
+   "context": "선생님이 직업 체험 행사를 안내해요."
+  },
+  {
+   "n": 299,
+   "video": "KGiQM_zjE4s",
+   "start": 5035,
+   "end": 5042,
+   "cue": 5035,
    "line": "French superheroes |deal with| lost tourists?",
    "ko": "프랑스 슈퍼히어로가 / 길 잃은 관광객 문제도 |처리해요|?",
-   "before": ["", ""],
-   "after": ["Uh, yes, among other things.", "어, 네, 여러 가지 일 중 하나죠."],
-   "exEn": "|deal with| lost tourists", "exKo": "길 잃은 관광객 문제를 |처리하다|",
-   "context": "파리의 히어로가 상하이에서 실종된 소녀를 찾는다고 하자 되물어요."},
-  {"n": 300, "video": "S6vTpKRvm2w", "start": 320, "end": 330, "cue": 320,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Uh, yes, among other things.",
+    "어, 네, 여러 가지 일 중 하나죠."
+   ],
+   "exEn": "|deal with| lost tourists",
+   "exKo": "길 잃은 관광객 문제를 |처리하다|",
+   "context": "파리의 히어로가 상하이에서 실종된 소녀를 찾는다고 하자 되물어요."
+  },
+  {
+   "n": 300,
+   "video": "S6vTpKRvm2w",
+   "start": 320,
+   "end": 330,
+   "cue": 320,
    "line": "The forms all seem to be in order, although I've never seen them |filled out| in crayon before.",
    "ko": "서류는 전부 문제없어 보이네요, / 크레용으로 |작성된| 건 / 처음 보지만요.",
-   "before": ["Well, I must say I'm very impressed.", "음, 정말 감탄했다고 / 말해야겠네요."],
-   "after": ["So, if there's anything I can get you, anything at all, just, uh, let me know.", "그러니 필요한 게 있으면, / 뭐든지, 말만 하세요."],
-   "exEn": "|filled out| in crayon", "exKo": "크레용으로 |작성된|",
-   "context": "아이들이 낸 서류를 살펴본 어른이 감탄하며 말해요."}
+   "before": [
+    "Well, I must say I'm very impressed.",
+    "음, 정말 감탄했다고 / 말해야겠네요."
+   ],
+   "after": [
+    "So, if there's anything I can get you, anything at all, just, uh, let me know.",
+    "그러니 필요한 게 있으면, / 뭐든지, 말만 하세요."
+   ],
+   "exEn": "|filled out| in crayon",
+   "exKo": "크레용으로 |작성된|",
+   "context": "아이들이 낸 서류를 살펴본 어른이 감탄하며 말해요."
+  }
  ],
  "skipped": [
-  {"n": 280, "word": "printer", "reason": "자막에 나오는 장면 없음"},
-  {"n": 281, "word": "envelope", "reason": "자막에 나오는 장면 없음"},
-  {"n": 282, "word": "folder", "reason": "자막에 나오는 장면 없음"},
-  {"n": 292, "word": "stationery", "reason": "자막에 나오는 장면 없음"},
-  {"n": 294, "word": "punch", "reason": "구멍 뚫는 펀치 뜻으로 쓰인 장면 없음. 전부 주먹으로 치다 뜻이거나 'Punch it'(속도를 내) 같은 표현"},
-  {"n": 295, "word": "highlighter", "reason": "자막에 나오는 장면 없음"},
-  {"n": 297, "word": "printout", "reason": "자막에 나오는 장면 없음"},
-  {"n": 298, "word": "photocopy", "reason": "자막에 나오는 장면 없음"}
+  {
+   "n": 292,
+   "word": "stationery",
+   "reason": "자막에 나오는 장면 없음"
+  },
+  {
+   "n": 294,
+   "word": "punch",
+   "reason": "구멍 뚫는 펀치 뜻으로 쓰인 장면 없음. 전부 주먹으로 치다 뜻이거나 'Punch it'(속도를 내) 같은 표현"
+  },
+  {
+   "n": 295,
+   "word": "highlighter",
+   "reason": "자막에 나오는 장면 없음"
+  },
+  {
+   "n": 297,
+   "word": "printout",
+   "reason": "자막에 나오는 장면 없음"
+  },
+  {
+   "n": 298,
+   "word": "photocopy",
+   "reason": "자막에 나오는 장면 없음"
+  }
  ],
  "notes": [
   "293 staple: 카드 뜻은 동사 '스테이플러로 고정시키다'인데 장면은 명사 'staple gun'(철심을 박는 도구). staple이 동사로 쓰인 대사는 자막에 없음. 맞지 않으면 빼도 됨",

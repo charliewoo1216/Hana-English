@@ -1,134 +1,465 @@
 {
  "day": 34,
  "clips": [
-  {"n": 991, "video": "QwbjPAoTcts", "start": 1910, "end": 1916, "cue": 1912,
-   "line": "It must be a |power| cut.",
-   "ko": "|전력|이 끊긴 게 틀림없어.",
-   "before": ["But the lights do not come on.", "하지만 불이 켜지지 않아요."],
-   "after": ["What's a power cut?", "정전이 뭐예요?"],
-   "exEn": "a |power| cut", "exKo": "|전력|이 끊김(정전)",
-   "context": "갑자기 집 안의 불과 컴퓨터가 모두 꺼진 장면이에요."},
-  {"n": 992, "video": "PNWu3Gct3Ps", "start": 21105, "end": 21113, "cue": 21108,
+  {
+   "n": 991,
+   "video": "NPHMvmQe8kA",
+   "start": 1069,
+   "end": 1079,
+   "cue": 1074,
+   "replace": true,
+   "line": "Wholesome Foods is yours now. That comes with a lot of |power| and resources.",
+   "ko": "이제 홀섬 푸드는 네 거야. / 거기엔 많은 |권력|과 자원이 / 따라오지.",
+   "before": [
+    "Put the company to work for you. The company?",
+    "회사가 너를 위해 일하게 해. / 회사요?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a lot of |power|",
+   "exKo": "많은 |권력|",
+   "context": "갑자기 회사의 사장이 된 아이에게 조언해요."
+  },
+  {
+   "n": 992,
+   "video": "PNWu3Gct3Ps",
+   "start": 21105,
+   "end": 21113,
+   "cue": 21108,
    "line": "There's probably a machine that mass-|produces| them.",
    "ko": "아마 기계가 있을 거야 / 그들을 대량으로 |생산하는|.",
-   "before": ["You're making my dance sad.", "너 때문에 내 춤이 슬퍼지잖아."],
-   "after": ["Or maybe the boys are grown from pods.", "아니면 그 남자애들은 꼬투리에서 길러지는 걸지도 몰라."],
-   "exEn": "mass-|produces| them", "exKo": "그들을 대량으로 |생산하다|",
-   "context": "인기 아이돌 그룹이 다 만들어진 상품이라고 놀리는 장면이에요."},
-  {"n": 993, "video": "LtHLUjVjRv4", "start": 3780, "end": 3791, "cue": 3780,
-   "line": "The |wind| has knocked over all the food and party decorations.",
-   "ko": "|바람|이 넘어뜨려 버렸어요 / 음식과 파티 장식을 전부.",
-   "before": ["", ""],
-   "after": ["Aw, we just wanted you to have a lovely birthday and make a wish.", "아, 우리는 그저 / 멋진 생일을 보내고 소원을 빌게 해 드리고 싶었는데."],
-   "exEn": "The |wind| has knocked over", "exKo": "|바람|이 넘어뜨렸다",
-   "context": "야외 생일 파티가 엉망이 된 장면이에요."},
-  {"n": 995, "video": "YBf9Enamu1E", "start": 24171, "end": 24181, "cue": 24171,
+   "before": [
+    "You're making my dance sad.",
+    "너 때문에 내 춤이 슬퍼지잖아."
+   ],
+   "after": [
+    "Or maybe the boys are grown from pods.",
+    "아니면 그 남자애들은 꼬투리에서 길러지는 걸지도 몰라."
+   ],
+   "exEn": "mass-|produces| them",
+   "exKo": "그들을 대량으로 |생산하다|",
+   "context": "인기 아이돌 그룹이 다 만들어진 상품이라고 놀리는 장면이에요."
+  },
+  {
+   "n": 993,
+   "video": "Iv59e3QopC4",
+   "start": 4809,
+   "end": 4816,
+   "cue": 4812,
+   "replace": true,
+   "line": "I think I hear the |wind| coming from this way.",
+   "ko": "이쪽에서 |바람|이 불어오는 소리가 / 들리는 것 같아.",
+   "before": [
+    "I'm telling you, this mountain doesn't make any sense.",
+    "정말이지, / 이 산은 이해가 안 돼."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "hear the |wind|",
+   "exKo": "|바람| 소리를 듣다",
+   "context": "산속에서 길을 찾고 있어요."
+  },
+  {
+   "n": 995,
+   "video": "YBf9Enamu1E",
+   "start": 24171,
+   "end": 24181,
+   "cue": 24171,
    "line": "The next clue says, \"Your search will turn out fine, but first you must find what's down in the |mine|.\"",
    "ko": "다음 단서에는 이렇게 쓰여 있어. / \"너의 탐색은 잘 풀릴 거야, / 하지만 먼저 찾아야 해 / |광산| 아래에 있는 것을.\"",
-   "before": ["", ""],
-   "after": ["Oh, are there any mines around here?", "아, 이 근처에 광산이 있어?"],
-   "exEn": "down in the |mine|", "exKo": "|광산| 아래에",
-   "context": "보물찾기의 다음 단서를 읽는 장면이에요."},
-  {"n": 996, "video": "rvsVuXyyt4c", "start": 6362, "end": 6371, "cue": 6364,
-   "line": "Oh, it's a toilet |factory|.",
-   "ko": "아, 변기 |공장|이네.",
-   "before": ["That should have somewhere to change Evie.", "저기라면 이비 기저귀를 갈 곳이 있겠구나."],
-   "after": ["Let's take what we can get.", "있는 거라도 써야지."],
-   "exEn": "a toilet |factory|", "exKo": "변기 |공장|",
-   "context": "아기 기저귀를 갈 곳을 급하게 찾는 장면이에요."},
-  {"n": 997, "video": "S6vTpKRvm2w", "start": 4484, "end": 4491, "cue": 4484,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "Oh, are there any mines around here?",
+    "아, 이 근처에 광산이 있어?"
+   ],
+   "exEn": "down in the |mine|",
+   "exKo": "|광산| 아래에",
+   "context": "보물찾기의 다음 단서를 읽는 장면이에요."
+  },
+  {
+   "n": 996,
+   "video": "Iv59e3QopC4",
+   "start": 31455,
+   "end": 31463,
+   "cue": 31456,
+   "replace": true,
+   "line": "And the Cape Suzette Saltine Cracker |Factory| gives public tours.",
+   "ko": "그리고 케이프 수제트 크래커 |공장|은 / 누구나 견학할 수 있어.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "I mean, they let you sample the crackers at least.",
+    "그러니까, / 최소한 크래커 맛은 보게 해 줘."
+   ],
+   "exEn": "Cracker |Factory|",
+   "exKo": "크래커 |공장|",
+   "context": "새로 이사 갈 동네의 볼거리를 이야기해요."
+  },
+  {
+   "n": 997,
+   "video": "S6vTpKRvm2w",
+   "start": 4484,
+   "end": 4491,
+   "cue": 4484,
    "line": "And to release the water from the |dam|, I have invented a ray which attracts wood like a magnet attracts metal.",
    "ko": "그리고 |댐|에서 물을 내보내기 위해, / 나는 광선을 발명했지 / 나무를 끌어당기는, / 자석이 금속을 끌어당기듯이.",
-   "before": ["", ""],
-   "after": ["", ""],
-   "exEn": "from the |dam|", "exKo": "|댐|에서",
-   "context": "악당 박사가 자기 계획을 자랑하는 장면이에요."},
-  {"n": 998, "video": "0vbD8tg28D0", "start": 17359, "end": 17365, "cue": 17359,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "from the |dam|",
+   "exKo": "|댐|에서",
+   "context": "악당 박사가 자기 계획을 자랑하는 장면이에요."
+  },
+  {
+   "n": 998,
+   "video": "0vbD8tg28D0",
+   "start": 17359,
+   "end": 17365,
+   "cue": 17359,
    "line": "It uses |heat| to harden the clay.",
    "ko": "그건 |열|을 써서 / 점토를 단단하게 만들어.",
-   "before": ["A kiln is like an oven.", "가마는 오븐 같은 거야."],
-   "after": ["Cool.", "멋지다."],
-   "exEn": "uses |heat|", "exKo": "|열|을 사용하다",
-   "context": "도자기를 굽는 가마가 무엇인지 설명해요."},
-  {"n": 999, "video": "0nOeFSgiADc", "start": 2645, "end": 2651, "cue": 2645,
+   "before": [
+    "A kiln is like an oven.",
+    "가마는 오븐 같은 거야."
+   ],
+   "after": [
+    "Cool.",
+    "멋지다."
+   ],
+   "exEn": "uses |heat|",
+   "exKo": "|열|을 사용하다",
+   "context": "도자기를 굽는 가마가 무엇인지 설명해요."
+  },
+  {
+   "n": 999,
+   "video": "0nOeFSgiADc",
+   "start": 2645,
+   "end": 2651,
+   "cue": 2645,
    "line": "Oh, it's out of |battery|.",
    "ko": "아, |배터리|가 다 됐네.",
-   "before": ["What's going on?", "무슨 일이지?"],
-   "after": ["Aw, we have to charge it, Dad.", "에이, 충전해야 해요, 아빠."],
-   "exEn": "out of |battery|", "exKo": "|배터리|가 다 된",
-   "context": "갖고 놀던 장난감이 갑자기 멈춘 장면이에요."},
-  {"n": 1003, "video": "Rlx1yXhMhYo", "start": 5447, "end": 5456, "cue": 5449,
-   "line": "Oh! It's a |windmill|!",
-   "ko": "아! |풍차|네요!",
-   "before": ["A big flower?!", "커다란 꽃이라고?!"],
-   "after": ["Yes, Peppa! It is a windmill!", "그래, 페파! 풍차란다!"],
-   "exEn": "It's a |windmill|", "exKo": "그건 |풍차|다",
-   "context": "아이들이 공사 중인 것이 무엇인지 알아맞히는 장면이에요."},
-  {"n": 1004, "video": "nszchmr9DFw", "start": 5614, "end": 5626, "cue": 5614,
+   "before": [
+    "What's going on?",
+    "무슨 일이지?"
+   ],
+   "after": [
+    "Aw, we have to charge it, Dad.",
+    "에이, 충전해야 해요, 아빠."
+   ],
+   "exEn": "out of |battery|",
+   "exKo": "|배터리|가 다 된",
+   "context": "갖고 놀던 장난감이 갑자기 멈춘 장면이에요."
+  },
+  {
+   "n": 1001,
+   "video": "9DXq7SRkD54",
+   "start": 776,
+   "end": 785,
+   "cue": 779,
+   "line": "Approximately how much was |generated| by eSports and video games in the last year?",
+   "ko": "대략 얼마가 / e스포츠와 비디오 게임으로 |생겨났을까요| / 지난 한 해 동안?",
+   "before": [
+    "Before we press 'play' on the subject though, a question.",
+    "하지만 이 주제를 시작하기 전에, / 질문 하나 할게요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "how much was |generated|",
+   "exKo": "얼마가 |생겨났는지|",
+   "context": "게임 산업이 벌어들이는 돈에 대한 퀴즈를 내요."
+  },
+  {
+   "n": 1002,
+   "video": "Iv59e3QopC4",
+   "start": 26977,
+   "end": 26984,
+   "cue": 26977,
+   "replace": true,
+   "line": "Everyone, stay down. I'm wearing an unstable |nuclear| acceleratron, so we may have a tiny situation here.",
+   "ko": "모두 엎드려요. / 나는 불안정한 |원자핵| 가속 장치를 / 차고 있어서, / 작은 문제가 생길 수도 있어요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|nuclear| acceleratron",
+   "exKo": "|원자핵| 가속 장치",
+   "context": "위험한 발명품을 찬 과학자가 경고해요."
+  },
+  {
+   "n": 1003,
+   "video": "S6vTpKRvm2w",
+   "start": 25899,
+   "end": 25908,
+   "cue": 25900,
+   "replace": true,
+   "line": "It's miniature golf. And it's so unbelievably cool, with a |windmill| and a dinosaur.",
+   "ko": "미니 골프야. / 그리고 정말 엄청 멋져, / |풍차|랑 공룡도 있어.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a |windmill|",
+   "exKo": "|풍차|",
+   "context": "미니 골프장이 얼마나 멋진지 이야기해요."
+  },
+  {
+   "n": 1004,
+   "video": "nszchmr9DFw",
+   "start": 5614,
+   "end": 5626,
+   "cue": 5614,
    "line": "So, this boat's gone through a huge storm, braved rough seas, a |tidal| wave, and snappy turtles to see a whale who lies there eating corn chips.",
    "ko": "그러니까, 이 배는 엄청난 폭풍을 뚫고, / 거친 바다와 |조수|의 큰 파도(해일)와 무는 거북이들을 견뎌 냈는데, / 고래를 보려고 그런 거네 / 저기 누워서 옥수수 칩이나 먹는.",
-   "before": ["", ""],
-   "after": ["It would seem so.", "그런 것 같네."],
-   "exEn": "a |tidal| wave", "exKo": "|조수|의 큰 파도(해일)",
-   "context": "힘든 항해 끝에 만난 고래가 시시해서 어이없어하는 장면이에요."},
-  {"n": 1005, "video": "oJiD-Sja2-E", "start": 533, "end": 545, "cue": 536,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "It would seem so.",
+    "그런 것 같네."
+   ],
+   "exEn": "a |tidal| wave",
+   "exKo": "|조수|의 큰 파도(해일)",
+   "context": "힘든 항해 끝에 만난 고래가 시시해서 어이없어하는 장면이에요."
+  },
+  {
+   "n": 1005,
+   "video": "oJiD-Sja2-E",
+   "start": 533,
+   "end": 545,
+   "cue": 536,
    "line": "I'm petrified of the thought of doing something |careless| again and losing my Miraculous because I won't be focused on my mission.",
    "ko": "난 생각만 해도 너무 무서워 / 또 뭔가 |부주의한| 짓을 해서 / 내 미라큘러스를 잃어버릴까 봐 / 임무에 집중하지 못해서.",
-   "before": ["It's because I'm Ladybug. That's it.", "내가 레이디버그라서 그래. / 바로 그거야."],
-   "after": ["Besides, I'd be lying to Adrien the whole time.", "게다가 나는 아드리앙에게 계속 거짓말을 하게 될 거야."],
-   "exEn": "doing something |careless|", "exKo": "|부주의한| 짓을 하다",
-   "context": "마리네트가 친구에게 속마음을 털어놓는 장면이에요."},
-  {"n": 1006, "video": "UOctVeOug9k", "start": 28711, "end": 28720, "cue": 28713,
+   "before": [
+    "It's because I'm Ladybug. That's it.",
+    "내가 레이디버그라서 그래. / 바로 그거야."
+   ],
+   "after": [
+    "Besides, I'd be lying to Adrien the whole time.",
+    "게다가 나는 아드리앙에게 계속 거짓말을 하게 될 거야."
+   ],
+   "exEn": "doing something |careless|",
+   "exKo": "|부주의한| 짓을 하다",
+   "context": "마리네트가 친구에게 속마음을 털어놓는 장면이에요."
+  },
+  {
+   "n": 1006,
+   "video": "UOctVeOug9k",
+   "start": 28711,
+   "end": 28720,
+   "cue": 28713,
    "line": "So, the amulet gave me the power to |transform| into a mermaid.",
    "ko": "그래서 아뮬렛이 나에게 힘을 준 거야 / 인어로 |변신하는|.",
-   "before": ["I helped you out of the net.", "내가 너를 그물에서 빠져나오게 도와줬잖아."],
-   "after": ["Do you know what that means?", "그게 무슨 뜻인지 알아?"],
-   "exEn": "|transform| into a mermaid", "exKo": "인어로 |변신하다|",
-   "context": "소피아가 왜 인어가 되었는지 깨닫는 장면이에요."},
-  {"n": 1015, "video": "Iv59e3QopC4", "start": 27940, "end": 27952, "cue": 27946,
+   "before": [
+    "I helped you out of the net.",
+    "내가 너를 그물에서 빠져나오게 도와줬잖아."
+   ],
+   "after": [
+    "Do you know what that means?",
+    "그게 무슨 뜻인지 알아?"
+   ],
+   "exEn": "|transform| into a mermaid",
+   "exKo": "인어로 |변신하다|",
+   "context": "소피아가 왜 인어가 되었는지 깨닫는 장면이에요."
+  },
+  {
+   "n": 1011,
+   "video": "Iv59e3QopC4",
+   "start": 32441,
+   "end": 32450,
+   "cue": 32441,
+   "replace": true,
+   "line": "The Barksian modulator, able to translate neural impulses into sonic |transmissions|. It's a voice box.",
+   "ko": "바크시안 변조기야, / 신경 신호를 / 소리 |전송|으로 바꿔 주지. / 말하는 상자야.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "sonic |transmissions|",
+   "exKo": "소리 |전송|",
+   "context": "강아지의 생각을 말로 바꾸는 장치를 설명해요."
+  },
+  {
+   "n": 1015,
+   "video": "Iv59e3QopC4",
+   "start": 27940,
+   "end": 27952,
+   "cue": 27946,
    "line": "Hm, for the sake of |efficiency|, I'm placing myself in charge of who gets saved and who doesn't.",
    "ko": "흠, |효율|을 위해서, / 내가 직접 맡겠어 / 누구를 구하고 누구를 구하지 않을지를.",
-   "before": ["So, you'll be responding personally to all help requests?", "그러니까, 모든 도움 요청에 / 직접 응답하실 거란 말이죠?"],
-   "after": ["", ""],
-   "exEn": "for the sake of |efficiency|", "exKo": "|효율|을 위해서",
-   "context": "구조 요청을 자기 마음대로 고르겠다고 말하는 장면이에요."},
-  {"n": 1016, "video": "0vbD8tg28D0", "start": 12524, "end": 12532, "cue": 12526,
+   "before": [
+    "So, you'll be responding personally to all help requests?",
+    "그러니까, 모든 도움 요청에 / 직접 응답하실 거란 말이죠?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "for the sake of |efficiency|",
+   "exKo": "|효율|을 위해서",
+   "context": "구조 요청을 자기 마음대로 고르겠다고 말하는 장면이에요."
+  },
+  {
+   "n": 1016,
+   "video": "0vbD8tg28D0",
+   "start": 12524,
+   "end": 12532,
+   "cue": 12526,
    "line": "Goody goodness! The whole town's having a fashion |crisis|.",
    "ko": "어머나 세상에! / 온 마을이 패션 |위기|를 겪고 있어.",
-   "before": ["Hey, is this dressy enough for the dance?", "저기, 이 정도면 무도회에 갈 만큼 차려입은 건가?"],
-   "after": ["Don't worry, everyone.", "걱정 마세요, 여러분."],
-   "exEn": "a fashion |crisis|", "exKo": "패션 |위기|",
-   "context": "무도회를 앞두고 모두 입을 옷이 없어 난리가 난 장면이에요."},
-  {"n": 1018, "video": "o_YV7lSEbO0", "start": 3430, "end": 3437, "cue": 3430,
+   "before": [
+    "Hey, is this dressy enough for the dance?",
+    "저기, 이 정도면 무도회에 갈 만큼 차려입은 건가?"
+   ],
+   "after": [
+    "Don't worry, everyone.",
+    "걱정 마세요, 여러분."
+   ],
+   "exEn": "a fashion |crisis|",
+   "exKo": "패션 |위기|",
+   "context": "무도회를 앞두고 모두 입을 옷이 없어 난리가 난 장면이에요."
+  },
+  {
+   "n": 1018,
+   "video": "o_YV7lSEbO0",
+   "start": 3430,
+   "end": 3437,
+   "cue": 3430,
    "line": "Forests |are made up of| trees.",
    "ko": "숲은 나무|로 이루어져 있어|.",
-   "before": ["Nope, that's a lake.", "아니, 저건 호수야."],
-   "after": ["", ""],
-   "exEn": "|are made up of| trees", "exKo": "나무|로 이루어져 있다|",
-   "context": "하늘에서 내려다보며 숲을 찾는 장면이에요."},
-  {"n": 1019, "video": "53PtlzrDjGI", "start": 6133, "end": 6143, "cue": 6137,
-   "line": "Our camper van has |turned into| a boat.",
-   "ko": "우리 캠핑카가 배|로 변했어|.",
-   "before": ["The camper van is driving into the river.", "캠핑카가 강으로 들어가고 있어요."],
-   "after": ["I wasn't quite expecting that.", "이건 전혀 예상 못 했는데."],
-   "exEn": "|turned into| a boat", "exKo": "배|로 변했다|",
-   "context": "버튼을 눌렀더니 차가 강 위를 떠가는 장면이에요."}
+   "before": [
+    "Nope, that's a lake.",
+    "아니, 저건 호수야."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|are made up of| trees",
+   "exKo": "나무|로 이루어져 있다|",
+   "context": "하늘에서 내려다보며 숲을 찾는 장면이에요."
+  },
+  {
+   "n": 1019,
+   "video": "UOctVeOug9k",
+   "start": 4184,
+   "end": 4192,
+   "cue": 4188,
+   "replace": true,
+   "line": "Oh, Clover. It was supposed to |turn into| a ruby.",
+   "ko": "오, 클로버. / 그게 루비로 |변해야| 했는데.",
+   "before": [
+    "Nice trick, kid.",
+    "멋진 마술이야, 꼬마야."
+   ],
+   "after": [
+    "This is much better.",
+    "이게 훨씬 나아."
+   ],
+   "exEn": "|turn into| a ruby",
+   "exKo": "루비로 |변하다|",
+   "context": "마법이 생각과 다르게 되었어요."
+  },
+  {
+   "n": 1020,
+   "video": "Aktz1IsFXAg",
+   "start": 909,
+   "end": 918,
+   "cue": 912,
+   "line": "Job ads frequently ask if you are a people person, a team player |and so on|.",
+   "ko": "구인 광고는 자주 물어요 / 사람을 좋아하는지, / 팀워크가 좋은지 |등등|을.",
+   "before": [
+    "And these days, people are wild about group work and brainstorming.",
+    "그리고 요즘 사람들은 / 모둠 활동과 브레인스토밍에 열광해요."
+   ],
+   "after": [
+    "That's right.",
+    "맞아요."
+   ],
+   "exEn": "a team player |and so on|",
+   "exKo": "팀워크가 좋은 사람 |등등|",
+   "context": "내향적인 사람이 요즘 직장에서 겪는 어려움을 이야기해요."
+  }
  ],
  "skipped": [
-  {"n": 994, "word": "coal", "reason": "한 번 나오는데 자동 자막이 다른 말을 coal로 잘못 적은 것"},
-  {"n": 1000, "word": "consume", "reason": "자막에 나오지 않음 (consumer만 있음)"},
-  {"n": 1001, "word": "generate", "reason": "자막에 나오지 않음 (generator, generation만 있음)"},
-  {"n": 1002, "word": "nuclear", "reason": "한 번 나오는데 지어낸 기계 이름(nuclear acceleratron)에 붙어 있고 자동 자막이라 단어를 확정할 수 없음"},
-  {"n": 1007, "word": "natural gas", "reason": "자막에 나오지 않음"},
-  {"n": 1008, "word": "abundant", "reason": "자막에 나오지 않음"},
-  {"n": 1009, "word": "utility pole", "reason": "자막에 나오지 않음"},
-  {"n": 1010, "word": "solar collector", "reason": "자막에 나오지 않음"},
-  {"n": 1011, "word": "transmission", "reason": "전송 뜻 장면이 하나 있으나 30단어짜리 악당의 지시문이라 길고 학습용으로 부적합. 나머지는 자동차 변속기 뜻이거나 전문 용어"},
-  {"n": 1012, "word": "radioactive", "reason": "자막에 나오지 않음"},
-  {"n": 1013, "word": "power line", "reason": "자막에 나오지 않음"},
-  {"n": 1014, "word": "conserve", "reason": "자막에 나오지 않음"},
-  {"n": 1017, "word": "authorized", "reason": "자막에 나오지 않음"},
-  {"n": 1020, "word": "and so on", "reason": "자막에 나오지 않음"}
+  {
+   "n": 994,
+   "word": "coal",
+   "reason": "한 번 나오는데 자동 자막이 다른 말을 coal로 잘못 적은 것"
+  },
+  {
+   "n": 1000,
+   "word": "consume",
+   "reason": "자막에 나오지 않음 (consumer만 있음)"
+  },
+  {
+   "n": 1007,
+   "word": "natural gas",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 1008,
+   "word": "abundant",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 1009,
+   "word": "utility pole",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 1010,
+   "word": "solar collector",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 1012,
+   "word": "radioactive",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 1013,
+   "word": "power line",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 1014,
+   "word": "conserve",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 1017,
+   "word": "authorized",
+   "reason": "자막에 나오지 않음"
+  }
  ],
  "notes": [
   "991 power: 'power cut'(정전)의 전력 뜻으로 쓰임. 카드의 세 번째 뜻(에너지)에 해당",

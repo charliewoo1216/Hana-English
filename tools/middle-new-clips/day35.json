@@ -1,164 +1,518 @@
 {
  "day": 35,
  "clips": [
-  {"n": 1021, "video": "W2zoToKbhUc", "start": 285, "end": 296, "cue": 285,
+  {
+   "n": 1021,
+   "video": "W2zoToKbhUc",
+   "start": 285,
+   "end": 296,
+   "cue": 285,
    "line": "It's just that I haven't slept for several nights prepping all your cheat sheets for the end-of-the-year |exams|.",
    "ko": "그게 그냥, 나 며칠 밤을 못 잤거든 / 네 커닝 쪽지를 전부 준비하느라 / 학년말 |시험|에 쓸.",
-   "before": ["I'm sorry, Chloe.", "미안해, 클로이."],
-   "after": ["Sabrina, are you saying that you did Chloe's homework?", "사브리나, 네가 클로이의 숙제를 했다는 말이니?"],
-   "exEn": "the end-of-the-year |exams|", "exKo": "학년말 |시험|",
-   "context": "클로이를 대신해 온 일이 선생님 앞에서 들통나는 장면이에요."},
-  {"n": 1022, "video": "S6vTpKRvm2w", "start": 23823, "end": 23832, "cue": 23823,
+   "before": [
+    "I'm sorry, Chloe.",
+    "미안해, 클로이."
+   ],
+   "after": [
+    "Sabrina, are you saying that you did Chloe's homework?",
+    "사브리나, 네가 클로이의 숙제를 했다는 말이니?"
+   ],
+   "exEn": "the end-of-the-year |exams|",
+   "exKo": "학년말 |시험|",
+   "context": "클로이를 대신해 온 일이 선생님 앞에서 들통나는 장면이에요."
+  },
+  {
+   "n": 1022,
+   "video": "S6vTpKRvm2w",
+   "start": 23823,
+   "end": 23832,
+   "cue": 23823,
    "line": "Then we're going to date through high school and |college|, marry, and have two kids, Xavier and Amanda.",
    "ko": "그런 다음 우리는 고등학교와 |대학| 내내 사귀다가, / 결혼해서, / 자비에와 어맨다라는 두 아이를 낳을 거야.",
-   "before": ["", ""],
-   "after": ["So, don't you dare ruin it with one of your little project thingies.", "그러니까 감히 망치지 마 / 너희의 그 시시한 프로젝트 같은 걸로."],
-   "exEn": "high school and |college|", "exKo": "고등학교와 |대학|",
-   "context": "캔디스가 좋아하는 남자애와의 미래를 혼자 계획하는 장면이에요."},
-  {"n": 1026, "video": "S6vTpKRvm2w", "start": 21923, "end": 21930, "cue": 21926,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "So, don't you dare ruin it with one of your little project thingies.",
+    "그러니까 감히 망치지 마 / 너희의 그 시시한 프로젝트 같은 걸로."
+   ],
+   "exEn": "high school and |college|",
+   "exKo": "고등학교와 |대학|",
+   "context": "캔디스가 좋아하는 남자애와의 미래를 혼자 계획하는 장면이에요."
+  },
+  {
+   "n": 1023,
+   "video": "6Bzmb8uFQz4",
+   "start": 115,
+   "end": 129,
+   "cue": 120,
+   "line": "Well, when I finished |university|, I wanted to travel more than anything else.",
+   "ko": "음, |대학교|를 마쳤을 때, / 저는 무엇보다 / 여행을 하고 싶었어요.",
+   "before": [
+    "But how or when did you decide to become an English teacher instead?",
+    "그런데 어떻게, 언제 / 대신 영어 교사가 되기로 했나요?"
+   ],
+   "after": [
+    "And I wanted to live in foreign countries, not just go on holiday.",
+    "그리고 외국에서 살고 싶었어요, / 그냥 휴가로 가는 게 아니라."
+   ],
+   "exEn": "finished |university|",
+   "exKo": "|대학교|를 마쳤다",
+   "context": "영어 교사가 된 계기를 이야기해요."
+  },
+  {
+   "n": 1026,
+   "video": "S6vTpKRvm2w",
+   "start": 21923,
+   "end": 21930,
+   "cue": 21926,
    "line": "Perhaps we could |discuss| our differences over coffee.",
    "ko": "어쩌면 우리의 의견 차이를 |토론해| 볼 수 있을 텐데요 / 커피를 마시면서.",
-   "before": ["Please stop running.", "제발 그만 좀 뛰어요."],
-   "after": ["", ""],
-   "exEn": "|discuss| our differences", "exKo": "우리의 의견 차이를 |토론하다|",
-   "context": "쫓고 쫓기다가 말로 해결하자고 제안하는 장면이에요."},
-  {"n": 1027, "video": "gJ_QQeeYOJQ", "start": 1133, "end": 1137, "cue": 1133,
+   "before": [
+    "Please stop running.",
+    "제발 그만 좀 뛰어요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|discuss| our differences",
+   "exKo": "우리의 의견 차이를 |토론하다|",
+   "context": "쫓고 쫓기다가 말로 해결하자고 제안하는 장면이에요."
+  },
+  {
+   "n": 1027,
+   "video": "gJ_QQeeYOJQ",
+   "start": 1133,
+   "end": 1137,
+   "cue": 1133,
    "line": "I'll |explain| later.",
    "ko": "나중에 |설명할게|.",
-   "before": ["What?", "뭐라고?"],
-   "after": ["I have to talk to Vivian.", "난 비비안과 이야기해야 해."],
-   "exEn": "|explain| later", "exKo": "나중에 |설명하다|",
-   "context": "좋은 생각이 떠올라 급하게 달려가는 장면이에요."},
-  {"n": 1028, "video": "Iv59e3QopC4", "start": 23860, "end": 23865, "cue": 23860,
+   "before": [
+    "What?",
+    "뭐라고?"
+   ],
+   "after": [
+    "I have to talk to Vivian.",
+    "난 비비안과 이야기해야 해."
+   ],
+   "exEn": "|explain| later",
+   "exKo": "나중에 |설명하다|",
+   "context": "좋은 생각이 떠올라 급하게 달려가는 장면이에요."
+  },
+  {
+   "n": 1028,
+   "video": "Iv59e3QopC4",
+   "start": 23860,
+   "end": 23865,
+   "cue": 23860,
    "line": "Protocol dictates you |memorize| all mission-related data.",
    "ko": "규정에 따르면 당신은 |암기해야| 하지 / 임무와 관련된 모든 자료를.",
-   "before": ["Come, come, 22.", "이봐, 이봐, 22번."],
-   "after": ["", ""],
-   "exEn": "|memorize| all mission-related data", "exKo": "임무 관련 자료를 모두 |암기하다|",
-   "context": "기억이 안 난다는 요원을 악당이 몰아붙이는 장면이에요."},
-  {"n": 1029, "video": "ChNH6wjvhqs", "start": 233, "end": 246, "cue": 238,
+   "before": [
+    "Come, come, 22.",
+    "이봐, 이봐, 22번."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|memorize| all mission-related data",
+   "exKo": "임무 관련 자료를 모두 |암기하다|",
+   "context": "기억이 안 난다는 요원을 악당이 몰아붙이는 장면이에요."
+  },
+  {
+   "n": 1029,
+   "video": "ChNH6wjvhqs",
+   "start": 233,
+   "end": 246,
+   "cue": 238,
    "line": "I'm trying to make a big |entrance|, like you always taught me, but I can't pop the way I usually do.",
    "ko": "저는 멋지게 |입장|하려고 하는데요, / 늘 가르쳐 주신 대로요, / 그런데 평소처럼 튀어나올 수가 없어요.",
-   "before": ["You're not quite popping like yourself today.", "오늘은 평소의 너답게 튀어나오지를 못하는구나."],
-   "after": ["", ""],
-   "exEn": "make a big |entrance|", "exKo": "멋지게 |입장|하다",
-   "context": "깜짝 상자 장난감이 몸이 이상하다고 말하는 장면이에요."},
-  {"n": 1030, "video": "12tEPn8KdkY", "start": 1167, "end": 1173, "cue": 1167,
+   "before": [
+    "You're not quite popping like yourself today.",
+    "오늘은 평소의 너답게 튀어나오지를 못하는구나."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "make a big |entrance|",
+   "exKo": "멋지게 |입장|하다",
+   "context": "깜짝 상자 장난감이 몸이 이상하다고 말하는 장면이에요."
+  },
+  {
+   "n": 1030,
+   "video": "12tEPn8KdkY",
+   "start": 1167,
+   "end": 1173,
+   "cue": 1167,
    "line": "I've tried to listen to people, to |educate| my students, to convince with words, but we have to face the facts.",
    "ko": "나는 사람들의 말을 들어 보려고도 했고, / 내 학생들을 |교육하려고도| 했고, / 말로 설득하려고도 했어, / 하지만 우리는 현실을 직시해야 해.",
-   "before": ["", ""],
-   "after": ["", ""],
-   "exEn": "|educate| my students", "exKo": "내 학생들을 |교육하다|",
-   "context": "선생님이 그동안 애써 온 일들을 말하는 장면이에요."},
-  {"n": 1031, "video": "S6vTpKRvm2w", "start": 30518, "end": 30526, "cue": 30522,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|educate| my students",
+   "exKo": "내 학생들을 |교육하다|",
+   "context": "선생님이 그동안 애써 온 일들을 말하는 장면이에요."
+  },
+  {
+   "n": 1031,
+   "video": "S6vTpKRvm2w",
+   "start": 30518,
+   "end": 30526,
+   "cue": 30522,
    "line": "I know we haven't talked since |kindergarten|, but...",
    "ko": "우리가 |유치원| 이후로 얘기해 본 적 없는 건 알지만...",
-   "before": ["Becky, this is Candace.", "베키, 나 캔디스야."],
-   "after": ["Hey, Wendy, this is Candace.", "안녕, 웬디, 나 캔디스야."],
-   "exEn": "since |kindergarten|", "exKo": "|유치원| 이후로",
-   "context": "캔디스가 아는 사람 모두에게 전화를 돌리는 장면이에요."},
-  {"n": 1032, "video": "S6vTpKRvm2w", "start": 21138, "end": 21145, "cue": 21141,
+   "before": [
+    "Becky, this is Candace.",
+    "베키, 나 캔디스야."
+   ],
+   "after": [
+    "Hey, Wendy, this is Candace.",
+    "안녕, 웬디, 나 캔디스야."
+   ],
+   "exEn": "since |kindergarten|",
+   "exKo": "|유치원| 이후로",
+   "context": "캔디스가 아는 사람 모두에게 전화를 돌리는 장면이에요."
+  },
+  {
+   "n": 1032,
+   "video": "S6vTpKRvm2w",
+   "start": 21138,
+   "end": 21145,
+   "cue": 21141,
    "line": "They don't |graduate| till the end of the summer.",
    "ko": "걔들은 |졸업하지| 않아 / 여름이 끝날 때까지는.",
-   "before": ["Yeah, I'm here for my brothers, Phineas and Ferb.", "네, 저는 제 동생들 피니와 퍼브를 데리러 왔는데요."],
-   "after": ["Get lost.", "저리 가."],
-   "exEn": "don't |graduate| till", "exKo": "~까지 |졸업하지| 않는다",
-   "context": "동생들을 데리러 갔다가 문 앞에서 쫓겨나는 장면이에요."},
-  {"n": 1033, "video": "Iv59e3QopC4", "start": 6135, "end": 6141, "cue": 6135,
+   "before": [
+    "Yeah, I'm here for my brothers, Phineas and Ferb.",
+    "네, 저는 제 동생들 피니와 퍼브를 데리러 왔는데요."
+   ],
+   "after": [
+    "Get lost.",
+    "저리 가."
+   ],
+   "exEn": "don't |graduate| till",
+   "exKo": "~까지 |졸업하지| 않는다",
+   "context": "동생들을 데리러 갔다가 문 앞에서 쫓겨나는 장면이에요."
+  },
+  {
+   "n": 1033,
+   "video": "Iv59e3QopC4",
+   "start": 6135,
+   "end": 6141,
+   "cue": 6135,
    "line": "In order to gain |knowledge| from the archives, one must first offer up knowledge.",
    "ko": "기록 보관소에서 |지식|을 얻으려면, / 먼저 지식을 바쳐야 한다.",
-   "before": ["", ""],
-   "after": ["", ""],
-   "exEn": "gain |knowledge|", "exKo": "|지식|을 얻다",
-   "context": "기록 보관소를 이용하는 규칙을 엄숙하게 알려 주는 장면이에요."},
-  {"n": 1034, "video": "Iv59e3QopC4", "start": 16880, "end": 16892, "cue": 16886,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "gain |knowledge|",
+   "exKo": "|지식|을 얻다",
+   "context": "기록 보관소를 이용하는 규칙을 엄숙하게 알려 주는 장면이에요."
+  },
+  {
+   "n": 1034,
+   "video": "Iv59e3QopC4",
+   "start": 16880,
+   "end": 16892,
+   "cue": 16886,
    "line": "Donald, I am in need of your wise |counsel|.",
    "ko": "도널드, 나는 자네의 현명한 |조언|이 필요하네.",
-   "before": ["But if I were to do such a thing, could I ever truly be called a hero?", "하지만 내가 그런 짓을 한다면, / 과연 진정으로 영웅이라 불릴 수 있을까?"],
-   "after": ["", ""],
-   "exEn": "your wise |counsel|", "exKo": "자네의 현명한 |조언|",
-   "context": "어려운 고민에 빠져 친구에게 도움을 청하는 장면이에요."},
-  {"n": 1035, "video": "NPHMvmQe8kA", "start": 722, "end": 734, "cue": 727,
+   "before": [
+    "But if I were to do such a thing, could I ever truly be called a hero?",
+    "하지만 내가 그런 짓을 한다면, / 과연 진정으로 영웅이라 불릴 수 있을까?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "your wise |counsel|",
+   "exKo": "자네의 현명한 |조언|",
+   "context": "어려운 고민에 빠져 친구에게 도움을 청하는 장면이에요."
+  },
+  {
+   "n": 1035,
+   "video": "NPHMvmQe8kA",
+   "start": 722,
+   "end": 734,
+   "cue": 727,
    "line": "I'll |admit|, my plans of the past have all had... mishaps.",
    "ko": "|인정할게|, / 내 지난 계획들은 전부... 사고가 좀 있었어.",
-   "before": ["What I care about is taking down the Green family, once and for all!", "내가 신경 쓰는 건 / 그린 가족을 무너뜨리는 거야, / 완전히 끝장나게!"],
-   "after": ["Operation Crop Cover was brilliant on paper.", "'농작물 덮기 작전'은 계획상으로는 훌륭했지."],
-   "exEn": "I'll |admit|", "exKo": "|인정할게|",
-   "context": "악당이 지난 실패들을 되돌아보는 장면이에요."},
-  {"n": 1037, "video": "UOctVeOug9k", "start": 22988, "end": 22997, "cue": 22991,
+   "before": [
+    "What I care about is taking down the Green family, once and for all!",
+    "내가 신경 쓰는 건 / 그린 가족을 무너뜨리는 거야, / 완전히 끝장나게!"
+   ],
+   "after": [
+    "Operation Crop Cover was brilliant on paper.",
+    "'농작물 덮기 작전'은 계획상으로는 훌륭했지."
+   ],
+   "exEn": "I'll |admit|",
+   "exKo": "|인정할게|",
+   "context": "악당이 지난 실패들을 되돌아보는 장면이에요."
+  },
+  {
+   "n": 1037,
+   "video": "UOctVeOug9k",
+   "start": 22988,
+   "end": 22997,
+   "cue": 22991,
    "line": "And only |submit| your name once, please.",
    "ko": "그리고 이름은 한 번만 |제출해| 주세요.",
-   "before": ["Oh, okay.", "아, 네."],
-   "after": ["And now for the drawing.", "그럼 이제 추첨을 하겠어요."],
-   "exEn": "|submit| your name", "exKo": "이름을 |제출하다|",
-   "context": "파티를 열 학생을 추첨으로 뽑기 전에 규칙을 알려 주는 장면이에요."},
-  {"n": 1038, "video": "Iv59e3QopC4", "start": 28990, "end": 28998, "cue": 28990,
+   "before": [
+    "Oh, okay.",
+    "아, 네."
+   ],
+   "after": [
+    "And now for the drawing.",
+    "그럼 이제 추첨을 하겠어요."
+   ],
+   "exEn": "|submit| your name",
+   "exKo": "이름을 |제출하다|",
+   "context": "파티를 열 학생을 추첨으로 뽑기 전에 규칙을 알려 주는 장면이에요."
+  },
+  {
+   "n": 1038,
+   "video": "Iv59e3QopC4",
+   "start": 28990,
+   "end": 28998,
+   "cue": 28990,
    "line": "And as you'll recall from today's |lecture|, the date Scrooge earned his Number One Dime was...",
    "ko": "그리고 오늘 |강의|에서 들은 걸 기억하겠지만, / 스크루지 할아버지가 1호 동전을 번 날짜는...",
-   "before": ["", ""],
-   "after": ["", ""],
-   "exEn": "today's |lecture|", "exKo": "오늘 |강의|",
-   "context": "숫자의 비밀을 풀면서 낮에 배운 내용을 떠올리게 하는 장면이에요."},
-  {"n": 1039, "video": "0vbD8tg28D0", "start": 11337, "end": 11349, "cue": 11337,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "today's |lecture|",
+   "exKo": "오늘 |강의|",
+   "context": "숫자의 비밀을 풀면서 낮에 배운 내용을 떠올리게 하는 장면이에요."
+  },
+  {
+   "n": 1039,
+   "video": "0vbD8tg28D0",
+   "start": 11337,
+   "end": 11349,
+   "cue": 11337,
    "line": "We'll watch the beaker and press the button when the liquid reaches the top, as |instructed|.",
    "ko": "저희가 비커를 지켜보다가 / 버튼을 누를게요 / 액체가 꼭대기까지 차오르면, / |가르쳐 주신| 대로요.",
-   "before": ["Well, don't you worry, Professor.", "음, 걱정 마세요, 교수님."],
-   "after": ["Professor, you must leave now or you'll miss your hors d'oeuvres.", "교수님, 지금 떠나셔야 해요, / 안 그러면 전채 요리를 놓치실 거예요."],
-   "exEn": "as |instructed|", "exKo": "|가르쳐 주신| 대로",
-   "context": "교수님 대신 실험을 지켜보기로 약속하는 장면이에요."},
-  {"n": 1040, "video": "W2zoToKbhUc", "start": 890, "end": 897, "cue": 890,
+   "before": [
+    "Well, don't you worry, Professor.",
+    "음, 걱정 마세요, 교수님."
+   ],
+   "after": [
+    "Professor, you must leave now or you'll miss your hors d'oeuvres.",
+    "교수님, 지금 떠나셔야 해요, / 안 그러면 전채 요리를 놓치실 거예요."
+   ],
+   "exEn": "as |instructed|",
+   "exKo": "|가르쳐 주신| 대로",
+   "context": "교수님 대신 실험을 지켜보기로 약속하는 장면이에요."
+  },
+  {
+   "n": 1040,
+   "video": "W2zoToKbhUc",
+   "start": 890,
+   "end": 897,
+   "cue": 890,
    "line": "You want to know why Marinette is always |absent| and doesn't fulfill her duties as class representative?",
    "ko": "알고 싶니, / 왜 마리네트가 늘 |결석하고| / 반장으로서 의무를 다하지 않는지?",
-   "before": ["", ""],
-   "after": ["", ""],
-   "exEn": "always |absent|", "exKo": "늘 |결석한|",
-   "context": "마리네트가 왜 자꾸 자리를 비우는지 들춰내려는 장면이에요."},
-  {"n": 1041, "video": "PNWu3Gct3Ps", "start": 14724, "end": 14731, "cue": 14724,
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "always |absent|",
+   "exKo": "늘 |결석한|",
+   "context": "마리네트가 왜 자꾸 자리를 비우는지 들춰내려는 장면이에요."
+  },
+  {
+   "n": 1041,
+   "video": "PNWu3Gct3Ps",
+   "start": 14724,
+   "end": 14731,
+   "cue": 14724,
    "line": "I wish he could, but he's got some very important meetings to |attend|.",
    "ko": "그러면 좋겠지만, / 걔는 아주 중요한 회의에 |참석해야| 해.",
-   "before": ["Is Waddles coming with us?", "와들스도 우리랑 같이 가?"],
-   "after": ["", ""],
-   "exEn": "meetings to |attend|", "exKo": "|참석해야| 할 회의",
-   "context": "애완 돼지가 바쁘다며 장난스럽게 대답하는 장면이에요."},
-  {"n": 1042, "video": "zc3vswcvpgo", "start": 427, "end": 438, "cue": 430,
+   "before": [
+    "Is Waddles coming with us?",
+    "와들스도 우리랑 같이 가?"
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "meetings to |attend|",
+   "exKo": "|참석해야| 할 회의",
+   "context": "애완 돼지가 바쁘다며 장난스럽게 대답하는 장면이에요."
+  },
+  {
+   "n": 1042,
+   "video": "zc3vswcvpgo",
+   "start": 427,
+   "end": 438,
+   "cue": 430,
    "line": "Well, even the teachers are afraid of her, and the |semester|'s almost over.",
    "ko": "글쎄, 선생님들조차 그 애를 무서워하고, / |학기|도 거의 끝났잖아.",
-   "before": ["You've got to learn to stand up to Chloe.", "넌 클로이에게 맞서는 법을 배워야 해."],
-   "after": ["Hopefully next year we won't be in the same class again.", "바라건대 내년에는 / 다시 같은 반이 되지 않으면 좋겠어."],
-   "exEn": "the |semester|'s almost over", "exKo": "|학기|가 거의 끝났다",
-   "context": "괴롭히는 친구에게 맞서라는 말에 망설이는 장면이에요."},
-  {"n": 1045, "video": "Rlx1yXhMhYo", "start": 6489, "end": 6496, "cue": 6491,
+   "before": [
+    "You've got to learn to stand up to Chloe.",
+    "넌 클로이에게 맞서는 법을 배워야 해."
+   ],
+   "after": [
+    "Hopefully next year we won't be in the same class again.",
+    "바라건대 내년에는 / 다시 같은 반이 되지 않으면 좋겠어."
+   ],
+   "exEn": "the |semester|'s almost over",
+   "exKo": "|학기|가 거의 끝났다",
+   "context": "괴롭히는 친구에게 맞서라는 말에 망설이는 장면이에요."
+  },
+  {
+   "n": 1043,
+   "video": "PVMCRMIgGcM",
+   "start": 285,
+   "end": 295,
+   "cue": 286,
+   "line": "And plant-based milk |alternatives| such as almond milk are often ultra-processed.",
+   "ko": "그리고 식물성 우유 |대체품|은 / 아몬드 우유 같은 / 초가공 식품인 경우가 많아요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "But this is because important vitamins such as calcium are added to them for health reasons.",
+    "하지만 그건 / 칼슘 같은 중요한 영양소가 / 건강을 위해 더해졌기 때문이에요."
+   ],
+   "exEn": "milk |alternatives|",
+   "exKo": "우유 |대체품|",
+   "context": "가공식품이라고 다 나쁜 것은 아니라는 연구를 소개해요."
+  },
+  {
+   "n": 1045,
+   "video": "Rlx1yXhMhYo",
+   "start": 6489,
+   "end": 6496,
+   "cue": 6491,
    "line": "Today, two new |pupils| are joining our playgroup.",
    "ko": "오늘은 새로운 |학생| 두 명이 / 우리 놀이방에 들어온단다.",
-   "before": ["Good morning, Madame Gazelle.", "안녕하세요, 가젤 선생님."],
-   "after": ["", ""],
-   "exEn": "two new |pupils|", "exKo": "새로운 |학생| 두 명",
-   "context": "선생님이 새로 온 친구들을 소개하는 장면이에요."},
-  {"n": 1048, "video": "Iv59e3QopC4", "start": 30883, "end": 30893, "cue": 30887,
+   "before": [
+    "Good morning, Madame Gazelle.",
+    "안녕하세요, 가젤 선생님."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "two new |pupils|",
+   "exKo": "새로운 |학생| 두 명",
+   "context": "선생님이 새로 온 친구들을 소개하는 장면이에요."
+  },
+  {
+   "n": 1048,
+   "video": "Iv59e3QopC4",
+   "start": 30883,
+   "end": 30893,
+   "cue": 30887,
    "line": "Then you |encouraged| her to keep flying through a cosmic storm.",
    "ko": "그러고는 엄마를 |부추겨서| / 계속 날아가게 했잖아요 / 우주 폭풍 속을.",
-   "before": ["Why didn't you send up more ships to look for her?", "왜 엄마를 찾으러 우주선을 더 보내지 않았어요?"],
-   "after": ["You could have called her down.", "내려오라고 할 수도 있었잖아요."],
-   "exEn": "|encouraged| her to keep flying", "exKo": "그녀가 계속 날도록 |부추겼다|",
-   "context": "아이들이 엄마가 사라진 일을 두고 할아버지를 원망하는 장면이에요."},
-  {"n": 1049, "video": "o_YV7lSEbO0", "start": 25735, "end": 25747, "cue": 25738,
+   "before": [
+    "Why didn't you send up more ships to look for her?",
+    "왜 엄마를 찾으러 우주선을 더 보내지 않았어요?"
+   ],
+   "after": [
+    "You could have called her down.",
+    "내려오라고 할 수도 있었잖아요."
+   ],
+   "exEn": "|encouraged| her to keep flying",
+   "exKo": "그녀가 계속 날도록 |부추겼다|",
+   "context": "아이들이 엄마가 사라진 일을 두고 할아버지를 원망하는 장면이에요."
+  },
+  {
+   "n": 1049,
+   "video": "o_YV7lSEbO0",
+   "start": 25735,
+   "end": 25747,
+   "cue": 25738,
    "line": "We've been so busy taking care of Bella that we haven't been |paying attention to| Pluto.",
    "ko": "우리가 벨라를 돌보느라 너무 바빠서 / 플루토|에게 신경을 쓰지| 못했어.",
-   "before": ["I think I know what's happening.", "무슨 일인지 알 것 같아."],
-   "after": ["Is that right, boy?", "그런 거지, 얘야?"],
-   "exEn": "|paying attention to| Pluto", "exKo": "플루토|에게 신경을 쓰다|",
-   "context": "플루토가 왜 시무룩한지 알아차리는 장면이에요."}
+   "before": [
+    "I think I know what's happening.",
+    "무슨 일인지 알 것 같아."
+   ],
+   "after": [
+    "Is that right, boy?",
+    "그런 거지, 얘야?"
+   ],
+   "exEn": "|paying attention to| Pluto",
+   "exKo": "플루토|에게 신경을 쓰다|",
+   "context": "플루토가 왜 시무룩한지 알아차리는 장면이에요."
+  },
+  {
+   "n": 1050,
+   "video": "Aktz1IsFXAg",
+   "start": 1205,
+   "end": 1214,
+   "cue": 1205,
+   "line": "Some people are more likely to feel lonely than others because our genes |play a role in| this tendency.",
+   "ko": "어떤 사람들은 다른 사람보다 / 외로움을 더 잘 느껴요 / 유전자가 이런 경향에 |역할을 하기| 때문이죠.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "I wonder if I inherited loneliness genes.",
+    "나도 외로움 유전자를 / 물려받았는지 궁금하네요."
+   ],
+   "exEn": "|play a role in| this tendency",
+   "exKo": "이런 경향에 |역할을 하다|",
+   "context": "사람마다 외로움을 느끼는 정도가 다른 이유를 설명해요."
+  }
  ],
  "skipped": [
-  {"n": 1023, "word": "university", "reason": "자막에 나오지 않음"},
-  {"n": 1024, "word": "elementary", "reason": "자막에 나오지 않음"},
-  {"n": 1025, "word": "tutor", "reason": "한 번 나오는데 자동 자막이 말장난 대사를 잘못 적은 것"},
-  {"n": 1036, "word": "evaluate", "reason": "자막에 나오지 않음"},
-  {"n": 1043, "word": "alternative", "reason": "자막에 나오지 않음"},
-  {"n": 1044, "word": "academic", "reason": "자막에 나오지 않음"},
-  {"n": 1046, "word": "intelligence", "reason": "지능 뜻 장면은 자막이 깨져 문장을 확정할 수 없음. 나머지는 '첩보, 정보' 뜻"},
-  {"n": 1047, "word": "scholarship", "reason": "자막에 나오지 않음"},
-  {"n": 1050, "word": "play a role (in)", "reason": "자막에 나오지 않음"}
+  {
+   "n": 1024,
+   "word": "elementary",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 1025,
+   "word": "tutor",
+   "reason": "한 번 나오는데 자동 자막이 말장난 대사를 잘못 적은 것"
+  },
+  {
+   "n": 1036,
+   "word": "evaluate",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 1044,
+   "word": "academic",
+   "reason": "자막에 나오지 않음"
+  },
+  {
+   "n": 1046,
+   "word": "intelligence",
+   "reason": "지능 뜻 장면은 자막이 깨져 문장을 확정할 수 없음. 나머지는 '첩보, 정보' 뜻"
+  },
+  {
+   "n": 1047,
+   "word": "scholarship",
+   "reason": "자막에 나오지 않음"
+  }
  ],
  "notes": [
   "1021 exam: 시험 뜻으로 쓰인 유일한 장면. 커닝 쪽지(cheat sheets)가 들통나는 내용이라 학습용으로 괜찮은지 확인 필요. 다른 장면은 전부 '검진' 뜻",
