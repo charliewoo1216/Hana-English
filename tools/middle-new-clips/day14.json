@@ -148,23 +148,24 @@
   },
   {
    "n": 405,
-   "video": "0nOeFSgiADc",
-   "start": 15,
-   "end": 21,
-   "cue": 18,
-   "line": "It's made of |metal|.",
-   "ko": "그건 |금속|으로 만들어졌어.",
+   "video": "HlvK6DLwCz4",
+   "start": 83,
+   "end": 92,
+   "cue": 86.79,
+   "replace": true,
+   "line": "You can print with plastic, ceramics, glass, |metal|.",
+   "ko": "플라스틱, 도자기, / 유리, |금속|으로도 / 인쇄할 수 있어.",
    "before": [
-    "Well, I get an axe and chop a hole in it.",
-    "그럼, 난 도끼를 가져와서 / 거기에 구멍을 낼 거야."
+    "Can a 3D printer print with other stuff? Oh yeah!",
+    "3D 프린터로 / 다른 재료도 인쇄할 수 있어? / 그럼!"
    ],
    "after": [
-    "Your axe breaks.",
-    "네 도끼가 부러져."
+    "",
+    ""
    ],
-   "exEn": "made of |metal|",
-   "exKo": "|금속|으로 만들어진",
-   "context": "상상 놀이에서 잠긴 뚜껑을 어떻게 열지 서로 말을 주고받아요."
+   "exEn": "glass, |metal|",
+   "exKo": "유리, |금속|",
+   "context": "3D 프린터로 쓸 수 있는 재료를 알려 줘요."
   },
   {
    "n": 406,

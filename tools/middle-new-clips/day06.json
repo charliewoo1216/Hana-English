@@ -2,44 +2,67 @@
  "day": 6,
  "clips": [
   {
-   "n": 162,
-   "video": "bwYEdYaXExw",
-   "start": 765,
-   "end": 776,
-   "cue": 767,
-   "line": "'A ham' is 'a big round bit of |pork|, usually cooked'.",
-   "ko": "'햄'은 / '크고 둥근 |돼지고기| 덩어리'예요, / 보통 익힌 것이죠.",
+   "n": 159,
+   "video": "1ZQIqNJPBuE",
+   "start": 816,
+   "end": 823,
+   "cue": 818.85,
+   "replace": true,
+   "line": "I'll |grab| a couple of shovels from inside the school. I'll be right back!",
+   "ko": "학교 안에서 / 삽을 몇 개 / |가져올게|. / 금방 올게!",
    "before": [
-    "It's what boxers use to hit each other.",
-    "그건 권투 선수들이 / 서로를 칠 때 쓰는 거예요."
-   ],
-   "after": [
-    "For example, I often use it to make a sandwich.",
-    "예를 들어, 저는 그걸로 / 샌드위치를 자주 만들어요."
-   ],
-   "exEn": "a big round bit of |pork|",
-   "exKo": "크고 둥근 |돼지고기| 덩어리",
-   "context": "표현에 나오는 단어 'ham'의 뜻을 풀어 줘요."
-  },
-  {
-   "n": 164,
-   "video": "pjFlVc-EDzc",
-   "start": 234,
-   "end": 249,
-   "cue": 238,
-   "line": "Supplements are tablets you take, which contain particular nutrients that you might not get in your everyday |diet|.",
-   "ko": "보충제는 먹는 알약이에요, / 특정한 영양소가 들어 있는 / 평소 |식단|에서는 얻지 못할 수도 있는.",
-   "before": [
-    "And you may also see adverts for supplements that claim to improve sleep.",
-    "그리고 보충제 광고도 볼 수 있을 거예요 / 잠을 개선한다고 주장하는."
+    "Wow! Thanks, Manny! Tools!",
+    "와! 고마워, 매니! / 공구들아!"
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "your everyday |diet|",
-   "exKo": "평소 |식단|",
-   "context": "잠을 잘 자게 해 준다는 음식과 보충제에 대해 이야기해요."
+   "exEn": "|grab| a couple of shovels",
+   "exKo": "삽 몇 개를 |챙기다|",
+   "context": "공사를 도우러 삽을 가지러 가요."
+  },
+  {
+   "n": 162,
+   "video": "UqvXc4q0NyM",
+   "start": 50,
+   "end": 59,
+   "cue": 50,
+   "replace": true,
+   "line": "And now they've analyzed red meat, the muscle of a mammal, like beef, |pork|, and lamb.",
+   "ko": "그리고 이제 그들은 / 붉은 고기를 분석했어요, / 소고기, |돼지고기|, 양고기 같은 / 포유류의 살코기요.",
+   "before": [
+    "",
+    ""
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "beef, |pork|, and lamb",
+   "exKo": "소고기, |돼지고기|, 양고기",
+   "context": "고기 종류를 예로 들며 연구를 소개해요."
+  },
+  {
+   "n": 164,
+   "video": "8SsC9UWYPDM",
+   "start": 314,
+   "end": 324,
+   "cue": 320,
+   "replace": true,
+   "line": "And eating a healthy |diet| is likely one way to take care of them both.",
+   "ko": "그리고 건강한 |식단|으로 먹는 것이 / 둘 다를 돌보는 / 한 가지 방법일 거예요.",
+   "before": [
+    "If nothing else, though, this kind of research does remind us that our brains aren't separate from the rest of our bodies.",
+    "적어도, 이런 연구는 / 뇌가 몸의 다른 부분과 / 따로 떨어져 있지 않다는 걸 / 알려 줘요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "a healthy |diet|",
+   "exKo": "건강한 |식단|",
+   "context": "먹는 음식이 마음 건강과도 관련 있다고 말해요."
   },
   {
    "n": 172,

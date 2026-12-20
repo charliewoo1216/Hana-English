@@ -368,43 +368,45 @@
   },
   {
    "n": 773,
-   "video": "uT8loXNAnzc",
-   "start": 246,
-   "end": 258,
-   "cue": 248,
-   "line": "So when we talk about extreme weather, we're talking about flooding, |droughts|, heat waves, strong winds.",
-   "ko": "그러니까 극단적인 날씨라고 하면, / 홍수, |가뭄|, 폭염, 강풍을 말하는 거예요.",
+   "video": "lkAaYrmoiIQ",
+   "start": 318,
+   "end": 331,
+   "cue": 326,
+   "replace": true,
+   "line": "A |drought| is when you don't have enough water.",
+   "ko": "|가뭄|은 / 물이 충분하지 않을 때예요.",
    "before": [
-    "And that means that we could see more flooding.",
-    "그리고 그건 / 홍수가 더 많아질 수 있다는 뜻이에요."
+    "Well, I believe what we have is a drought. Uh, what's a drought?",
+    "음, 지금 우리가 겪는 건 / 가뭄인 것 같아. / 어, 가뭄이 뭐야?"
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "flooding, |droughts|",
-   "exKo": "홍수, |가뭄|",
-   "context": "앞으로 영국에 어떤 극단적인 날씨가 늘어날지 설명해요."
+   "exEn": "A |drought| is",
+   "exKo": "|가뭄|은",
+   "context": "물이 부족한 이유를 알아보려고 해요."
   },
   {
    "n": 774,
-   "video": "uT8loXNAnzc",
-   "start": 207,
-   "end": 219,
-   "cue": 207,
-   "line": "And how is |climate| change affecting the weather in the UK?",
-   "ko": "그러면 |기후| 변화는 / 영국 날씨에 어떤 영향을 주고 있나요?",
+   "video": "Re-zcQvb5TI",
+   "start": 363,
+   "end": 378,
+   "cue": 368,
+   "replace": true,
+   "line": "And that's an example of different |climates|.",
+   "ko": "그리고 그게 / 서로 다른 |기후|의 / 예예요.",
    "before": [
-    "",
-    ""
+    "Where it is dry, dusty and cooler depending on location.",
+    "지역에 따라 / 건조하고 먼지가 많고 / 더 서늘한 곳이에요."
    ],
    "after": [
-    "I think the overall effect that many of us will see is extreme weather.",
-    "제 생각에 많은 사람들이 보게 될 전체적인 영향은 / 극단적인 날씨예요."
+    "Climate is the average weather conditions in a place over a long period of time, and it varies significantly around the world.",
+    "기후는 한 곳의 / 오랜 기간 평균 날씨이고, / 세계 곳곳마다 / 크게 달라요."
    ],
-   "exEn": "|climate| change",
-   "exKo": "|기후| 변화",
-   "context": "기상 전문가에게 기후 변화가 날씨를 어떻게 바꾸는지 물어봐요."
+   "exEn": "different |climates|",
+   "exKo": "서로 다른 |기후|",
+   "context": "나라마다 기후가 다르다는 것을 배워요."
   },
   {
    "n": 775,

@@ -166,23 +166,24 @@
   },
   {
    "n": 461,
-   "video": "mZZVdQyYwg0",
-   "start": 404,
-   "end": 414,
-   "cue": 404,
-   "line": "Henrietta Lacks was a young, black, American mother who died of |cancer| in Baltimore in 1951.",
-   "ko": "헨리에타 랙스는 젊은 흑인 미국인 엄마였어요 / |암|으로 세상을 떠난 / 1951년 볼티모어에서.",
+   "video": "s0Cb4mo2cWE",
+   "start": 572,
+   "end": 583,
+   "cue": 580,
+   "replace": true,
+   "line": "So it's not |cancer|, but it's still pretty bad.",
+   "ko": "그러니까 |암|은 아니지만, / 그래도 꽤 심각해요.",
    "before": [
-    "",
-    ""
+    "It's a degenerative condition where the nerves in your neck and shoulder are compressed, which can severely limit your ability to use your arms.",
+    "목과 어깨의 신경이 눌리는 / 퇴행성 질환이라서, / 팔을 쓰는 데 / 큰 지장을 줄 수 있어요."
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "died of |cancer|",
-   "exKo": "|암|으로 죽었다",
-   "context": "의학 연구에 큰 도움을 준 한 여성의 이야기를 시작해요."
+   "exEn": "not |cancer|",
+   "exKo": "|암|은 아닌",
+   "context": "목뼈 개수와 관련된 병을 설명해요."
   },
   {
    "n": 462,
@@ -426,23 +427,24 @@
   },
   {
    "n": 477,
-   "video": "0nOeFSgiADc",
-   "start": 576,
-   "end": 580,
-   "cue": 577,
-   "line": "We'll have to |operate|.",
-   "ko": "|수술해야| 되겠어요.",
+   "video": "7NvrAGgoB2I",
+   "start": 3051,
+   "end": 3071,
+   "cue": 3063,
+   "replace": true,
+   "line": "No, I'll have to |operate|.",
+   "ko": "아니, / |수술해야| 하겠어.",
    "before": [
-    "My goodness.",
-    "세상에."
+    "So, what's the trouble, Mr. Pal?",
+    "그래, 어디가 아프니, 팔 씨?"
    ],
    "after": [
-    "Yes, doctor.",
-    "네, 의사 선생님."
+    "",
+    ""
    ],
-   "exEn": "have to |operate|",
-   "exKo": "|수술해야| 한다",
-   "context": "병원 놀이에서 의사가 환자를 보고 결정을 내려요."
+   "exEn": "I'll have to |operate|.",
+   "exKo": "|수술해야| 하겠어.",
+   "context": "강아지를 데리고 병원 놀이를 해요."
   },
   {
    "n": 479,

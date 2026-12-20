@@ -164,23 +164,24 @@
   },
   {
    "n": 255,
-   "video": "0nOeFSgiADc",
-   "start": 749,
-   "end": 758,
-   "cue": 753,
-   "line": "This is a |sign| to say no talking loud.",
-   "ko": "이건 |표지판|이야 / 큰 소리로 말하면 안 된다는.",
+   "video": "NPHMvmQe8kA",
+   "start": 773,
+   "end": 777,
+   "cue": 774.67,
+   "replace": true,
+   "line": "Sorry, Chip, but we've been waiting on you to |sign| these forms for weeks.",
+   "ko": "미안해, 칩, / 그런데 우린 네가 / 이 서류에 |서명하길| / 몇 주째 기다렸어.",
    "before": [
-    "And this is where you return those books.",
-    "그리고 여기는 / 그 책들을 반납하는 곳이야."
+    "",
+    ""
    ],
    "after": [
-    "And that's it.",
-    "그게 다야."
+    "",
+    ""
    ],
-   "exEn": "a |sign| to say",
-   "exKo": "~라고 알리는 |표지판|",
-   "context": "도서관 놀이를 하며 이것저것 소개해요."
+   "exEn": "|sign| these forms",
+   "exKo": "이 서류에 |서명하다|",
+   "context": "미뤄 둔 서류에 서명하라고 재촉해요."
   },
   {
    "n": 258,

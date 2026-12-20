@@ -63,23 +63,24 @@
   },
   {
    "n": 574,
-   "video": "0nOeFSgiADc",
-   "start": 2583,
-   "end": 2590,
-   "cue": 2583,
-   "line": "'Cause it's very |expensive|.",
-   "ko": "왜냐하면 아주 |비싸거든|.",
+   "video": "Iv59e3QopC4",
+   "start": 4301,
+   "end": 4310,
+   "cue": 4307.92,
+   "replace": true,
+   "line": "Wow, these are pretty |expensive|. You sure I need these?",
+   "ko": "와, 이거 꽤 |비싸네요|. / 정말 제가 / 이게 필요할까요?",
    "before": [
-    "What? Why?",
-    "뭐라고요? 왜요?"
+    "Buddy, I got just the thing for you.",
+    "친구, / 너한테 딱 맞는 게 있어."
    ],
    "after": [
-    "Oh, okay.",
-    "아, 알겠어요."
+    "",
+    ""
    ],
-   "exEn": "very |expensive|",
-   "exKo": "아주 |비싼|",
-   "context": "새 차에 진흙을 가지고 타면 안 되는 이유를 말해요."
+   "exEn": "pretty |expensive|",
+   "exKo": "꽤 |비싼|",
+   "context": "가게에서 비싼 물건을 권해요."
   },
   {
    "n": 575,
@@ -144,23 +145,24 @@
   },
   {
    "n": 578,
-   "video": "0nOeFSgiADc",
-   "start": 1154,
-   "end": 1161,
-   "cue": 1154,
-   "line": "Well, we're going to eat all your gingerbread men and run off without |paying|.",
-   "ko": "음, 우린 네 진저브레드 쿠키를 다 먹고 / 달아날 거야 / |돈도 안 내고|.",
+   "video": "NPHMvmQe8kA",
+   "start": 1275,
+   "end": 1281,
+   "cue": 1277.78,
+   "replace": true,
+   "line": "I'm out of a job! How am I gonna |pay| rent?",
+   "ko": "나 일자리를 잃었어! / 집세를 어떻게 |내지|?",
    "before": [
     "",
     ""
    ],
    "after": [
-    "Oh, they're not here.",
-    "어, 그분들이 안 계시네."
+    "Are we gonna lose our house?!",
+    "우리 집을 잃게 되는 거야?!"
    ],
-   "exEn": "without |paying|",
-   "exKo": "|돈을 내지| 않고",
-   "context": "가게 놀이에서 장난스럽게 으름장을 놓는 장면이에요."
+   "exEn": "|pay| rent",
+   "exKo": "집세를 |내다|",
+   "context": "일자리를 잃고 걱정해요."
   },
   {
    "n": 579,

@@ -593,23 +593,24 @@
   },
   {
    "n": 690,
-   "video": "Xeo5bOP7PFc",
-   "start": 175,
-   "end": 187,
-   "cue": 179,
-   "line": "So, Neil, this sounds quite |similar to| what you said.",
-   "ko": "그러니까, 닐, 이건 / 당신이 한 말과 꽤 |비슷하게| 들리네요.",
+   "video": "GF-70JhbyG8",
+   "start": 199,
+   "end": 211,
+   "cue": 199,
+   "replace": true,
+   "line": "The stuff you make out of the plastic bags are still pretty |similar to| regular plastic bags.",
+   "ko": "비닐봉지로 만든 물건은 / 여전히 보통 비닐봉지와 / 꽤 |비슷해요|.",
    "before": [
-    "If something is limiting, it stops you doing the things you want.",
-    "무언가가 limiting하다면, / 그것이 원하는 일을 못 하게 막는다는 거예요."
+    "",
+    ""
    ],
    "after": [
-    "You've been trying to enjoy winter more, even though you used to not like it.",
-    "당신은 겨울을 더 즐기려고 노력해 왔잖아요, / 예전에는 싫어했는데도."
+    "The same color, texture, flexibility, and it's light like a plastic bag.",
+    "색, 촉감, 유연함이 같고, / 비닐봉지처럼 가벼워요."
    ],
-   "exEn": "quite |similar to|",
+   "exEn": "pretty |similar to|",
    "exKo": "꽤 |비슷한|",
-   "context": "인터뷰에 나온 사람의 말이 진행자의 경험과 닮았다고 이야기해요."
+   "context": "비닐봉지로 실을 만들어 써 봐요."
   }
  ],
  "skipped": [],

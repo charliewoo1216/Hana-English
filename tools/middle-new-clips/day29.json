@@ -123,23 +123,24 @@
   },
   {
    "n": 847,
-   "video": "nszchmr9DFw",
-   "start": 5593,
-   "end": 5600,
-   "cue": 5596,
-   "line": "You're going to see the |whale| jump.",
-   "ko": "손님은 보시게 될 거예요 / |고래|가 뛰어오르는 걸.",
+   "video": "S6vTpKRvm2w",
+   "start": 6029,
+   "end": 6036,
+   "cue": 6032.88,
+   "replace": true,
+   "line": "Wait, where did that |whale| come from?",
+   "ko": "잠깐, 저 |고래|는 / 어디서 나타난 거야?",
    "before": [
-    "Now, get your camera ready, passenger.",
-    "자, 카메라를 준비하세요, 승객님."
+    "Wait, how did you do it?",
+    "잠깐, 어떻게 한 거야?"
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "see the |whale| jump",
-   "exKo": "|고래|가 뛰는 것을 보다",
-   "context": "고래 구경 배 놀이를 하면서 손님에게 안내해요."
+   "exEn": "that |whale|",
+   "exKo": "저 |고래|",
+   "context": "갑자기 고래가 나타나 놀라요."
   },
   {
    "n": 848,
@@ -183,23 +184,24 @@
   },
   {
    "n": 851,
-   "video": "0nOeFSgiADc",
-   "start": 199,
-   "end": 203,
-   "cue": 200,
-   "line": "|Kangaroo|.",
-   "ko": "|캥거루|.",
+   "video": "ITKVvHVJPco",
+   "start": 62,
+   "end": 72,
+   "cue": 64,
+   "replace": true,
+   "line": "Whoo-hoo! Look at me! I'm a |kangaroo|!",
+   "ko": "우후! / 나 좀 봐! / 나는 |캥거루|야!",
    "before": [
     "",
     ""
    ],
    "after": [
-    "What did I miss?",
-    "내가 뭘 놓쳤어?"
+    "",
+    ""
    ],
-   "exEn": "|kangaroo|",
-   "exKo": "|캥거루|",
-   "context": "몸짓을 보고 무슨 동물인지 알아맞히는 장면이에요."
+   "exEn": "I'm a |kangaroo|!",
+   "exKo": "나는 |캥거루|야!",
+   "context": "버스터가 통통 뛰며 캥거루 흉내를 내요."
   },
   {
    "n": 852,

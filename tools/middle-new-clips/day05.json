@@ -44,23 +44,24 @@
   },
   {
    "n": 142,
-   "video": "whb80ZkoxRY",
-   "start": 1272,
-   "end": 1280,
-   "cue": 1276,
-   "line": "Yes, it's just |sandals| for you and sports trainers for me.",
-   "ko": "맞아요, 당신은 그냥 |샌들|이고 / 저는 운동화죠.",
+   "video": "HP5OFVvy7NM",
+   "start": 183,
+   "end": 190,
+   "cue": 183,
+   "replace": true,
+   "line": "Children who wore |sandals| were less likely to have fallen arches than those who wore closed-toed shoes.",
+   "ko": "|샌들|을 신은 아이들은 / 앞이 막힌 신발을 신은 아이들보다 / 평발이 될 가능성이 / 더 낮았어요.",
    "before": [
-    "Men don't have a style of footwear that can define them.",
-    "남자들에게는 / 자신을 드러내는 신발 스타일이 없어요."
+    "",
+    ""
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "just |sandals|",
-   "exKo": "그냥 |샌들|",
-   "context": "남자들이 즐겨 신는 신발에 대해 농담을 주고받아요."
+   "exEn": "wore |sandals|",
+   "exKo": "|샌들|을 신었다",
+   "context": "어떤 신발이 아이 발에 좋은지 연구 결과를 말해요."
   },
   {
    "n": 146,

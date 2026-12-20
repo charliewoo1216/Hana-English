@@ -86,12 +86,13 @@
   },
   {
    "n": 105,
-   "video": "lVFXbzzm1Bw",
-   "start": 343,
-   "end": 352,
-   "cue": 343,
-   "line": "What's needed more than individual |businessmen| and women is collective effort - a group of people acting together to achieve a common goal.",
-   "ko": "개별 |사업가|들보다 더 필요한 것은 / 공동의 노력이에요 / - 공통의 목표를 이루려고 함께 움직이는 사람들이요.",
+   "video": "Dp73wAtxry8",
+   "start": 92,
+   "end": 108,
+   "cue": 92,
+   "replace": true,
+   "line": "A shrewd |businessman|, Edison made many improvements to the existing telegraph, patenting 150 of them.",
+   "ko": "빈틈없는 |사업가|였던 에디슨은 / 기존 전신기를 / 여러 번 개선했고, / 그중 150개의 특허를 냈어요.",
    "before": [
     "",
     ""
@@ -100,9 +101,30 @@
     "",
     ""
    ],
-   "exEn": "individual |businessmen|",
-   "exKo": "개별 |사업가|들",
-   "context": "개발도상국의 문제를 풀려면 무엇이 필요한지 이야기해요."
+   "exEn": "a shrewd |businessman|",
+   "exKo": "빈틈없는 |사업가|",
+   "context": "발명가이자 사업가였던 에디슨을 소개해요."
+  },
+  {
+   "n": 107,
+   "video": "u11cuD5YcEI",
+   "start": 498,
+   "end": 508,
+   "cue": 504,
+   "replace": true,
+   "line": "|Soldier|, you've completed toy boot camp.",
+   "ko": "|군인|, / 장난감 신병 훈련을 / 다 마쳤구나.",
+   "before": [
+    "He's ready to serve.",
+    "임무를 맡을 준비가 됐어요."
+   ],
+   "after": [
+    "",
+    ""
+   ],
+   "exEn": "|Soldier|, you've completed boot camp.",
+   "exKo": "|군인|, 훈련을 다 마쳤구나.",
+   "context": "장난감 군인이 훈련을 끝냈어요."
   },
   {
    "n": 115,

@@ -83,23 +83,24 @@
   },
   {
    "n": 606,
-   "video": "0nOeFSgiADc",
-   "start": 3219,
-   "end": 3232,
-   "cue": 3225,
-   "line": "Mermaid |waiter|, may I have a pie, please?",
-   "ko": "인어 |웨이터|님, / 파이 하나 주시겠어요?",
+   "video": "PNWu3Gct3Ps",
+   "start": 25628,
+   "end": 25637,
+   "cue": 25632.48,
+   "replace": true,
+   "line": "|Waiter|, give me a glass of the strongest, most expired apple cider.",
+   "ko": "|웨이터|, / 제일 독하고 / 제일 오래된 사과 주스 / 한 잔 줘요.",
    "before": [
-    "And we can be mermaids.",
-    "그리고 우리는 인어가 되는 거야."
+    "It's a deal.",
+    "좋아, 그러자."
    ],
    "after": [
-    "Oh, yes. I'll just cook it.",
-    "아, 네. 바로 요리해 드릴게요."
+    "",
+    ""
    ],
-   "exEn": "mermaid |waiter|",
-   "exKo": "인어 |웨이터|",
-   "context": "인어 식당 놀이를 하며 음식을 주문하는 장면이에요."
+   "exEn": "|Waiter|, give me a glass",
+   "exKo": "|웨이터|, 한 잔 줘요",
+   "context": "식당에서 웨이터를 불러 주문해요."
   },
   {
    "n": 607,
@@ -304,23 +305,24 @@
   },
   {
    "n": 617,
-   "video": "dJZ9CSbGueU",
-   "start": 173,
-   "end": 182,
-   "cue": 173,
-   "line": "One of the food myths Dr Spector questioned was counting |calories| - the units which measure the amount of energy food provides.",
-   "ko": "스펙터 박사가 의문을 제기한 음식 속설 중 하나는 / |칼로리| 계산이었어요 / - 음식이 주는 에너지의 양을 재는 단위요.",
+   "video": "p6XJRDqREak",
+   "start": 120,
+   "end": 127,
+   "cue": 122,
+   "replace": true,
+   "line": "And as delicious as it sounds, most of us don't need to be eating 3000 |calories| a day.",
+   "ko": "그리고 맛있게 들리겠지만, / 우리 대부분은 / 하루에 3000|칼로리|나 / 먹을 필요가 없어요.",
    "before": [
-    "",
-    ""
+    "But that's obviously a pretty broad range.",
+    "하지만 그건 분명히 / 꽤 넓은 범위예요."
    ],
    "after": [
     "",
     ""
    ],
-   "exEn": "counting |calories|",
-   "exKo": "|칼로리| 계산",
-   "context": "다이어트에 관해 흔히 믿는 말들이 사실인지 따져 봐요."
+   "exEn": "3000 |calories| a day",
+   "exKo": "하루 3000|칼로리|",
+   "context": "하루에 필요한 칼로리를 설명해요."
   },
   {
    "n": 618,

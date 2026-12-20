@@ -63,23 +63,24 @@
   },
   {
    "n": 788,
-   "video": "0nOeFSgiADc",
-   "start": 1503,
-   "end": 1507,
-   "cue": 1503,
-   "line": "Was that a |pig|?",
-   "ko": "방금 그거 |돼지|였어?",
+   "video": "PNWu3Gct3Ps",
+   "start": 10757,
+   "end": 10766,
+   "cue": 10760.96,
+   "replace": true,
+   "line": "Look, Dipper. I won my pet |pig|. His name is Waddles.",
+   "ko": "봐, 디퍼. / 나 애완 |돼지| 탔어. / 이름은 워들스야.",
    "before": [
     "",
     ""
    ],
    "after": [
-    "No. No. I'm still asleep.",
-    "아니. 아니야. 난 아직 자고 있어."
+    "",
+    ""
    ],
-   "exEn": "a |pig|",
-   "exKo": "|돼지| 한 마리",
-   "context": "자는 척하던 아이가 무심코 낸 소리를 들키는 장면이에요."
+   "exEn": "my pet |pig|",
+   "exKo": "내 애완 |돼지|",
+   "context": "축제에서 돼지를 상으로 받았어요."
   },
   {
    "n": 789,

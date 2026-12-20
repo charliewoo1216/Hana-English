@@ -85,23 +85,24 @@
   },
   {
    "n": 515,
-   "video": "0nOeFSgiADc",
-   "start": 762,
-   "end": 774,
-   "cue": 768,
-   "line": "I'll just take your |picture|.",
-   "ko": "네 |사진|만 찍을게.",
+   "video": "13kojHv4BV4",
+   "start": 957,
+   "end": 966,
+   "cue": 958.76,
+   "replace": true,
+   "line": "Wow. Nancy, this is your best driveway |picture| ever.",
+   "ko": "와. 낸시, / 이건 네가 진입로에 그린 / 최고의 |그림|이야.",
    "before": [
-    "Let's get you a library card.",
-    "도서관 카드를 만들어 줄게."
+    "",
+    ""
    ],
    "after": [
-    "Look into this and smile.",
-    "여기를 보고 웃어."
+    "Merci, Bree. I made it for my grandpa.",
+    "고마워, 브리. / 할아버지께 드리려고 그렸어."
    ],
-   "exEn": "take your |picture|",
-   "exKo": "네 |사진|을 찍다",
-   "context": "도서관 놀이에서 카드에 넣을 사진을 찍는 장면이에요."
+   "exEn": "your best |picture| ever",
+   "exKo": "최고의 |그림|",
+   "context": "분필로 바닥에 그린 그림을 칭찬해요."
   },
   {
    "n": 516,
@@ -186,23 +187,24 @@
   },
   {
    "n": 520,
-   "video": "nszchmr9DFw",
-   "start": 2756,
-   "end": 2761,
-   "cue": 2758,
-   "line": "She |collects| them.",
-   "ko": "그 애는 그걸 |모으거든|.",
+   "video": "AesgRREuCQI",
+   "start": 184,
+   "end": 196,
+   "cue": 190.14,
+   "replace": true,
+   "line": "Castle builders were careful to be sure that a secure source of fresh water was available, such as a well, or spring, or even cisterns to |collect| rainwater.",
+   "ko": "성을 짓는 사람들은 / 깨끗한 물을 얻을 곳을 / 꼭 마련했어요, / 우물이나 샘, / 빗물을 |모으는| 물탱크 같은 것이요.",
    "before": [
-    "Trixie said to get a moonlight unicorn.",
-    "트릭시가 그랬어 / 달빛 유니콘을 사라고."
+    "",
+    ""
    ],
    "after": [
-    "But don't get one she's already got.",
-    "하지만 사지는 마 / 그 애가 이미 가진 걸."
+    "",
+    ""
    ],
-   "exEn": "|collects| them",
-   "exKo": "그것들을 |모은다|",
-   "context": "생일 선물로 무엇을 사야 할지 알려 주는 장면이에요."
+   "exEn": "|collect| rainwater",
+   "exKo": "빗물을 |모으다|",
+   "context": "성 안에서 물을 구하는 방법을 설명해요."
   },
   {
    "n": 521,
